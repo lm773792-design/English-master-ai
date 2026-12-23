@@ -1,0 +1,2462 @@
+{
+  "1": [
+    {
+      "en": "Good morning! How are you today?",
+      "hi": "सुप्रभात! आज आप कैसे हैं?"
+    },
+    {
+      "en": "I am fine, thank you.",
+      "hi": "मैं ठीक हूँ, धन्यवाद।"
+    },
+    {
+      "en": "What is your good name?",
+      "hi": "आपका शुभ नाम क्या है?"
+    },
+    {
+      "en": "Nice to meet you.",
+      "hi": "आपसे मिलकर अच्छा लगा।"
+    },
+    {
+      "en": "Have a great day ahead.",
+      "hi": "आपका दिन शुभ हो।"
+    },
+    {
+      "en": "Please have a seat.",
+      "hi": "कृपया बैठ जाइए।"
+    },
+    {
+      "en": "Could you please repeat that?",
+      "hi": "क्या आप कृपया उसे दोहरा सकते हैं?"
+    },
+    {
+      "en": "Thank you so much for your help.",
+      "hi": "आपकी मदद के लिए बहुत-बहुत धन्यवाद।"
+    },
+    {
+      "en": "You are most welcome.",
+      "hi": "आपका बहुत-बहुत स्वागत है।"
+    },
+    {
+      "en": "Excuse me, may I come in?",
+      "hi": "क्षमा करें, क्या मैं अंदर आ सकता हूँ?"
+    },
+    {
+      "en": "I am sorry for being late.",
+      "hi": "देर होने के लिए मुझे खेद है।"
+    },
+    {
+      "en": "No problem at all.",
+      "hi": "कोई बात नहीं।"
+    },
+    {
+      "en": "Where are you from?",
+      "hi": "आप कहाँ से हैं?"
+    },
+    {
+      "en": "I live in India.",
+      "hi": "मैं भारत में रहता हूँ।"
+    },
+    {
+      "en": "What do you do for a living?",
+      "hi": "आप क्या काम करते हैं?"
+    },
+    {
+      "en": "I am a student.",
+      "hi": "मैं एक विद्यार्थी हूँ।"
+    },
+    {
+      "en": "It was nice talking to you.",
+      "hi": "आपसे बात करके अच्छा लगा।"
+    },
+    {
+      "en": "See you tomorrow.",
+      "hi": "कल मिलते हैं।"
+    },
+    {
+      "en": "Take care of yourself.",
+      "hi": "अपना ख्याल रखना।"
+    },
+    {
+      "en": "Good night, sweet dreams.",
+      "hi": "शुभ रात्रि, मीठे सपने।"
+    }
+  ],
+  "2": [
+    {
+      "en": "Wake up early in the morning.",
+      "hi": "सुबह जल्दी उठो।"
+    },
+    {
+      "en": "Brush your teeth properly.",
+      "hi": "अपने दांत ठीक से साफ करो।"
+    },
+    {
+      "en": "I am taking a bath.",
+      "hi": "मैं नहा रहा हूँ।"
+    },
+    {
+      "en": "Get ready for office.",
+      "hi": "ऑफिस के लिए तैयार हो जाओ।"
+    },
+    {
+      "en": "What is for breakfast today?",
+      "hi": "आज नाश्ते में क्या है?"
+    },
+    {
+      "en": "The tea is very hot.",
+      "hi": "चाय बहुत गर्म है।"
+    },
+    {
+      "en": "Please pass me the water bottle.",
+      "hi": "कृपया मुझे पानी की बोतल दें।"
+    },
+    {
+      "en": "I am leaving for work now.",
+      "hi": "मैं अब काम के लिए निकल रहा हूँ।"
+    },
+    {
+      "en": "Don't forget to lock the door.",
+      "hi": "दरवाज़ा बंद करना मत भूलना।"
+    },
+    {
+      "en": "Where are my keys?",
+      "hi": "मेरी चाबियाँ कहाँ हैं?"
+    },
+    {
+      "en": "I am getting late.",
+      "hi": "मुझे देर हो रही है।"
+    },
+    {
+      "en": "Please turn off the fan.",
+      "hi": "कृपया पंखा बंद कर दें।"
+    },
+    {
+      "en": "Switch on the light.",
+      "hi": "लाइट चालू कर दो।"
+    },
+    {
+      "en": "Put the phone on charging.",
+      "hi": "फ़ोन को चार्जिंग पर लगा दो।"
+    },
+    {
+      "en": "My battery is very low.",
+      "hi": "मेरी बैटरी बहुत कम है।"
+    },
+    {
+      "en": "Clean your room right now.",
+      "hi": "अपना कमरा अभी साफ करो।"
+    },
+    {
+      "en": "I am feeling hungry.",
+      "hi": "मुझे भूख लग रही है।"
+    },
+    {
+      "en": "Dinner is ready.",
+      "hi": "रात का खाना तैयार है।"
+    },
+    {
+      "en": "Wash your hands before eating.",
+      "hi": "खाने से पहले हाथ धो लो।"
+    },
+    {
+      "en": "It is time to go to bed.",
+      "hi": "अब सोने का समय हो गया है।"
+    }
+  ],
+  "3": [
+    {
+      "en": "How much does this cost?",
+      "hi": "इसकी कीमत कितनी है?"
+    },
+    {
+      "en": "That is too expensive.",
+      "hi": "वह बहुत महंगा है।"
+    },
+    {
+      "en": "Can you give some discount?",
+      "hi": "क्या आप कुछ छूट दे सकते हैं?"
+    },
+    {
+      "en": "Do you accept online payment?",
+      "hi": "क्या आप ऑनलाइन भुगतान स्वीकार करते हैं?"
+    },
+    {
+      "en": "Please give me the bill.",
+      "hi": "कृपया मुझे बिल दे दें।"
+    },
+    {
+      "en": "Where is the nearest bus stop?",
+      "hi": "सबसे नज़दीकी बस स्टॉप कहाँ है?"
+    },
+    {
+      "en": "How long will it take to reach?",
+      "hi": "वहाँ पहुँचने में कितना समय लगेगा?"
+    },
+    {
+      "en": "Please go straight and turn left.",
+      "hi": "कृपया सीधे जाएं और बाएं मुड़ें।"
+    },
+    {
+      "en": "Stop the auto here.",
+      "hi": "ऑटो को यहीं रोक दें।"
+    },
+    {
+      "en": "Keep the change.",
+      "hi": "खुल्ले पैसे रख लो।"
+    },
+    {
+      "en": "Do you have a bigger size?",
+      "hi": "क्या आपके पास बड़ा साइज़ है?"
+    },
+    {
+      "en": "I am just looking around.",
+      "hi": "मैं बस ऐसे ही देख रहा हूँ।"
+    },
+    {
+      "en": "This color looks great on you.",
+      "hi": "यह रंग आप पर बहुत अच्छा लग रहा है।"
+    },
+    {
+      "en": "Pack this item neatly.",
+      "hi": "इस सामान को अच्छे से पैक कर दें।"
+    },
+    {
+      "en": "I lost my way.",
+      "hi": "मैं रास्ता भटक गया हूँ।"
+    },
+    {
+      "en": "When does the train arrive?",
+      "hi": "ट्रेन कब आएगी?"
+    },
+    {
+      "en": "The train is running late.",
+      "hi": "ट्रेन देर से चल रही है।"
+    },
+    {
+      "en": "Please wait in the queue.",
+      "hi": "कृपया लाइन में इंतज़ार करें।"
+    },
+    {
+      "en": "Is this seat empty?",
+      "hi": "क्या यह सीट खाली है?"
+    },
+    {
+      "en": "Have a safe journey.",
+      "hi": "आपकी यात्रा सुरक्षित हो।"
+    }
+  ],
+  "4": [
+    {
+      "en": "Can you hear me clearly?",
+      "hi": "क्या आप मुझे साफ सुन सकते हैं?"
+    },
+    {
+      "en": "Your voice is breaking.",
+      "hi": "आपकी आवाज़ कट रही है।"
+    },
+    {
+      "en": "Please hold on for a second.",
+      "hi": "कृपया एक सेकंड होल्ड करें।"
+    },
+    {
+      "en": "I will call you back later.",
+      "hi": "मैं आपको बाद में कॉल करूँगा।"
+    },
+    {
+      "en": "Why didn't you pick up my call?",
+      "hi": "आपने मेरा कॉल क्यों नहीं उठाया?"
+    },
+    {
+      "en": "My phone was on silent mode.",
+      "hi": "मेरा फ़ोन साइलेंट मोड पर था।"
+    },
+    {
+      "en": "Send me the details on WhatsApp.",
+      "hi": "मुझे व्हाट्सएप पर जानकारी भेज दें।"
+    },
+    {
+      "en": "I will reply as soon as possible.",
+      "hi": "मैं जितनी जल्दी हो सके जवाब दूँगा।"
+    },
+    {
+      "en": "You dialed the wrong number.",
+      "hi": "आपने गलत नंबर मिलाया है।"
+    },
+    {
+      "en": "Don't hang up the phone.",
+      "hi": "फ़ोन मत काटो।"
+    },
+    {
+      "en": "Can we talk right now?",
+      "hi": "क्या हम अभी बात कर सकते हैं?"
+    },
+    {
+      "en": "I am busy in a meeting.",
+      "hi": "मैं एक मीटिंग में व्यस्त हूँ।"
+    },
+    {
+      "en": "Please speak a little louder.",
+      "hi": "कृपया थोड़ा ज़ोर से बोलें।"
+    },
+    {
+      "en": "Check your internet connection.",
+      "hi": "अपना इंटरनेट कनेक्शन चेक करें।"
+    },
+    {
+      "en": "The network is very weak here.",
+      "hi": "यहाँ नेटवर्क बहुत कमज़ोर है।"
+    },
+    {
+      "en": "Let me think about it.",
+      "hi": "मुझे इसके बारे में सोचने दो।"
+    },
+    {
+      "en": "Keep me updated.",
+      "hi": "मुझे जानकारी देते रहना।"
+    },
+    {
+      "en": "Sorry for the late reply.",
+      "hi": "देर से जवाब देने के लिए माफ़ी चाहता हूँ।"
+    },
+    {
+      "en": "I received your message.",
+      "hi": "मुझे आपका संदेश मिल गया।"
+    },
+    {
+      "en": "Let's meet this weekend.",
+      "hi": "चलो इस सप्ताहांत मिलते हैं।"
+    }
+  ],
+  "5": [
+    {
+      "en": "Don't worry, everything will be fine.",
+      "hi": "चिंता मत करो, सब ठीक हो जाएगा।"
+    },
+    {
+      "en": "Believe in yourself.",
+      "hi": "खुद पर विश्वास रखो।"
+    },
+    {
+      "en": "Hard work always pays off.",
+      "hi": "कड़ी मेहनत हमेशा रंग लाती है।"
+    },
+    {
+      "en": "I am proud of you.",
+      "hi": "मुझे तुम पर गर्व है।"
+    },
+    {
+      "en": "Never give up on your dreams.",
+      "hi": "अपने सपनों को कभी मत छोड़ो।"
+    },
+    {
+      "en": "What is the matter?",
+      "hi": "क्या बात है?"
+    },
+    {
+      "en": "Don't take it to heart.",
+      "hi": "इसे दिल पर मत लो।"
+    },
+    {
+      "en": "Calm down and relax.",
+      "hi": "शांत हो जाओ और आराम करो।"
+    },
+    {
+      "en": "I am really happy for you.",
+      "hi": "मैं तुम्हारे लिए सच में खुश हूँ।"
+    },
+    {
+      "en": "Stop making excuses.",
+      "hi": "बहाने बनाना बंद करो।"
+    },
+    {
+      "en": "Try once more.",
+      "hi": "एक बार और कोशिश करो।"
+    },
+    {
+      "en": "You did a fantastic job.",
+      "hi": "तुमने शानदार काम किया।"
+    },
+    {
+      "en": "Mistakes help us learn.",
+      "hi": "गलतियाँ हमें सीखने में मदद करती हैं।"
+    },
+    {
+      "en": "Always speak the truth.",
+      "hi": "हमेशा सच बोलो।"
+    },
+    {
+      "en": "Respect your elders.",
+      "hi": "अपने बड़ों का सम्मान करो।"
+    },
+    {
+      "en": "Time is very precious.",
+      "hi": "समय बहुत कीमती है।"
+    },
+    {
+      "en": "Don't waste your time.",
+      "hi": "अपना समय बर्बाद मत करो।"
+    },
+    {
+      "en": "Stay positive always.",
+      "hi": "हमेशा सकारात्मक रहो।"
+    },
+    {
+      "en": "I need your advice.",
+      "hi": "मुझे तुम्हारी सलाह की ज़रूरत है।"
+    },
+    {
+      "en": "Everything happens for a reason.",
+      "hi": "जो कुछ भी होता है, किसी कारण से होता है।"
+    }
+  ],
+  "6": [
+    {
+      "en": "I have finished my work.",
+      "hi": "मैंने अपना काम पूरा कर लिया है।"
+    },
+    {
+      "en": "Let's take a short break.",
+      "hi": "चलिए थोड़ा ब्रेक लेते हैं।"
+    },
+    {
+      "en": "Please send me the report by evening.",
+      "hi": "कृपया मुझे शाम तक रिपोर्ट भेज दें।"
+    },
+    {
+      "en": "I will handle this matter.",
+      "hi": "मैं इस मामले को संभाल लूँगा।"
+    },
+    {
+      "en": "Double check your email before sending.",
+      "hi": "ईमेल भेजने से पहले दो बार जाँच लें।"
+    },
+    {
+      "en": "The deadline is tomorrow morning.",
+      "hi": "अंतिम समय कल सुबह है।"
+    },
+    {
+      "en": "We need to finish this on time.",
+      "hi": "हमें इसे समय पर पूरा करना होगा।"
+    },
+    {
+      "en": "Can you help me with this file?",
+      "hi": "क्या आप इस फ़ाइल में मेरी मदद कर सकते हैं?"
+    },
+    {
+      "en": "I am working from home today.",
+      "hi": "मैं आज घर से काम कर रहा हूँ।"
+    },
+    {
+      "en": "The printer is out of paper.",
+      "hi": "प्रिंटर में कागज़ खत्म हो गया है।"
+    },
+    {
+      "en": "Please sign at the bottom of the page.",
+      "hi": "कृपया पेज के नीचे हस्ताक्षर करें।"
+    },
+    {
+      "en": "I have a quick question.",
+      "hi": "मेरा एक छोटा सा सवाल है।"
+    },
+    {
+      "en": "Keep up the good work.",
+      "hi": "अच्छा काम जारी रखो।"
+    },
+    {
+      "en": "Let's discuss this in the meeting.",
+      "hi": "आइए मीटिंग में इस पर चर्चा करें।"
+    },
+    {
+      "en": "I appreciate your effort.",
+      "hi": "मैं आपके प्रयास की सराहना करता हूँ।"
+    },
+    {
+      "en": "Sorry, I missed your email.",
+      "hi": "माफ़ करें, मुझसे आपका ईमेल छूट गया।"
+    },
+    {
+      "en": "Please forward this message to the team.",
+      "hi": "कृपया यह संदेश टीम को आगे भेज दें।"
+    },
+    {
+      "en": "I am on leave tomorrow.",
+      "hi": "मैं कल छुट्टी पर हूँ।"
+    },
+    {
+      "en": "Let's start from the beginning.",
+      "hi": "आइए शुरुआत से शुरू करें।"
+    },
+    {
+      "en": "That is a very good idea.",
+      "hi": "यह बहुत अच्छा विचार है।"
+    }
+  ],
+  "7": [
+    {
+      "en": "What is the weather like today?",
+      "hi": "आज मौसम कैसा है?"
+    },
+    {
+      "en": "It is very sunny outside.",
+      "hi": "बाहर बहुत धूप है।"
+    },
+    {
+      "en": "It looks like it might rain.",
+      "hi": "लगता है बारिश हो सकती है।"
+    },
+    {
+      "en": "Don't forget to take an umbrella.",
+      "hi": "छाता लेना मत भूलना।"
+    },
+    {
+      "en": "It is freezing cold today.",
+      "hi": "आज बहुत ज़्यादा ठंड है।"
+    },
+    {
+      "en": "Wear a jacket before going out.",
+      "hi": "बाहर जाने से पहले जैकेट पहन लो।"
+    },
+    {
+      "en": "A cool breeze is blowing.",
+      "hi": "ठंडी हवा चल रही है।"
+    },
+    {
+      "en": "Summer is getting hotter every year.",
+      "hi": "गर्मी हर साल तेज़ होती जा रही है।"
+    },
+    {
+      "en": "The sky is completely clear today.",
+      "hi": "आज आसमान बिल्कुल साफ है।"
+    },
+    {
+      "en": "It rained heavily last night.",
+      "hi": "कल रात बहुत तेज़ बारिश हुई।"
+    },
+    {
+      "en": "I love the rainy season.",
+      "hi": "मुझे बारिश का मौसम बहुत पसंद है।"
+    },
+    {
+      "en": "The roads are wet and slippery.",
+      "hi": "सड़कें गीली और फिसलन भरी हैं।"
+    },
+    {
+      "en": "Turn on the air conditioner.",
+      "hi": "एसी चालू कर दो।"
+    },
+    {
+      "en": "I am sweating a lot.",
+      "hi": "मुझे बहुत पसीना आ रहा है।"
+    },
+    {
+      "en": "It is too foggy to drive.",
+      "hi": "गाड़ी चलाने के लिए बहुत ज़्यादा कोहरा है।"
+    },
+    {
+      "en": "Let's sit in the sun for a while.",
+      "hi": "चलो थोड़ी देर धूप में बैठते हैं।"
+    },
+    {
+      "en": "Close the windows, dust is coming in.",
+      "hi": "खिड़कियाँ बंद कर दो, धूल अंदर आ रही है।"
+    },
+    {
+      "en": "The weather is very pleasant now.",
+      "hi": "अब मौसम बहुत सुहावना है।"
+    },
+    {
+      "en": "Drink plenty of water in summer.",
+      "hi": "गर्मियों में खूब पानी पियो।"
+    },
+    {
+      "en": "Stay indoors during the storm.",
+      "hi": "तूफान के दौरान घर के अंदर ही रहो।"
+    }
+  ],
+  "8": [
+    {
+      "en": "I am not feeling well today.",
+      "hi": "आज मेरी तबीयत ठीक नहीं लग रही है।"
+    },
+    {
+      "en": "I have a slight headache.",
+      "hi": "मुझे हल्का सिरदर्द है।"
+    },
+    {
+      "en": "I caught a cold yesterday.",
+      "hi": "मुझे कल जुकाम हो गया।"
+    },
+    {
+      "en": "Take your medicine on time.",
+      "hi": "अपनी दवा समय पर लो।"
+    },
+    {
+      "en": "You should consult a doctor.",
+      "hi": "आपको डॉक्टर से सलाह लेनी चाहिए।"
+    },
+    {
+      "en": "Get well soon.",
+      "hi": "जल्दी ठीक हो जाओ।"
+    },
+    {
+      "en": "I feel much better now.",
+      "hi": "अब मुझे काफी बेहतर महसूस हो रहा है।"
+    },
+    {
+      "en": "Drink warm water for your throat.",
+      "hi": "अपने गले के लिए गर्म पानी पियो।"
+    },
+    {
+      "en": "Avoid eating junk food.",
+      "hi": "जंक फूड खाने से बचो।"
+    },
+    {
+      "en": "Exercise daily to stay fit.",
+      "hi": "फिट रहने के लिए रोज़ व्यायाम करो।"
+    },
+    {
+      "en": "Sleep at least seven hours a day.",
+      "hi": "दिन में कम से कम सात घंटे सोएं।"
+    },
+    {
+      "en": "I have a stomach ache.",
+      "hi": "मेरे पेट में दर्द है।"
+    },
+    {
+      "en": "Take some rest right now.",
+      "hi": "अभी थोड़ा आराम कर लो।"
+    },
+    {
+      "en": "My eyes are feeling tired.",
+      "hi": "मेरी आँखें थकी हुई महसूस हो रही हैं।"
+    },
+    {
+      "en": "Reduce your screen time.",
+      "hi": "अपना स्क्रीन टाइम कम करो।"
+    },
+    {
+      "en": "Health is the real wealth.",
+      "hi": "स्वास्थ्य ही असली धन है।"
+    },
+    {
+      "en": "Walk for thirty minutes every morning.",
+      "hi": "हर सुबह तीस मिनट टहलो।"
+    },
+    {
+      "en": "Do you have a fever?",
+      "hi": "क्या आपको बुखार है?"
+    },
+    {
+      "en": "Let's check your temperature.",
+      "hi": "चलो आपका तापमान चेक करते हैं।"
+    },
+    {
+      "en": "Take deep breaths to relax.",
+      "hi": "आराम करने के लिए गहरी साँस लो।"
+    }
+  ],
+  "9": [
+    {
+      "en": "Open your notebook and write this down.",
+      "hi": "अपनी नोटबुक खोलो और इसे लिख लो।"
+    },
+    {
+      "en": "Pay attention to what I am saying.",
+      "hi": "मैं जो कह रहा हूँ उस पर ध्यान दो।"
+    },
+    {
+      "en": "Did you understand the lesson?",
+      "hi": "क्या आपको पाठ समझ आया?"
+    },
+    {
+      "en": "Please explain this topic again.",
+      "hi": "कृपया इस विषय को फिर से समझाएं।"
+    },
+    {
+      "en": "Do your homework before playing.",
+      "hi": "खेलने से पहले अपना होमवर्क करो।"
+    },
+    {
+      "en": "Don't talk during the class.",
+      "hi": "क्लास के दौरान बात मत करो।"
+    },
+    {
+      "en": "Raise your hand if you have a doubt.",
+      "hi": "अगर कोई शंका हो तो हाथ उठाओ।"
+    },
+    {
+      "en": "Revise your notes before the exam.",
+      "hi": "परीक्षा से पहले अपने नोट्स दोहराओ।"
+    },
+    {
+      "en": "Read this chapter aloud.",
+      "hi": "इस अध्याय को ज़ोर से पढ़ो।"
+    },
+    {
+      "en": "Practice makes a person perfect.",
+      "hi": "अभ्यास इंसान को परिपूर्ण बनाता है।"
+    },
+    {
+      "en": "What is the meaning of this word?",
+      "hi": "इस शब्द का अर्थ क्या है?"
+    },
+    {
+      "en": "Write neatly and clearly.",
+      "hi": "साफ और स्पष्ट लिखो।"
+    },
+    {
+      "en": "Don't copy from others.",
+      "hi": "दूसरों की नकल मत करो।"
+    },
+    {
+      "en": "When is your next test?",
+      "hi": "आपका अगला टेस्ट कब है?"
+    },
+    {
+      "en": "I scored good marks in English.",
+      "hi": "मुझे अंग्रेज़ी में अच्छे अंक मिले।"
+    },
+    {
+      "en": "Focus on your studies.",
+      "hi": "अपनी पढ़ाई पर ध्यान केंद्रित करो।"
+    },
+    {
+      "en": "Turn to page number ten.",
+      "hi": "पेज नंबर दस निकालो।"
+    },
+    {
+      "en": "Submit your assignment by Friday.",
+      "hi": "शुक्रवार तक अपना असाइनमेंट जमा कर दें।"
+    },
+    {
+      "en": "Never stop learning new things.",
+      "hi": "नई चीज़ें सीखना कभी बंद मत करो।"
+    },
+    {
+      "en": "Keep your books in your bag.",
+      "hi": "अपनी किताबें अपने बैग में रखो।"
+    }
+  ],
+  "10": [
+    {
+      "en": "Happy birthday to you!",
+      "hi": "आपको जन्मदिन की शुभकामनाएँ!"
+    },
+    {
+      "en": "Congratulations on your success!",
+      "hi": "आपकी सफलता पर बधाई हो!"
+    },
+    {
+      "en": "May all your wishes come true.",
+      "hi": "आपकी सभी मनोकामनाएँ पूरी हों।"
+    },
+    {
+      "en": "Thank you for inviting me.",
+      "hi": "मुझे आमंत्रित करने के लिए धन्यवाद।"
+    },
+    {
+      "en": "The food is really delicious.",
+      "hi": "खाना सच में बहुत स्वादिष्ट है।"
+    },
+    {
+      "en": "Make yourself comfortable.",
+      "hi": "आराम से बैठिए।"
+    },
+    {
+      "en": "Please have something to eat.",
+      "hi": "कृपया कुछ खा लीजिए।"
+    },
+    {
+      "en": "Let's take a group photo.",
+      "hi": "चलिए एक ग्रुप फोटो लेते हैं।"
+    },
+    {
+      "en": "I had a wonderful time today.",
+      "hi": "मेरा आज का समय बहुत शानदार रहा।"
+    },
+    {
+      "en": "Wishing you a very Happy New Year.",
+      "hi": "आपको नव वर्ष की हार्दिक शुभकामनाएँ।"
+    },
+    {
+      "en": "Please give my regards to your parents.",
+      "hi": "कृपया अपने माता-पिता को मेरा नमस्ते कहना।"
+    },
+    {
+      "en": "It is nice to see everyone together.",
+      "hi": "सभी को एक साथ देखकर अच्छा लगा।"
+    },
+    {
+      "en": "Best of luck for your future.",
+      "hi": "आपके भविष्य के लिए शुभकामनाएँ।"
+    },
+    {
+      "en": "May you live a long and healthy life.",
+      "hi": "ईश्वर आपको लंबी और स्वस्थ आयु दे।"
+    },
+    {
+      "en": "You are looking great today.",
+      "hi": "आप आज बहुत अच्छे लग रहे हैं।"
+    },
+    {
+      "en": "Let's celebrate this moment.",
+      "hi": "आइए इस पल का जश्न मनाएं।"
+    },
+    {
+      "en": "I am so glad you came.",
+      "hi": "मुझे बहुत खुशी है कि आप आए।"
+    },
+    {
+      "en": "Thank you for this lovely gift.",
+      "hi": "इस प्यारे तोहफे के लिए धन्यवाद।"
+    },
+    {
+      "en": "Let's keep in touch.",
+      "hi": "संपर्क में रहना।"
+    },
+    {
+      "en": "Goodbye, see you soon!",
+      "hi": "अलविदा, जल्द ही मिलते हैं!"
+    }
+  ],
+  "11": [
+    {
+      "en": "Please slice the vegetables evenly.",
+      "hi": "कृपया सब्ज़ियाँ बराबर आकार में काटें।"
+    },
+    {
+      "en": "Boil the milk for five minutes.",
+      "hi": "दूध को पाँच मिनट तक उबालो।"
+    },
+    {
+      "en": "The curry needs a little more salt.",
+      "hi": "सब्ज़ी में थोड़ा और नमक चाहिए।"
+    },
+    {
+      "en": "Don't add too much red chili powder.",
+      "hi": "ज़्यादा लाल मिर्च पाउडर मत डालो।"
+    },
+    {
+      "en": "Keep the flame on low heat.",
+      "hi": "आँच को धीमा रखो।"
+    },
+    {
+      "en": "Stir the soup continuously.",
+      "hi": "सूप को लगातार चलाते रहो।"
+    },
+    {
+      "en": "The chapatis are soft and fresh.",
+      "hi": "रोटियाँ नरम और ताज़ी हैं।"
+    },
+    {
+      "en": "Please peel the potatoes and onions.",
+      "hi": "कृपया आलू और प्याज़ छील दो।"
+    },
+    {
+      "en": "I forgot to turn off the gas stove.",
+      "hi": "मैं गैस स्टोव बंद करना भूल गया।"
+    },
+    {
+      "en": "Filter the tea before pouring.",
+      "hi": "डालने से पहले चाय छान लो।"
+    },
+    {
+      "en": "The food smells amazing.",
+      "hi": "खाने की खुशबू बहुत अच्छी आ रही है।"
+    },
+    {
+      "en": "Put the leftover food in the fridge.",
+      "hi": "बचा हुआ खाना फ्रिज में रख दो।"
+    },
+    {
+      "en": "Wash the dishes after dinner.",
+      "hi": "रात के खाने के बाद बर्तन धो दो।"
+    },
+    {
+      "en": "Please knead the dough properly.",
+      "hi": "कृपया आटा अच्छे से गूँथ लो।"
+    },
+    {
+      "en": "This dish is a bit too spicy for me.",
+      "hi": "यह डिश मेरे लिए थोड़ी ज़्यादा तीखी है।"
+    },
+    {
+      "en": "Heat up the food in the microwave.",
+      "hi": "माइक्रोवेव में खाना गर्म कर लो।"
+    },
+    {
+      "en": "We have run out of cooking oil.",
+      "hi": "हमारे पास खाना पकाने का तेल खत्म हो गया है।"
+    },
+    {
+      "en": "Grind the spices into a fine paste.",
+      "hi": "मसालों को बारीक पीसकर पेस्ट बना लो।"
+    },
+    {
+      "en": "Serve the breakfast while it is hot.",
+      "hi": "नाश्ता गरमा-गरम ही परोसो।"
+    },
+    {
+      "en": "Can you share the recipe with me?",
+      "hi": "क्या आप मेरे साथ इसकी रेसिपी शेयर कर सकते हैं?"
+    }
+  ],
+  "12": [
+    {
+      "en": "I want to withdraw some cash.",
+      "hi": "मैं कुछ नकद पैसे निकालना चाहता हूँ।"
+    },
+    {
+      "en": "Is there an ATM nearby?",
+      "hi": "क्या पास में कोई एटीएम है?"
+    },
+    {
+      "en": "Please fill out this deposit slip.",
+      "hi": "कृपया इस जमा पर्ची को भर दें।"
+    },
+    {
+      "en": "My card has been blocked.",
+      "hi": "मेरा कार्ड ब्लॉक हो गया है।"
+    },
+    {
+      "en": "I forgot my online banking password.",
+      "hi": "मैं अपना ऑनलाइन बैंकिंग पासवर्ड भूल गया।"
+    },
+    {
+      "en": "Could you check my account balance?",
+      "hi": "क्या आप मेरे खाते का बैलेंस चेक कर सकते हैं?"
+    },
+    {
+      "en": "Keep your OTP strictly private.",
+      "hi": "अपना ओटीपी किसी के साथ साझा न करें।"
+    },
+    {
+      "en": "I need to open a savings account.",
+      "hi": "मुझे एक बचत खाता खोलना है।"
+    },
+    {
+      "en": "The transaction failed due to a server error.",
+      "hi": "सर्वर एरर के कारण ट्रांज़ैक्शन फेल हो गया।"
+    },
+    {
+      "en": "I will transfer the money tonight.",
+      "hi": "मैं आज रात पैसे ट्रांसफर कर दूँगा।"
+    },
+    {
+      "en": "Always save a little money every month.",
+      "hi": "हर महीने हमेशा थोड़े पैसे बचाओ।"
+    },
+    {
+      "en": "Don't spend more than you earn.",
+      "hi": "अपनी कमाई से ज़्यादा खर्च मत करो।"
+    },
+    {
+      "en": "Please update my passbook.",
+      "hi": "कृपया मेरी पासबुक अपडेट कर दें।"
+    },
+    {
+      "en": "Where can I exchange currency?",
+      "hi": "मैं मुद्रा (करेंसी) कहाँ बदलवा सकता हूँ?"
+    },
+    {
+      "en": "Is there any extra charge for this?",
+      "hi": "क्या इसके लिए कोई अतिरिक्त शुल्क है?"
+    },
+    {
+      "en": "I received a payment confirmation message.",
+      "hi": "मुझे भुगतान की पुष्टि का संदेश मिल गया।"
+    },
+    {
+      "en": "The cheque bounced due to low balance.",
+      "hi": "कम बैलेंस के कारण चेक बाउंस हो गया।"
+    },
+    {
+      "en": "Please attach a copy of your ID proof.",
+      "hi": "कृपया अपने आईडी प्रूफ की एक कॉपी लगाएँ।"
+    },
+    {
+      "en": "Interest rates have gone up recently.",
+      "hi": "हाल ही में ब्याज दरें बढ़ गई हैं।"
+    },
+    {
+      "en": "Track your daily expenses carefully.",
+      "hi": "अपने रोज़ाना के खर्चों का ध्यान से हिसाब रखो।"
+    }
+  ],
+  "13": [
+    {
+      "en": "I am stuck in a heavy traffic jam.",
+      "hi": "मैं भारी ट्रैफिक जाम में फँसा हुआ हूँ।"
+    },
+    {
+      "en": "Fasten your seatbelt immediately.",
+      "hi": "तुरंत अपनी सीटबेल्ट बाँध लो।"
+    },
+    {
+      "en": "Always wear a helmet while riding.",
+      "hi": "बाइक चलाते समय हमेशा हेलमेट पहनो।"
+    },
+    {
+      "en": "Don't overtake from the wrong side.",
+      "hi": "गलत साइड से ओवरटेक मत करो।"
+    },
+    {
+      "en": "Slow down near the speed breaker.",
+      "hi": "स्पीड ब्रेकर के पास गाड़ी धीमी करो।"
+    },
+    {
+      "en": "The traffic signal has turned red.",
+      "hi": "ट्रैफिक सिग्नल लाल हो गया है।"
+    },
+    {
+      "en": "Please park your car properly.",
+      "hi": "कृपया अपनी गाड़ी ठीक से पार्क करें।"
+    },
+    {
+      "en": "My bike ran out of petrol.",
+      "hi": "मेरी बाइक का पेट्रोल खत्म हो गया।"
+    },
+    {
+      "en": "Take the next flyover to save time.",
+      "hi": "समय बचाने के लिए अगला फ्लाईओवर लें।"
+    },
+    {
+      "en": "Watch out for the pothole ahead.",
+      "hi": "आगे गड्ढे से बचकर चलें।"
+    },
+    {
+      "en": "Follow the traffic rules strictly.",
+      "hi": "ट्रैफिक नियमों का सख्ती से पालन करें।"
+    },
+    {
+      "en": "Use the indicator before turning.",
+      "hi": "मुड़ने से पहले इंडिकेटर का इस्तेमाल करें।"
+    },
+    {
+      "en": "Let the pedestrians cross the road first.",
+      "hi": "पहले पैदल यात्रियों को सड़क पार करने दो।"
+    },
+    {
+      "en": "Don't use your phone while driving.",
+      "hi": "गाड़ी चलाते समय फ़ोन का उपयोग न करें।"
+    },
+    {
+      "en": "The tire got punctured on the highway.",
+      "hi": "हाईवे पर टायर पंचर हो गया।"
+    },
+    {
+      "en": "Where is the nearest petrol pump?",
+      "hi": "सबसे नज़दीकी पेट्रोल पंप कहाँ है?"
+    },
+    {
+      "en": "Keep a safe distance from the car ahead.",
+      "hi": "आगे वाली गाड़ी से सुरक्षित दूरी बनाए रखें।"
+    },
+    {
+      "en": "Is there a parking lot around here?",
+      "hi": "क्या यहाँ आसपास कोई पार्किंग है?"
+    },
+    {
+      "en": "Let's check the route on Google Maps.",
+      "hi": "आइए गूगल मैप्स पर रास्ता देखते हैं।"
+    },
+    {
+      "en": "Drive safely and reach home on time.",
+      "hi": "सुरक्षित गाड़ी चलाओ और समय पर घर पहुँचो।"
+    }
+  ],
+  "14": [
+    {
+      "en": "Could you please open the window?",
+      "hi": "क्या आप कृपया खिड़की खोल सकते हैं?"
+    },
+    {
+      "en": "Wait here until I come back.",
+      "hi": "मेरे वापस आने तक यहीं इंतज़ार करो।"
+    },
+    {
+      "en": "Please let me finish my sentence.",
+      "hi": "कृपया मुझे अपनी बात पूरी करने दो।"
+    },
+    {
+      "en": "Don't interrupt while someone is speaking.",
+      "hi": "जब कोई बोल रहा हो तो बीच में मत टोको।"
+    },
+    {
+      "en": "Mind your own business.",
+      "hi": "अपने काम से काम रखो।"
+    },
+    {
+      "en": "Don't jump to conclusions too fast.",
+      "hi": "जल्दबाज़ी में किसी नतीजे पर मत पहुँचो।"
+    },
+    {
+      "en": "I completely agree with your point.",
+      "hi": "मैं आपकी बात से पूरी तरह सहमत हूँ।"
+    },
+    {
+      "en": "Sorry, I didn't mean to hurt you.",
+      "hi": "माफ़ करें, मेरा इरादा आपको चोट पहुँचाने का नहीं था।"
+    },
+    {
+      "en": "Let's forget the past and move on.",
+      "hi": "पुरानी बातें भूल जाओ और आगे बढ़ो।"
+    },
+    {
+      "en": "It is not your fault at all.",
+      "hi": "इसमें तुम्हारी बिल्कुल गलती नहीं है।"
+    },
+    {
+      "en": "Think twice before you speak.",
+      "hi": "बोलने से पहले दो बार सोचो।"
+    },
+    {
+      "en": "I promise I won't tell anyone.",
+      "hi": "मैं वादा करता हूँ कि किसी को नहीं बताऊँगा।"
+    },
+    {
+      "en": "Please don't make a noise.",
+      "hi": "कृपया शोर मत मचाओ।"
+    },
+    {
+      "en": "Knock on the door before entering.",
+      "hi": "अंदर आने से पहले दरवाज़ा खटखटाओ।"
+    },
+    {
+      "en": "Put the shoes on the shoe rack.",
+      "hi": "जूते शू-रैक पर रख दो।"
+    },
+    {
+      "en": "Always keep your surroundings clean.",
+      "hi": "अपने आसपास की जगह हमेशा साफ रखो।"
+    },
+    {
+      "en": "Don't leave the tap running.",
+      "hi": "नल को खुला मत छोड़ो।"
+    },
+    {
+      "en": "Close the door gently.",
+      "hi": "दरवाज़ा धीरे से बंद करो।"
+    },
+    {
+      "en": "I am really grateful for your support.",
+      "hi": "मैं आपके सहयोग के लिए सच में आभारी हूँ।"
+    },
+    {
+      "en": "Let me know if you need anything else.",
+      "hi": "अगर आपको कुछ और चाहिए तो मुझे बताना।"
+    }
+  ],
+  "15": [
+    {
+      "en": "What are your plans for Sunday?",
+      "hi": "रविवार के लिए आपके क्या प्लान हैं?"
+    },
+    {
+      "en": "Let's go out for a movie tonight.",
+      "hi": "चलो आज रात मूवी देखने बाहर चलते हैं।"
+    },
+    {
+      "en": "I prefer reading books in my free time.",
+      "hi": "मैं अपने खाली समय में किताबें पढ़ना पसंद करता हूँ।"
+    },
+    {
+      "en": "Do you like listening to music?",
+      "hi": "क्या आपको संगीत सुनना पसंद है?"
+    },
+    {
+      "en": "Let's play a game of chess.",
+      "hi": "चलो शतरंज का एक खेल खेलते हैं।"
+    },
+    {
+      "en": "I am planning a short trip next month.",
+      "hi": "मैं अगले महीने एक छोटी यात्रा की योजना बना रहा हूँ।"
+    },
+    {
+      "en": "Photography is one of my favorite hobbies.",
+      "hi": "फोटोग्राफी मेरे पसंदीदा शौकों में से एक है।"
+    },
+    {
+      "en": "Let's sit in the park and chat.",
+      "hi": "चलो पार्क में बैठकर बातें करते हैं।"
+    },
+    {
+      "en": "I enjoy gardening on weekends.",
+      "hi": "मुझे सप्ताहांत पर बागवानी करना अच्छा लगता है।"
+    },
+    {
+      "en": "What kind of movies do you watch?",
+      "hi": "आप किस तरह की फ़िल्में देखते हैं?"
+    },
+    {
+      "en": "That song is stuck in my head.",
+      "hi": "वह गाना मेरे दिमाग में घूम रहा है।"
+    },
+    {
+      "en": "Let's go for a long evening walk.",
+      "hi": "चलो शाम को लंबी सैर पर चलते हैं।"
+    },
+    {
+      "en": "I want to learn how to swim.",
+      "hi": "मैं तैरना सीखना चाहता हूँ।"
+    },
+    {
+      "en": "Who won yesterday's cricket match?",
+      "hi": "कल का क्रिकेट मैच किसने जीता?"
+    },
+    {
+      "en": "That was a thrilling final over.",
+      "hi": "वह एक रोमांचक आखिरी ओवर था।"
+    },
+    {
+      "en": "Let's catch up over a cup of coffee.",
+      "hi": "चलो एक कप कॉफ़ी पर मिलते हैं।"
+    },
+    {
+      "en": "I love spending time with my family.",
+      "hi": "मुझे अपने परिवार के साथ समय बिताना बहुत पसंद है।"
+    },
+    {
+      "en": "Traveling teaches us many new things.",
+      "hi": "यात्रा करना हमें कई नई चीज़ें सिखाता है।"
+    },
+    {
+      "en": "Make sure to enjoy every moment.",
+      "hi": "हर पल का आनंद लेना सुनिश्चित करें।"
+    },
+    {
+      "en": "See you at the café at five.",
+      "hi": "शाम पाँच बजे कैफ़े में मिलते हैं।"
+    }
+  ],
+  "16": [
+    {
+      "en": "I have an appointment at four o'clock.",
+      "hi": "मेरा चार बजे का अपॉइंटमेंट है।"
+    },
+    {
+      "en": "Please arrive ten minutes early.",
+      "hi": "कृपया दस मिनट पहले पहुँच जाना।"
+    },
+    {
+      "en": "Let's reschedule the meeting for Monday.",
+      "hi": "आइए मीटिंग को सोमवार के लिए फिर से तय करते हैं।"
+    },
+    {
+      "en": "I am running five minutes behind schedule.",
+      "hi": "मैं अपने समय से पाँच मिनट पीछे चल रहा हूँ।"
+    },
+    {
+      "en": "Time flies when you are busy.",
+      "hi": "जब आप व्यस्त होते हैं तो समय जल्दी बीत जाता है।"
+    },
+    {
+      "en": "What is the exact time right now?",
+      "hi": "अभी ठीक समय क्या हुआ है?"
+    },
+    {
+      "en": "My watch is five minutes fast.",
+      "hi": "मेरी घड़ी पाँच मिनट आगे है।"
+    },
+    {
+      "en": "We have plenty of time left.",
+      "hi": "हमारे पास अभी काफी समय बचा है।"
+    },
+    {
+      "en": "Please don't delay this task any further.",
+      "hi": "कृपया इस काम में अब और देरी मत करो।"
+    },
+    {
+      "en": "I will complete this within an hour.",
+      "hi": "मैं इसे एक घंटे के भीतर पूरा कर लूँगा।"
+    },
+    {
+      "en": "Let's set a reminder on the phone.",
+      "hi": "चलो फ़ोन में एक रिमाइंडर सेट कर लेते हैं।"
+    },
+    {
+      "en": "He always reaches on time.",
+      "hi": "वह हमेशा समय पर पहुँचता है।"
+    },
+    {
+      "en": "Better late than never.",
+      "hi": "देर आए दुरुस्त आए।"
+    },
+    {
+      "en": "How long will you stay here?",
+      "hi": "आप यहाँ कितनी देर रुकेंगे?"
+    },
+    {
+      "en": "I have been waiting since morning.",
+      "hi": "मैं सुबह से इंतज़ार कर रहा हूँ।"
+    },
+    {
+      "en": "Give me two more days to decide.",
+      "hi": "मुझे फैसला करने के लिए दो दिन और दो।"
+    },
+    {
+      "en": "The event starts sharp at seven.",
+      "hi": "कार्यक्रम ठीक सात बजे शुरू होगा।"
+    },
+    {
+      "en": "I forgot today's date.",
+      "hi": "मैं आज की तारीख भूल गया।"
+    },
+    {
+      "en": "Let's plan next week's schedule.",
+      "hi": "आइए अगले हफ्ते का शेड्यूल प्लान करते हैं।"
+    },
+    {
+      "en": "It is already past midnight.",
+      "hi": "आधी रात से भी ज़्यादा समय हो चुका है।"
+    }
+  ],
+  "17": [
+    {
+      "en": "Could you lend me your charger?",
+      "hi": "क्या आप मुझे अपना चार्जर उधार दे सकते हैं?"
+    },
+    {
+      "en": "My laptop is hanging again.",
+      "hi": "मेरा लैपटॉप फिर से हैंग हो रहा है।"
+    },
+    {
+      "en": "Please restart the computer once.",
+      "hi": "कृपया कंप्यूटर को एक बार रीस्टार्ट कर दो।"
+    },
+    {
+      "en": "Take a screenshot of this error.",
+      "hi": "इस एरर का स्क्रीनशॉट ले लो।"
+    },
+    {
+      "en": "Update the app to the latest version.",
+      "hi": "ऐप को लेटेस्ट वर्जन पर अपडेट करो।"
+    },
+    {
+      "en": "My phone storage is almost full.",
+      "hi": "मेरे फ़ोन का स्टोरेज लगभग भर गया है।"
+    },
+    {
+      "en": "Delete unnecessary photos to free up space.",
+      "hi": "जगह खाली करने के लिए बेकार फ़ोटो हटा दो।"
+    },
+    {
+      "en": "Connect your device to the Wi-Fi.",
+      "hi": "अपना डिवाइस वाई-फाई से कनेक्ट करो।"
+    },
+    {
+      "en": "What is the Wi-Fi password?",
+      "hi": "वाई-फाई का पासवर्ड क्या है?"
+    },
+    {
+      "en": "The download is taking too long.",
+      "hi": "डाउनलोड होने में बहुत समय लग रहा है।"
+    },
+    {
+      "en": "Please share the PDF file link.",
+      "hi": "कृपया पीडीएफ फ़ाइल का लिंक शेयर करो।"
+    },
+    {
+      "en": "Turn on airplane mode for a minute.",
+      "hi": "एक मिनट के लिए एयरप्लेन मोड चालू कर दो।"
+    },
+    {
+      "en": "Do not click on unknown links.",
+      "hi": "अनजान लिंक पर क्लिक मत करो।"
+    },
+    {
+      "en": "Always keep a strong password.",
+      "hi": "हमेशा एक मजबूत पासवर्ड रखो।"
+    },
+    {
+      "en": "Back up your important data regularly.",
+      "hi": "अपना ज़रूरी डेटा नियमित रूप से बैकअप करो।"
+    },
+    {
+      "en": "My earphones are not working properly.",
+      "hi": "मेरे ईयरफ़ोन ठीक से काम नहीं कर रहे हैं।"
+    },
+    {
+      "en": "Can you reduce the screen brightness?",
+      "hi": "क्या आप स्क्रीन की ब्राइटनेस कम कर सकते हैं?"
+    },
+    {
+      "en": "Mute the microphone during the call.",
+      "hi": "कॉल के दौरान माइक्रोफ़ोन म्यूट कर दो।"
+    },
+    {
+      "en": "I accidentally deleted the message.",
+      "hi": "मैंने गलती से मैसेज डिलीट कर दिया।"
+    },
+    {
+      "en": "Use dark mode at night.",
+      "hi": "रात में डार्क मोड का इस्तेमाल करो।"
+    }
+  ],
+  "18": [
+    {
+      "en": "Is there a pharmacy nearby?",
+      "hi": "क्या पास में कोई मेडिकल स्टोर है?"
+    },
+    {
+      "en": "I would like to book an appointment.",
+      "hi": "मैं एक अपॉइंटमेंट बुक करना चाहता हूँ।"
+    },
+    {
+      "en": "Please show your previous prescription.",
+      "hi": "कृपया अपना पिछला पर्चा दिखाएँ।"
+    },
+    {
+      "en": "Take this syrup twice a day.",
+      "hi": "यह सिरप दिन में दो बार लें।"
+    },
+    {
+      "en": "Take the tablet after meals.",
+      "hi": "गोली खाने के बाद लेना।"
+    },
+    {
+      "en": "Have you got your blood test done?",
+      "hi": "क्या आपने अपना ब्लड टेस्ट करवा लिया है?"
+    },
+    {
+      "en": "The reports will be ready by tomorrow.",
+      "hi": "रिपोर्ट कल तक तैयार हो जाएगी।"
+    },
+    {
+      "en": "My blood pressure is normal today.",
+      "hi": "आज मेरा ब्लड प्रेशर नॉर्मल है।"
+    },
+    {
+      "en": "I twisted my ankle while walking.",
+      "hi": "चलते समय मेरे टखने में मोच आ गई।"
+    },
+    {
+      "en": "Apply this ointment on the wound.",
+      "hi": "इस मलहम को घाव पर लगा लो।"
+    },
+    {
+      "en": "I feel dizzy when I stand up.",
+      "hi": "जब मैं खड़ा होता हूँ तो मुझे चक्कर आते हैं।"
+    },
+    {
+      "en": "Do you have any allergies?",
+      "hi": "क्या आपको किसी चीज़ से एलर्जी है?"
+    },
+    {
+      "en": "Drink boiled water for a few days.",
+      "hi": "कुछ दिनों तक उबला हुआ पानी पियो।"
+    },
+    {
+      "en": "The doctor advised complete bed rest.",
+      "hi": "डॉक्टर ने पूरा बेड रेस्ट करने की सलाह दी है।"
+    },
+    {
+      "en": "I need to visit the dentist soon.",
+      "hi": "मुझे जल्द ही डेंटिस्ट के पास जाना है।"
+    },
+    {
+      "en": "Please wear a mask in crowded places.",
+      "hi": "भीड़-भाड़ वाली जगहों पर कृपया मास्क पहनें।"
+    },
+    {
+      "en": "When will the doctor arrive?",
+      "hi": "डॉक्टर कब आएंगे?"
+    },
+    {
+      "en": "Keep the medicines out of children's reach.",
+      "hi": "दवाइयाँ बच्चों की पहुँच से दूर रखें।"
+    },
+    {
+      "en": "I am allergic to dust and smoke.",
+      "hi": "मुझे धूल और धुएं से एलर्जी है।"
+    },
+    {
+      "en": "My recovery is going well.",
+      "hi": "मेरा स्वास्थ्य सुधार अच्छा चल रहा है।"
+    }
+  ],
+  "19": [
+    {
+      "en": "We booked a room with a balcony.",
+      "hi": "हमने बालकनी वाला एक कमरा बुक किया है।"
+    },
+    {
+      "en": "What is the check-in and check-out time?",
+      "hi": "चेक-इन और चेक-आउट का समय क्या है?"
+    },
+    {
+      "en": "Is breakfast included in this price?",
+      "hi": "क्या इस कीमत में नाश्ता शामिल है?"
+    },
+    {
+      "en": "Could you send extra towels to room 204?",
+      "hi": "क्या आप रूम 204 में अतिरिक्त तौलिए भेज सकते हैं?"
+    },
+    {
+      "en": "The air conditioner is not cooling well.",
+      "hi": "एसी ठीक से ठंडा नहीं कर रहा है।"
+    },
+    {
+      "en": "Please show me the menu card.",
+      "hi": "कृपया मुझे मेन्यू कार्ड दिखाएँ।"
+    },
+    {
+      "en": "We would like to order vegetarian food.",
+      "hi": "हम शाकाहारी खाना ऑर्डर करना चाहेंगे।"
+    },
+    {
+      "en": "Could we get a table by the window?",
+      "hi": "क्या हमें खिड़की के पास की टेबल मिल सकती है?"
+    },
+    {
+      "en": "The service here is really quick.",
+      "hi": "यहाँ की सर्विस वाकई बहुत तेज़ है।"
+    },
+    {
+      "en": "Please make it less oily and spicy.",
+      "hi": "कृपया इसे कम तेल और कम मसाले वाला बनाएं।"
+    },
+    {
+      "en": "Can I get a glass of lukewarm water?",
+      "hi": "क्या मुझे एक गिलास गुनगुना पानी मिल सकता है?"
+    },
+    {
+      "en": "Please bring the bill when you are free.",
+      "hi": "जब आप फ्री हों तो कृपया बिल ले आएं।"
+    },
+    {
+      "en": "Where is the luggage storage room?",
+      "hi": "सामान रखने का कमरा (लगेज रूम) कहाँ है?"
+    },
+    {
+      "en": "Call a cab for the airport at six.",
+      "hi": "छह बजे एयरपोर्ट के लिए एक कैब बुला देना।"
+    },
+    {
+      "en": "I left my charger in the hotel room.",
+      "hi": "मैं अपना चार्जर होटल के कमरे में भूल गया।"
+    },
+    {
+      "en": "Which places are famous to visit here?",
+      "hi": "यहाँ घूमने के लिए कौन सी जगहें मशहूर हैं?"
+    },
+    {
+      "en": "Thank you for the warm hospitality.",
+      "hi": "आपकी शानदार मेहमाननवाज़ी के लिए धन्यवाद।"
+    },
+    {
+      "en": "We enjoyed our stay very much.",
+      "hi": "हमें यहाँ रुककर बहुत अच्छा लगा।"
+    },
+    {
+      "en": "I will leave a good review online.",
+      "hi": "मैं ऑनलाइन एक अच्छा रिव्यू दूँगा।"
+    },
+    {
+      "en": "Please keep the room key at reception.",
+      "hi": "कृपया कमरे की चाबी रिसेप्शन पर रख दें।"
+    }
+  ],
+  "20": [
+    {
+      "en": "Tell me something about yourself.",
+      "hi": "मुझे अपने बारे में कुछ बताइए।"
+    },
+    {
+      "en": "What are your biggest strengths?",
+      "hi": "आपकी सबसे बड़ी ताकतें क्या हैं?"
+    },
+    {
+      "en": "Why do you want to join this company?",
+      "hi": "आप इस कंपनी से क्यों जुड़ना चाहते हैं?"
+    },
+    {
+      "en": "I am a quick learner and a team player.",
+      "hi": "मैं जल्दी सीखने वाला और टीम में काम करने वाला व्यक्ति हूँ।"
+    },
+    {
+      "en": "Where do you see yourself in five years?",
+      "hi": "आप खुद को पाँच साल बाद कहाँ देखते हैं?"
+    },
+    {
+      "en": "I have two years of relevant experience.",
+      "hi": "मेरे पास दो साल का संबंधित अनुभव है।"
+    },
+    {
+      "en": "Here is an updated copy of my resume.",
+      "hi": "यह मेरे रिज़्यूमे की अपडेटेड कॉपी है।"
+    },
+    {
+      "en": "Thank you for giving me this opportunity.",
+      "hi": "मुझे यह अवसर देने के लिए धन्यवाद।"
+    },
+    {
+      "en": "I am comfortable working in flexible shifts.",
+      "hi": "मैं लचीली शिफ्ट में काम करने के लिए सहज हूँ।"
+    },
+    {
+      "en": "When can I expect to hear back from you?",
+      "hi": "मैं आपसे कब तक जवाब की उम्मीद कर सकता हूँ?"
+    },
+    {
+      "en": "Stay calm and speak with confidence.",
+      "hi": "शांत रहो और आत्मविश्वास के साथ बोलो।"
+    },
+    {
+      "en": "Maintain polite eye contact while answering.",
+      "hi": "जवाब देते समय विनम्रता से आँखें मिलाकर बात करो।"
+    },
+    {
+      "en": "I am ready to learn new skills.",
+      "hi": "मैं नए कौशल सीखने के लिए तैयार हूँ।"
+    },
+    {
+      "en": "How do you handle work pressure?",
+      "hi": "आप काम के दबाव को कैसे संभालते हैं?"
+    },
+    {
+      "en": "I prioritize tasks based on urgency.",
+      "hi": "मैं ज़रूरत के हिसाब से कामों को प्राथमिकता देता हूँ।"
+    },
+    {
+      "en": "What are your salary expectations?",
+      "hi": "आपकी वेतन की उम्मीद क्या है?"
+    },
+    {
+      "en": "I am looking for a growth-oriented role.",
+      "hi": "मैं एक ऐसे रोल की तलाश में हूँ जिसमें आगे बढ़ने का मौका हो।"
+    },
+    {
+      "en": "Do you have any questions for us?",
+      "hi": "क्या आपके पास हमारे लिए कोई सवाल है?"
+    },
+    {
+      "en": "I look forward to working with your team.",
+      "hi": "मैं आपकी टीम के साथ काम करने के लिए उत्सुक हूँ।"
+    },
+    {
+      "en": "Have a great rest of the day.",
+      "hi": "आपका बाकी दिन शुभ हो।"
+    }
+  ],
+  "21": [
+    {
+      "en": "What is your return policy?",
+      "hi": "आपकी रिटर्न पॉलिसी क्या है?"
+    },
+    {
+      "en": "The package arrived in damaged condition.",
+      "hi": "पैकेज टूटी-फूटी हालत में आया।"
+    },
+    {
+      "en": "I received the wrong item.",
+      "hi": "मुझे गलत सामान मिला है।"
+    },
+    {
+      "en": "I would like to request a full refund.",
+      "hi": "मैं पूरा रिफंड लेना चाहता हूँ।"
+    },
+    {
+      "en": "When will my order be delivered?",
+      "hi": "मेरा ऑर्डर कब डिलीवर होगा?"
+    },
+    {
+      "en": "Can I track my shipment online?",
+      "hi": "क्या मैं अपना शिपमेंट ऑनलाइन ट्रैक कर सकता हूँ?"
+    },
+    {
+      "en": "Please apply this promo code.",
+      "hi": "कृपया यह प्रोमो कोड लागू करें।"
+    },
+    {
+      "en": "Is there any delivery charge?",
+      "hi": "क्या इसमें कोई डिलीवरी चार्ज है?"
+    },
+    {
+      "en": "I prefer cash on delivery.",
+      "hi": "मैं कैश ऑन डिलीवरी पसंद करता हूँ।"
+    },
+    {
+      "en": "The product is currently out of stock.",
+      "hi": "यह प्रोडक्ट अभी स्टॉक में नहीं है।"
+    },
+    {
+      "en": "Notify me when it is back in stock.",
+      "hi": "जब यह वापस स्टॉक में आए तो मुझे बताना।"
+    },
+    {
+      "en": "Please send the invoice to my email.",
+      "hi": "कृपया बिल (इनवॉइस) मेरे ईमेल पर भेज दें।"
+    },
+    {
+      "en": "I want to cancel my recent order.",
+      "hi": "मैं अपना हालिया ऑर्डर रद्द करना चाहता हूँ।"
+    },
+    {
+      "en": "How many days will the exchange take?",
+      "hi": "एक्सचेंज होने में कितने दिन लगेंगे?"
+    },
+    {
+      "en": "The quality of this fabric is very good.",
+      "hi": "इस कपड़े की क्वालिटी बहुत अच्छी है।"
+    },
+    {
+      "en": "This size does not fit me well.",
+      "hi": "यह साइज़ मुझे ठीक से फिट नहीं आ रहा है।"
+    },
+    {
+      "en": "Do you have a warranty on this product?",
+      "hi": "क्या इस प्रोडक्ट पर कोई वारंटी है?"
+    },
+    {
+      "en": "Please keep the original packaging safe.",
+      "hi": "कृपया असली पैकेजिंग को संभाल कर रखें।"
+    },
+    {
+      "en": "I placed the order two days ago.",
+      "hi": "मैंने दो दिन पहले ऑर्डर किया था।"
+    },
+    {
+      "en": "Thank you for resolving my issue quickly.",
+      "hi": "मेरी समस्या जल्दी सुलझाने के लिए धन्यवाद।"
+    }
+  ],
+  "22": [
+    {
+      "en": "Dinner is on the table, come fast.",
+      "hi": "खाना मेज़ पर लग गया है, जल्दी आओ।"
+    },
+    {
+      "en": "Who is at the front door?",
+      "hi": "मुख्य दरवाज़े पर कौन है?"
+    },
+    {
+      "en": "Please water the plants in the evening.",
+      "hi": "कृपया शाम को पौधों में पानी दे देना।"
+    },
+    {
+      "en": "Put your dirty clothes in the laundry basket.",
+      "hi": "अपने गंदे कपड़े लॉन्ड्री बास्केट में डालो।"
+    },
+    {
+      "en": "I am going to iron my shirt.",
+      "hi": "मैं अपनी शर्ट इस्त्री करने जा रहा हूँ।"
+    },
+    {
+      "en": "Did you lock the back door?",
+      "hi": "क्या तुमने पीछे का दरवाज़ा बंद कर दिया?"
+    },
+    {
+      "en": "The power went out ten minutes ago.",
+      "hi": "दस मिनट पहले बिजली चली गई।"
+    },
+    {
+      "en": "Please bring a candle and a matchbox.",
+      "hi": "कृपया एक मोमबत्ती और माचिस ले आओ।"
+    },
+    {
+      "en": "Sweep the floor before mopping.",
+      "hi": "पोंछा लगाने से पहले झाड़ू लगा लो।"
+    },
+    {
+      "en": "Don't throw wrappers on the floor.",
+      "hi": "कागज़ या रैपर फर्श पर मत फेंको।"
+    },
+    {
+      "en": "Take out the garbage before noon.",
+      "hi": "दोपहर से पहले कचरा बाहर फेंक देना।"
+    },
+    {
+      "en": "Fold the bedsheet neatly.",
+      "hi": "चादर को अच्छे से तह करके रखो।"
+    },
+    {
+      "en": "My slippers are under the bed.",
+      "hi": "मेरी चप्पलें बिस्तर के नीचे हैं।"
+    },
+    {
+      "en": "Have you paid the electricity bill?",
+      "hi": "क्या तुमने बिजली का बिल भर दिया?"
+    },
+    {
+      "en": "The water tank is overflowing.",
+      "hi": "पानी की टंकी भरकर बह रही है।"
+    },
+    {
+      "en": "Turn off the water motor immediately.",
+      "hi": "तुरंत पानी की मोटर बंद कर दो।"
+    },
+    {
+      "en": "Hang the wet towels outside to dry.",
+      "hi": "गीले तौलिए सूखने के लिए बाहर टांग दो।"
+    },
+    {
+      "en": "Keep the keys in the drawer.",
+      "hi": "चाबियाँ दराज़ में रख दो।"
+    },
+    {
+      "en": "Guests are coming over tonight.",
+      "hi": "आज रात मेहमान आने वाले हैं।"
+    },
+    {
+      "en": "Let's decorate the living room.",
+      "hi": "चलो बैठक (लिविंग रूम) को सजाते हैं।"
+    }
+  ],
+  "23": [
+    {
+      "en": "We have been friends since childhood.",
+      "hi": "हम बचपन से दोस्त हैं।"
+    },
+    {
+      "en": "Thank you for always standing by me.",
+      "hi": "हमेशा मेरा साथ देने के लिए धन्यवाद।"
+    },
+    {
+      "en": "I truly value our friendship.",
+      "hi": "मैं सच में हमारी दोस्ती की कद्र करता हूँ।"
+    },
+    {
+      "en": "Let's plan a reunion soon.",
+      "hi": "चलो जल्द ही फिर से मिलने का प्लान बनाते हैं।"
+    },
+    {
+      "en": "I missed you a lot yesterday.",
+      "hi": "कल मुझे तुम्हारी बहुत याद आई।"
+    },
+    {
+      "en": "You can always count on me.",
+      "hi": "तुम हमेशा मुझ पर भरोसा कर सकते हो।"
+    },
+    {
+      "en": "Don't let misunderstandings ruin things.",
+      "hi": "गलतफहमियों को रिश्ता खराब मत करने दो।"
+    },
+    {
+      "en": "I am always here to listen to you.",
+      "hi": "मैं तुम्हारी बात सुनने के लिए हमेशा यहाँ हूँ।"
+    },
+    {
+      "en": "We should spend more time together.",
+      "hi": "हमें साथ में ज़्यादा समय बिताना चाहिए।"
+    },
+    {
+      "en": "She is very kind and understanding.",
+      "hi": "वह बहुत दयालु और समझदार है।"
+    },
+    {
+      "en": "Respect is the foundation of any bond.",
+      "hi": "सम्मान किसी भी रिश्ते की नींव होता है।"
+    },
+    {
+      "en": "Sorry if I said something wrong.",
+      "hi": "माफ़ करना अगर मैंने कुछ गलत कह दिया हो।"
+    },
+    {
+      "en": "Let's forgive each other and smile.",
+      "hi": "चलो एक-दूसरे को माफ़ करते हैं और मुस्कुराते हैं।"
+    },
+    {
+      "en": "True friends are hard to find.",
+      "hi": "सच्चे दोस्त मुश्किल से मिलते हैं।"
+    },
+    {
+      "en": "You always bring a smile to my face.",
+      "hi": "तुम हमेशा मेरे चेहरे पर मुस्कान लाते हो।"
+    },
+    {
+      "en": "I trust you completely.",
+      "hi": "मुझे तुम पर पूरा भरोसा है।"
+    },
+    {
+      "en": "Call me whenever you feel lonely.",
+      "hi": "जब भी अकेला महसूस करो मुझे कॉल करना।"
+    },
+    {
+      "en": "Your parents must be very proud of you.",
+      "hi": "तुम्हारे माता-पिता को तुम पर बहुत गर्व होगा।"
+    },
+    {
+      "en": "Take good care of your younger brother.",
+      "hi": "अपने छोटे भाई का अच्छे से ख्याल रखना।"
+    },
+    {
+      "en": "Family always comes first.",
+      "hi": "परिवार हमेशा सबसे पहले आता है।"
+    }
+  ],
+  "24": [
+    {
+      "en": "I need to focus on my career goals.",
+      "hi": "मुझे अपने करियर के लक्ष्यों पर ध्यान देने की ज़रूरत है।"
+    },
+    {
+      "en": "Stop procrastinating and start today.",
+      "hi": "काम टालना बंद करो और आज ही शुरू करो।"
+    },
+    {
+      "en": "Small steps lead to big results.",
+      "hi": "छोटे कदम बड़े नतीजों की ओर ले जाते हैं।"
+    },
+    {
+      "en": "Stay consistent with your daily routine.",
+      "hi": "अपनी रोज़ाना की दिनचर्या में नियमित रहो।"
+    },
+    {
+      "en": "Don't compare yourself with others.",
+      "hi": "अपनी तुलना दूसरों से मत करो।"
+    },
+    {
+      "en": "Learn from your past failures.",
+      "hi": "अपनी पिछली असफलताओं से सीखो।"
+    },
+    {
+      "en": "Success requires patience and discipline.",
+      "hi": "सफलता के लिए धैर्य और अनुशासन चाहिए।"
+    },
+    {
+      "en": "Wake up with a clear purpose.",
+      "hi": "एक स्पष्ट उद्देश्य के साथ जागो।"
+    },
+    {
+      "en": "Read at least ten pages every day.",
+      "hi": "हर दिन कम से कम दस पेज पढ़ो।"
+    },
+    {
+      "en": "Surround yourself with positive people.",
+      "hi": "खुद को सकारात्मक लोगों से घेरे रखो।"
+    },
+    {
+      "en": "Your only competition is yourself.",
+      "hi": "आपका एकमात्र मुकाबला खुद से है।"
+    },
+    {
+      "en": "Don't be afraid to take calculated risks.",
+      "hi": "सोच-समझकर जोखिम लेने से मत डरो।"
+    },
+    {
+      "en": "Celebrate your small achievements too.",
+      "hi": "अपनी छोटी उपलब्धियों का भी जश्न मनाओ।"
+    },
+    {
+      "en": "Keep improving yourself a little every day.",
+      "hi": "हर दिन खुद को थोड़ा-थोड़ा बेहतर बनाते रहो।"
+    },
+    {
+      "en": "Confidence comes from preparation.",
+      "hi": "आत्मविश्वास तैयारी से आता है।"
+    },
+    {
+      "en": "Write down your goals on paper.",
+      "hi": "अपने लक्ष्यों को कागज़ पर लिख लो।"
+    },
+    {
+      "en": "Avoid distractions while working.",
+      "hi": "काम करते समय ध्यान भटकाने वाली चीज़ों से बचो।"
+    },
+    {
+      "en": "Every expert was once a beginner.",
+      "hi": "हर विशेषज्ञ कभी एक शुरुआती ही था।"
+    },
+    {
+      "en": "Action speaks louder than words.",
+      "hi": "बातों से ज़्यादा काम बोलता है।"
+    },
+    {
+      "en": "You are capable of achieving great things.",
+      "hi": "आप महान चीज़ें हासिल करने में सक्षम हैं।"
+    }
+  ],
+  "25": [
+    {
+      "en": "Please call an ambulance immediately!",
+      "hi": "कृपया तुरंत एम्बुलेंस बुलाओ!"
+    },
+    {
+      "en": "Is everyone safe in the building?",
+      "hi": "क्या इमारत में सब सुरक्षित हैं?"
+    },
+    {
+      "en": "Someone stole my wallet in the crowd.",
+      "hi": "भीड़ में किसी ने मेरा पर्स चुरा लिया।"
+    },
+    {
+      "en": "I need to go to the nearest police station.",
+      "hi": "मुझे नज़दीकी पुलिस स्टेशन जाना है।"
+    },
+    {
+      "en": "Don't panic, stay calm and alert.",
+      "hi": "घबराओ मत, शांत और सतर्क रहो।"
+    },
+    {
+      "en": "Help! There is a fire on the second floor.",
+      "hi": "बचाओ! दूसरी मंज़िल पर आग लग गई है।"
+    },
+    {
+      "en": "Use the stairs instead of the elevator.",
+      "hi": "लिफ्ट के बजाय सीढ़ियों का इस्तेमाल करो।"
+    },
+    {
+      "en": "Do you have a first-aid kit here?",
+      "hi": "क्या यहाँ फर्स्ट-एड किट है?"
+    },
+    {
+      "en": "He fainted suddenly on the road.",
+      "hi": "वह सड़क पर अचानक बेहोश हो गया।"
+    },
+    {
+      "en": "Please clear the way for the doctor.",
+      "hi": "कृपया डॉक्टर के लिए रास्ता खाली कर दें।"
+    },
+    {
+      "en": "My phone has been lost somewhere.",
+      "hi": "मेरा फ़ोन कहीं खो गया है।"
+    },
+    {
+      "en": "Can I borrow your phone for an urgent call?",
+      "hi": "क्या मैं एक ज़रूरी कॉल के लिए आपका फ़ोन ले सकता हूँ?"
+    },
+    {
+      "en": "Keep emergency numbers saved on speed dial.",
+      "hi": "आपातकालीन नंबर स्पीड डायल पर सेव रखो।"
+    },
+    {
+      "en": "Please watch my bag for a minute.",
+      "hi": "कृपया एक मिनट के लिए मेरे बैग पर नज़र रखें।"
+    },
+    {
+      "en": "Stay away from the live electric wire.",
+      "hi": "बिजली के खुले तार से दूर रहो।"
+    },
+    {
+      "en": "Lock all the doors before going to sleep.",
+      "hi": "सोने से पहले सभी दरवाज़े बंद कर लो।"
+    },
+    {
+      "en": "Never share your bank details with strangers.",
+      "hi": "अजनबियों के साथ कभी अपनी बैंक डिटेल साझा न करें।"
+    },
+    {
+      "en": "Walk on the footpath for safety.",
+      "hi": "सुरक्षा के लिए फुटपाथ पर चलो।"
+    },
+    {
+      "en": "Please report this incident right away.",
+      "hi": "कृपया इस घटना की तुरंत रिपोर्ट करें।"
+    },
+    {
+      "en": "Thank God everyone is unhurt.",
+      "hi": "भगवान का शुक्र है कि किसी को चोट नहीं आई।"
+    }
+  ],
+  "26": [
+    {
+      "en": "Good manners reflect your upbringing.",
+      "hi": "अच्छे संस्कार आपकी परवरिश को दर्शाते हैं।"
+    },
+    {
+      "en": "Please say thank you when someone helps you.",
+      "hi": "जब कोई आपकी मदद करे तो कृपया धन्यवाद कहें।"
+    },
+    {
+      "en": "Hold the door open for the person behind you.",
+      "hi": "अपने पीछे वाले व्यक्ति के लिए दरवाज़ा खुला रखें।"
+    },
+    {
+      "en": "Don't stare at strangers.",
+      "hi": "अजनबियों को घूरकर मत देखो।"
+    },
+    {
+      "en": "Cover your mouth when you cough or sneeze.",
+      "hi": "खाँसते या छींकते समय अपना मुँह ढक लो।"
+    },
+    {
+      "en": "Chew your food with your mouth closed.",
+      "hi": "अपना खाना मुँह बंद करके चबाओ।"
+    },
+    {
+      "en": "Wait for your turn patiently.",
+      "hi": "धैर्यपूर्वक अपनी बारी का इंतज़ार करो।"
+    },
+    {
+      "en": "Don't speak with your mouth full.",
+      "hi": "मुँह भरा होने पर बात मत करो।"
+    },
+    {
+      "en": "Respect everyone's personal space.",
+      "hi": "हर किसी के निजी दायरे का सम्मान करो।"
+    },
+    {
+      "en": "Apologize sincerely when you are wrong.",
+      "hi": "जब आप गलत हों तो सच्चे दिल से माफ़ी मांगें।"
+    },
+    {
+      "en": "Keep your phone on silent in the library.",
+      "hi": "लाइब्रेरी में अपना फ़ोन साइलेंट पर रखो।"
+    },
+    {
+      "en": "Don't put your elbows on the dining table.",
+      "hi": "खाने की मेज़ पर अपनी कोहनियाँ मत रखो।"
+    },
+    {
+      "en": "Offer your seat to elderly people.",
+      "hi": "बुजुर्ग लोगों को अपनी सीट दे दो।"
+    },
+    {
+      "en": "Return borrowed things on time.",
+      "hi": "उधार ली हुई चीज़ें समय पर वापस कर दो।"
+    },
+    {
+      "en": "Never boast about your wealth.",
+      "hi": "अपनी दौलत का कभी दिखावा मत करो।"
+    },
+    {
+      "en": "Listen actively when others are talking.",
+      "hi": "जब दूसरे बोल रहे हों तो ध्यान से सुनो।"
+    },
+    {
+      "en": "Dress appropriately for the occasion.",
+      "hi": "अवसर के अनुसार उचित कपड़े पहनो।"
+    },
+    {
+      "en": "Greet your neighbors with a smile.",
+      "hi": "अपने पड़ोसियों का मुस्कान के साथ अभिवादन करो।"
+    },
+    {
+      "en": "Avoid gossiping about other people.",
+      "hi": "दूसरों की बुराई या गपशप करने से बचो।"
+    },
+    {
+      "en": "Kindness costs nothing at all.",
+      "hi": "दयालुता में कुछ भी खर्च नहीं होता।"
+    }
+  ],
+  "27": [
+    {
+      "en": "We should protect our environment.",
+      "hi": "हमें अपने पर्यावरण की रक्षा करनी चाहिए।"
+    },
+    {
+      "en": "Plant more trees to keep the air clean.",
+      "hi": "हवा को साफ रखने के लिए ज़्यादा पेड़ लगाओ।"
+    },
+    {
+      "en": "Stop using single-use plastic bags.",
+      "hi": "सिंगल-यूज़ प्लास्टिक बैग का इस्तेमाल बंद करो।"
+    },
+    {
+      "en": "Always throw waste in the dustbin.",
+      "hi": "कचरा हमेशा कूड़ेदान में ही डालो।"
+    },
+    {
+      "en": "Save electricity by turning off unused lights.",
+      "hi": "बेकार जलती लाइटें बंद करके बिजली बचाओ।"
+    },
+    {
+      "en": "Every single drop of water counts.",
+      "hi": "पानी की हर एक बूँद कीमती होती है।"
+    },
+    {
+      "en": "Separate dry and wet garbage at home.",
+      "hi": "घर पर सूखा और गीला कचरा अलग-अलग रखो।"
+    },
+    {
+      "en": "Pollution is harming our health badly.",
+      "hi": "प्रदूषण हमारी सेहत को बुरी तरह नुकसान पहुँचा रहा है।"
+    },
+    {
+      "en": "Use public transport whenever possible.",
+      "hi": "जब भी संभव हो सार्वजनिक परिवहन का उपयोग करो।"
+    },
+    {
+      "en": "Recycle paper, glass, and plastic.",
+      "hi": "कागज़, काँच और प्लास्टिक को रीसायकल करो।"
+    },
+    {
+      "en": "Don't burn dry leaves in the open.",
+      "hi": "खुले में सूखे पत्ते मत जलाओ।"
+    },
+    {
+      "en": "Switch to solar energy to save the planet.",
+      "hi": "धरती को बचाने के लिए सौर ऊर्जा का उपयोग करें।"
+    },
+    {
+      "en": "Carry a cloth bag for grocery shopping.",
+      "hi": "किराने की खरीदारी के लिए कपड़े का थैला ले जाओ।"
+    },
+    {
+      "en": "Protect wildlife and their natural habitats.",
+      "hi": "वन्यजीवों और उनके प्राकृतिक आवास की रक्षा करो।"
+    },
+    {
+      "en": "Deforestation is a serious global problem.",
+      "hi": "पेड़ों की कटाई एक गंभीर वैश्विक समस्या है।"
+    },
+    {
+      "en": "Walk or cycle for short distances.",
+      "hi": "कम दूरी के लिए पैदल चलो या साइकिल चलाओ।"
+    },
+    {
+      "en": "Clean rivers are essential for life.",
+      "hi": "जीवन के लिए साफ नदियाँ बेहद ज़रूरी हैं।"
+    },
+    {
+      "en": "Reduce food waste as much as you can.",
+      "hi": "जहाँ तक हो सके खाने की बर्बादी कम करो।"
+    },
+    {
+      "en": "Fix leaking taps immediately.",
+      "hi": "टपकते हुए नलों को तुरंत ठीक करवाओ।"
+    },
+    {
+      "en": "Nature gives us everything we need.",
+      "hi": "प्रकृति हमें वह सब कुछ देती है जिसकी हमें ज़रूरत है।"
+    }
+  ],
+  "28": [
+    {
+      "en": "Speak English without any fear of mistakes.",
+      "hi": "गलतियों के डर के बिना अंग्रेज़ी बोलो।"
+    },
+    {
+      "en": "Practice speaking in front of the mirror.",
+      "hi": "आईने के सामने बोलने का अभ्यास करो।"
+    },
+    {
+      "en": "Try to think directly in English.",
+      "hi": "सीधे अंग्रेज़ी में सोचने की कोशिश करो।"
+    },
+    {
+      "en": "Learn five new words every single day.",
+      "hi": "हर एक दिन पाँच नए शब्द सीखो।"
+    },
+    {
+      "en": "Watch English movies with subtitles.",
+      "hi": "सबटाइटल के साथ अंग्रेज़ी फ़िल्में देखो।"
+    },
+    {
+      "en": "Read English newspapers aloud every morning.",
+      "hi": "हर सुबह अंग्रेज़ी अखबार ज़ोर से पढ़ो।"
+    },
+    {
+      "en": "Record your voice and listen to it.",
+      "hi": "अपनी आवाज़ रिकॉर्ड करो और उसे सुनो।"
+    },
+    {
+      "en": "Fluency comes with regular daily practice.",
+      "hi": "बोलने में प्रवाह रोज़ाना के नियमित अभ्यास से आता है।"
+    },
+    {
+      "en": "Don't hesitate while speaking to others.",
+      "hi": "दूसरों से बात करते समय हिचकिचाओ मत।"
+    },
+    {
+      "en": "Write a short diary entry every night.",
+      "hi": "हर रात एक छोटी सी डायरी ज़रूर लिखो।"
+    },
+    {
+      "en": "Focus on pronunciation and clarity.",
+      "hi": "उच्चारण और स्पष्टता पर ध्यान दो।"
+    },
+    {
+      "en": "Ask questions whenever you have a doubt.",
+      "hi": "जब भी कोई शंका हो, सवाल पूछो।"
+    },
+    {
+      "en": "Listen to English podcasts while traveling.",
+      "hi": "यात्रा करते समय अंग्रेज़ी पॉडकास्ट सुनो।"
+    },
+    {
+      "en": "Use simple sentences in the beginning.",
+      "hi": "शुरुआत में आसान वाक्यों का इस्तेमाल करो।"
+    },
+    {
+      "en": "Slow down if you speak too fast.",
+      "hi": "अगर तुम बहुत तेज़ बोलते हो तो थोड़ा धीमा बोलो।"
+    },
+    {
+      "en": "Keep a small pocket dictionary with you.",
+      "hi": "अपने साथ एक छोटी पॉकेट डिक्शनरी रखो।"
+    },
+    {
+      "en": "Revision is the key to remembering words.",
+      "hi": "शब्दों को याद रखने की कुंजी दोहराना (रिवीज़न) है।"
+    },
+    {
+      "en": "Speak with friends who want to learn.",
+      "hi": "ऐसे दोस्तों से बात करो जो सीखना चाहते हैं।"
+    },
+    {
+      "en": "Celebrate your progress every week.",
+      "hi": "हर हफ्ते अपनी तरक्की का जश्न मनाओ।"
+    },
+    {
+      "en": "Consistency beats perfection every time.",
+      "hi": "नियमितता हर बार पूर्णता से बेहतर होती है।"
+    }
+  ],
+  "29": [
+    {
+      "en": "It is a blessing in disguise.",
+      "hi": "यह बुरा दिखने वाला असल में अच्छा अवसर है।"
+    },
+    {
+      "en": "Don't judge a book by its cover.",
+      "hi": "किसी के बाहरी रूप से उसका अंदाज़ा मत लगाओ।"
+    },
+    {
+      "en": "That was a piece of cake.",
+      "hi": "वह बहुत ही आसान काम था।"
+    },
+    {
+      "en": "Once in a blue moon, he visits us.",
+      "hi": "वह बहुत ही कभी-कभार हमसे मिलने आता है।"
+    },
+    {
+      "en": "Call it a day and go home.",
+      "hi": "आज का काम यहीं खत्म करो और घर जाओ।"
+    },
+    {
+      "en": "Speak of the devil and he appears.",
+      "hi": "नाम लिया और शैतान हाज़िर हो गया।"
+    },
+    {
+      "en": "No pain, no gain.",
+      "hi": "बिना मेहनत के कुछ नहीं मिलता।"
+    },
+    {
+      "en": "Hit the nail on the head.",
+      "hi": "बिल्कुल सही बात कहना।"
+    },
+    {
+      "en": "Break a leg for your performance!",
+      "hi": "अपनी परफॉर्मेंस के लिए शुभकामनाएँ!"
+    },
+    {
+      "en": "Bite off more than you can chew.",
+      "hi": "अपनी क्षमता से ज़्यादा काम ले लेना।"
+    },
+    {
+      "en": "Don't cry over spilled milk.",
+      "hi": "जो हो गया उस पर पछताने का कोई फायदा नहीं।"
+    },
+    {
+      "en": "A stitch in time saves nine.",
+      "hi": "समय पर किया गया उपाय बड़ी मुसीबत से बचाता है।"
+    },
+    {
+      "en": "Where there is a will, there is a way.",
+      "hi": "जहाँ चाह है, वहाँ राह है।"
+    },
+    {
+      "en": "Slow and steady wins the race.",
+      "hi": "धीमी और लगातार चाल से ही जीत मिलती है।"
+    },
+    {
+      "en": "Honesty is the best policy.",
+      "hi": "ईमानदारी सबसे अच्छी नीति है।"
+    },
+    {
+      "en": "All that glitters is not gold.",
+      "hi": "हर चमकने वाली चीज़ सोना नहीं होती।"
+    },
+    {
+      "en": "Every cloud has a silver lining.",
+      "hi": "हर बुरे समय में कुछ अच्छा छुपा होता है।"
+    },
+    {
+      "en": "Make hay while the sun shines.",
+      "hi": "मौके का पूरा फायदा उठाओ।"
+    },
+    {
+      "en": "Look before you leap.",
+      "hi": "कोई भी कदम उठाने से पहले अच्छे से सोच लो।"
+    },
+    {
+      "en": "Better safe than sorry.",
+      "hi": "बाद में पछताने से पहले ही सावधान रहना बेहतर है।"
+    }
+  ],
+  "30": [
+    {
+      "en": "Congratulations on completing thirty days!",
+      "hi": "तीस दिन पूरे करने पर आपको बहुत-बहुत बधाई!"
+    },
+    {
+      "en": "You have built a strong daily habit.",
+      "hi": "आपने एक मज़बूत रोज़ाना की आदत बना ली है।"
+    },
+    {
+      "en": "Keep revising all six hundred sentences.",
+      "hi": "सभी छह सौ वाक्यों को दोहराते रहो।"
+    },
+    {
+      "en": "Notice how much your confidence has grown.",
+      "hi": "देखो आपका आत्मविश्वास कितना बढ़ गया है।"
+    },
+    {
+      "en": "This is not the end, it is just the start.",
+      "hi": "यह अंत नहीं है, यह तो बस शुरुआत है।"
+    },
+    {
+      "en": "Start using these sentences in real life.",
+      "hi": "इन वाक्यों का असली ज़िंदगी में इस्तेमाल शुरू करो।"
+    },
+    {
+      "en": "Help your friends learn English too.",
+      "hi": "अपने दोस्तों को भी अंग्रेज़ी सीखने में मदद करो।"
+    },
+    {
+      "en": "Be proud of your dedication and patience.",
+      "hi": "अपनी लगन और धैर्य पर गर्व करो।"
+    },
+    {
+      "en": "Language learning is a lifelong journey.",
+      "hi": "भाषा सीखना जीवन भर चलने वाली यात्रा है।"
+    },
+    {
+      "en": "Challenge yourself with harder topics now.",
+      "hi": "अब खुद को और कठिन विषयों के साथ चुनौती दो।"
+    },
+    {
+      "en": "Stay curious and keep asking questions.",
+      "hi": "जिज्ञासु बने रहो और सवाल पूछते रहो।"
+    },
+    {
+      "en": "Never forget why you started this journey.",
+      "hi": "कभी मत भूलो कि तुमने यह सफर क्यों शुरू किया था।"
+    },
+    {
+      "en": "Make English a natural part of your day.",
+      "hi": "अंग्रेज़ी को अपने दिन का स्वाभाविक हिस्सा बनाओ।"
+    },
+    {
+      "en": "You are ready for real conversations now.",
+      "hi": "अब आप असली बातचीत के लिए पूरी तरह तैयार हैं।"
+    },
+    {
+      "en": "Thank you for practicing every single day.",
+      "hi": "हर एक दिन अभ्यास करने के लिए धन्यवाद।"
+    },
+    {
+      "en": "Believe that you can speak fluently.",
+      "hi": "विश्वास रखो कि आप धाराप्रवाह बोल सकते हो।"
+    },
+    {
+      "en": "Share your learning story with others.",
+      "hi": "अपनी सीखने की कहानी दूसरों के साथ साझा करो।"
+    },
+    {
+      "en": "Keep setting new and bigger goals.",
+      "hi": "नए और बड़े लक्ष्य तय करते रहो।"
+    },
+    {
+      "en": "Wishing you endless success ahead.",
+      "hi": "आपको आगे की अनंत सफलता की शुभकामनाएँ।"
+    },
+    {
+      "en": "Keep shining and keep learning!",
+      "hi": "चमकते रहो और सीखते रहो!"
+    }
+  ]
+}

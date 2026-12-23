@@ -1,0 +1,4498 @@
+{
+  "1": {
+    "title": "Simple Present Tense",
+    "id": "पहचान: ता है, ती है, ते हैं",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + V1/V5 (s/es) + Obj",
+        "ex": [
+          "She reads a book daily. (वह रोज़ एक किताब पढ़ती है।)",
+          "They play cricket in the evening. (वे शाम को क्रिकेट खेलते हैं।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + do/does + not + V1 + Obj",
+        "ex": [
+          "She does not read a book daily. (वह रोज़ किताब नहीं पढ़ती है।)",
+          "They do not play cricket. (वे क्रिकेट नहीं खेलते हैं।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Do/Does + Sub + V1 + Obj?",
+        "ex": [
+          "Does she read a book daily? (क्या वह रोज़ किताब पढ़ती है?)",
+          "Do they play cricket? (क्या वे क्रिकेट खेलते हैं?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + do/does + Sub + V1 + Obj?",
+        "ex": [
+          "Why does she read a book daily? (वह रोज़ किताब क्यों पढ़ती है?)",
+          "Where do they play cricket? (वे क्रिकेट कहाँ खेलते हैं?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She ___ to school every day.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ],
+        "ans": 1,
+        "exp": "Singular subject 'She' ke saath V5 (goes) lagta hai."
+      },
+      {
+        "q": "They ___ not like spicy food.",
+        "options": [
+          "do",
+          "does",
+          "is",
+          "are"
+        ],
+        "ans": 0,
+        "exp": "Plural subject 'They' ke saath negative mein 'do' lagta hai."
+      },
+      {
+        "q": "___ he play the guitar?",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Has"
+        ],
+        "ans": 1,
+        "exp": "Singular subject 'he' ke saath interrogative mein 'Does' lagta hai."
+      },
+      {
+        "q": "The sun ___ in the east.",
+        "options": [
+          "rise",
+          "rises",
+          "rising",
+          "rose"
+        ],
+        "ans": 1,
+        "exp": "Universal truth ke liye Simple Present (rises) use hota hai."
+      },
+      {
+        "q": "I ___ coffee every morning.",
+        "options": [
+          "drink",
+          "drinks",
+          "drinking",
+          "drank"
+        ],
+        "ans": 0,
+        "exp": "'I' ke saath V1 (drink) lagta hai."
+      },
+      {
+        "q": "My mother ___ delicious food.",
+        "options": [
+          "cook",
+          "cooks",
+          "cooking",
+          "cooked"
+        ],
+        "ans": 1,
+        "exp": "Singular subject 'My mother' ke saath V5 (cooks) lagta hai."
+      },
+      {
+        "q": "Why ___ you wake up so late?",
+        "options": [
+          "does",
+          "do",
+          "are",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "'You' ke saath WH-question mein 'do' lagta hai."
+      },
+      {
+        "q": "He does not ___ lies.",
+        "options": [
+          "tells",
+          "tell",
+          "telling",
+          "told"
+        ],
+        "ans": 1,
+        "exp": "'does not' ke baad hamesha V1 (tell) aata hai."
+      },
+      {
+        "q": "Water ___ at 100 degrees Celsius.",
+        "options": [
+          "boil",
+          "boils",
+          "boiling",
+          "boiled"
+        ],
+        "ans": 1,
+        "exp": "Scientific fact ke liye singular verb 'boils' use hota hai."
+      },
+      {
+        "q": "Do we ___ any homework today?",
+        "options": [
+          "has",
+          "have",
+          "having",
+          "had"
+        ],
+        "ans": 1,
+        "exp": "'Do' ke saath main verb base form 'have' aata hai."
+      }
+    ]
+  },
+  "2": {
+    "title": "Present Continuous Tense",
+    "id": "पहचान: रहा है, रही है, रहे हैं",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + is/am/are + V1+ing + Obj",
+        "ex": [
+          "I am learning English now. (मैं अभी अंग्रेज़ी सीख रहा हूँ।)",
+          "He is watching TV. (वह टीवी देख रहा है।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + is/am/are + not + V1+ing + Obj",
+        "ex": [
+          "I am not sleeping. (मैं सो नहीं रहा हूँ।)",
+          "They are not studying. (वे पढ़ाई नहीं कर रहे हैं।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Is/Am/Are + Sub + V1+ing + Obj?",
+        "ex": [
+          "Are you coming with us? (क्या आप हमारे साथ आ रहे हैं?)",
+          "Is it raining outside? (क्या बाहर बारिश हो रही है?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + is/am/are + Sub + V1+ing + Obj?",
+        "ex": [
+          "What are you doing here? (आप यहाँ क्या कर रहे हैं?)",
+          "Where is she going? (वह कहाँ जा रही है?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Look! The birds ___ in the sky.",
+        "options": [
+          "is flying",
+          "are flying",
+          "flies",
+          "fly"
+        ],
+        "ans": 1,
+        "exp": "Plural subject 'birds' ke saath 'are flying' lagta hai."
+      },
+      {
+        "q": "I ___ a letter right now.",
+        "options": [
+          "is writing",
+          "am writing",
+          "are writing",
+          "write"
+        ],
+        "ans": 1,
+        "exp": "'I' ke saath 'am' + V-ing lagta hai."
+      },
+      {
+        "q": "She is not ___ to the party.",
+        "options": [
+          "come",
+          "comes",
+          "coming",
+          "came"
+        ],
+        "ans": 2,
+        "exp": "'is not' ke baad V-ing (coming) aata hai."
+      },
+      {
+        "q": "___ they playing football?",
+        "options": [
+          "Is",
+          "Am",
+          "Are",
+          "Do"
+        ],
+        "ans": 2,
+        "exp": "Plural subject 'they' ke saath 'Are' lagta hai."
+      },
+      {
+        "q": "What ___ your brother doing?",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "ans": 0,
+        "exp": "Singular subject 'your brother' ke saath 'is' lagta hai."
+      },
+      {
+        "q": "It is ___ heavily outside.",
+        "options": [
+          "rain",
+          "rains",
+          "raining",
+          "rained"
+        ],
+        "ans": 2,
+        "exp": "Continuous tense mein V-ing (raining) use hota hai."
+      },
+      {
+        "q": "We ___ for the bus at the moment.",
+        "options": [
+          "is waiting",
+          "are waiting",
+          "am waiting",
+          "waits"
+        ],
+        "ans": 1,
+        "exp": "'We' ke saath 'are waiting' aata hai."
+      },
+      {
+        "q": "Why ___ you shouting at me?",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "do"
+        ],
+        "ans": 2,
+        "exp": "'You' ke saath 'are' lagta hai."
+      },
+      {
+        "q": "The baby is ___ peacefully.",
+        "options": [
+          "sleep",
+          "sleeps",
+          "sleeping",
+          "slept"
+        ],
+        "ans": 2,
+        "exp": "Auxiliary 'is' ke baad V-ing (sleeping) lagta hai."
+      },
+      {
+        "q": "Who ___ knocking at the door?",
+        "options": [
+          "am",
+          "are",
+          "is",
+          "do"
+        ],
+        "ans": 2,
+        "exp": "'Who' ko generally singular maan kar 'is' lagta hai."
+      }
+    ]
+  },
+  "3": {
+    "title": "Present Perfect Tense",
+    "id": "पहचान: चुका है, चुकी है, चुके हैं / लिया है",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + has/have + V3 + Obj",
+        "ex": [
+          "I have completed my work. (मैंने अपना काम पूरा कर लिया है।)",
+          "She has cooked dinner. (वह खाना बना चुकी है।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + has/have + not + V3 + Obj",
+        "ex": [
+          "I have not seen this movie. (मैंने यह फ़िल्म नहीं देखी है।)",
+          "He has not arrived yet. (वह अभी तक नहीं पहुँचा है।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Has/Have + Sub + V3 + Obj?",
+        "ex": [
+          "Have you eaten lunch? (क्या आपने दोपहर का खाना खा लिया है?)",
+          "Has she called you? (क्या उसने तुम्हें कॉल किया है?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + has/have + Sub + V3 + Obj?",
+        "ex": [
+          "Where have you kept the keys? (आपने चाबियाँ कहाँ रखी हैं?)",
+          "Why has he left early? (वह जल्दी क्यों चला गया है?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I ___ already finished my homework.",
+        "options": [
+          "has",
+          "have",
+          "am",
+          "was"
+        ],
+        "ans": 1,
+        "exp": "'I' ke saath 'have' + V3 use hota hai."
+      },
+      {
+        "q": "She has ___ to Delhi.",
+        "options": [
+          "go",
+          "went",
+          "gone",
+          "going"
+        ],
+        "ans": 2,
+        "exp": "'has' ke saath verb ki third form 'gone' lagti hai."
+      },
+      {
+        "q": "They ___ not received the email yet.",
+        "options": [
+          "has",
+          "have",
+          "are",
+          "did"
+        ],
+        "ans": 1,
+        "exp": "'They' ke saath 'have' lagta hai."
+      },
+      {
+        "q": "___ you ever visited Jaipur?",
+        "options": [
+          "Has",
+          "Have",
+          "Did",
+          "Are"
+        ],
+        "ans": 1,
+        "exp": "'You' ke saath experience poochhne ke liye 'Have' lagta hai."
+      },
+      {
+        "q": "He has ___ a new car.",
+        "options": [
+          "buy",
+          "buys",
+          "buying",
+          "bought"
+        ],
+        "ans": 3,
+        "exp": "'Buy' ki third form 'bought' hoti hai."
+      },
+      {
+        "q": "We have ___ in this house since 2020.",
+        "options": [
+          "live",
+          "lives",
+          "lived",
+          "living"
+        ],
+        "ans": 2,
+        "exp": "'have' ke saath V3 (lived) aata hai."
+      },
+      {
+        "q": "Who has ___ my pen?",
+        "options": [
+          "take",
+          "took",
+          "taken",
+          "taking"
+        ],
+        "ans": 2,
+        "exp": "'Take' ki third form 'taken' hoti hai."
+      },
+      {
+        "q": "The train ___ just left the platform.",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "was"
+        ],
+        "ans": 1,
+        "exp": "Singular subject 'The train' ke saath 'has' lagta hai."
+      },
+      {
+        "q": "Why have you ___ the window?",
+        "options": [
+          "break",
+          "broke",
+          "broken",
+          "breaking"
+        ],
+        "ans": 2,
+        "exp": "'Break' ki third form 'broken' hoti hai."
+      },
+      {
+        "q": "She ___ not called me since morning.",
+        "options": [
+          "have",
+          "has",
+          "did",
+          "is"
+        ],
+        "ans": 1,
+        "exp": "'She' ke saath 'has' use hota hai."
+      }
+    ]
+  },
+  "4": {
+    "title": "Present Perfect Continuous Tense",
+    "id": "पहचान: से रहा है, से रही है, से रहे हैं (time given)",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + has/have + been + V1+ing + Obj + since/for + time",
+        "ex": [
+          "She has been reading since morning. (वह सुबह से पढ़ रही है।)",
+          "They have been living here for five years. (वे पाँच साल से यहाँ रह रहे हैं।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + has/have + not + been + V1+ing + Obj + since/for + time",
+        "ex": [
+          "He has not been working for two days. (वह दो दिन से काम नहीं कर रहा है।)",
+          "I have not been sleeping well since Monday. (मैं सोमवार से ठीक से नहीं सो रहा हूँ।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Has/Have + Sub + been + V1+ing + Obj + since/for + time?",
+        "ex": [
+          "Have you been waiting for an hour? (क्या आप एक घंटे से इंतज़ार कर रहे हैं?)",
+          "Has it been raining since 5 PM? (क्या शाम 5 बजे से बारिश हो रही है?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + has/have + Sub + been + V1+ing + since/for + time?",
+        "ex": [
+          "How long have you been learning English? (आप कब से अंग्रेज़ी सीख रहे हैं?)",
+          "Why has she been crying since noon? (वह दोपहर से क्यों रो रही है?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I have been studying ___ two hours.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "by"
+        ],
+        "ans": 1,
+        "exp": "Duration (two hours) ke liye 'for' lagta hai."
+      },
+      {
+        "q": "It has been raining ___ morning.",
+        "options": [
+          "for",
+          "since",
+          "in",
+          "at"
+        ],
+        "ans": 1,
+        "exp": "Point of time (morning) ke liye 'since' lagta hai."
+      },
+      {
+        "q": "She ___ been teaching here since 2018.",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "was"
+        ],
+        "ans": 1,
+        "exp": "'She' ke saath 'has been' lagta hai."
+      },
+      {
+        "q": "They have been ___ cricket for three hours.",
+        "options": [
+          "play",
+          "plays",
+          "played",
+          "playing"
+        ],
+        "ans": 3,
+        "exp": "'have been' ke baad V-ing (playing) aata hai."
+      },
+      {
+        "q": "He has not ___ working since yesterday.",
+        "options": [
+          "be",
+          "being",
+          "been",
+          "is"
+        ],
+        "ans": 2,
+        "exp": "Perfect Continuous mein 'been' lagta hai."
+      },
+      {
+        "q": "___ you been waiting for a long time?",
+        "options": [
+          "Has",
+          "Have",
+          "Are",
+          "Do"
+        ],
+        "ans": 1,
+        "exp": "'You' ke saath 'Have' lagta hai."
+      },
+      {
+        "q": "We have been living in Jaipur ___ 2015.",
+        "options": [
+          "for",
+          "since",
+          "from",
+          "during"
+        ],
+        "ans": 1,
+        "exp": "Fixed year (2015) ke saath 'since' lagta hai."
+      },
+      {
+        "q": "My phone has been ___ for ten minutes.",
+        "options": [
+          "ring",
+          "rang",
+          "rung",
+          "ringing"
+        ],
+        "ans": 3,
+        "exp": "'has been' ke saath V-ing (ringing) use hota hai."
+      },
+      {
+        "q": "How long ___ she been driving?",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "did"
+        ],
+        "ans": 1,
+        "exp": "'She' ke saath 'has' lagta hai."
+      },
+      {
+        "q": "He has been working on this project ___ a week.",
+        "options": [
+          "since",
+          "for",
+          "at",
+          "on"
+        ],
+        "ans": 1,
+        "exp": "Duration 'a week' ke liye 'for' lagta hai."
+      }
+    ]
+  },
+  "5": {
+    "title": "Simple Past Tense",
+    "id": "पहचान: था, थी, थे / आ, ई, ए",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + V2 + Obj",
+        "ex": [
+          "I watched a movie yesterday. (मैंने कल एक फ़िल्म देखी।)",
+          "She went to the market. (वह बाज़ार गई।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + did + not + V1 + Obj",
+        "ex": [
+          "I did not watch the movie. (मैंने फ़िल्म नहीं देखी।)",
+          "He did not come to class. (वह क्लास में नहीं आया।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Did + Sub + V1 + Obj?",
+        "ex": [
+          "Did you call me yesterday? (क्या तुमने कल मुझे कॉल किया?)",
+          "Did she finish her work? (क्या उसने अपना काम पूरा किया?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + did + Sub + V1 + Obj?",
+        "ex": [
+          "When did you reach home? (आप घर कब पहुँचे?)",
+          "Why did they leave early? (वे जल्दी क्यों गए?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I ___ to Mumbai last week.",
+        "options": [
+          "go",
+          "goes",
+          "went",
+          "gone"
+        ],
+        "ans": 2,
+        "exp": "Past time 'last week' ke saath V2 (went) lagta hai."
+      },
+      {
+        "q": "She did not ___ the exam.",
+        "options": [
+          "passes",
+          "passed",
+          "passing",
+          "pass"
+        ],
+        "ans": 3,
+        "exp": "'did not' ke baad hamesha V1 (pass) aata hai."
+      },
+      {
+        "q": "___ you see him yesterday?",
+        "options": [
+          "Do",
+          "Does",
+          "Did",
+          "Have"
+        ],
+        "ans": 2,
+        "exp": "Simple Past interrogative mein 'Did' lagta hai."
+      },
+      {
+        "q": "They ___ a new house in 2022.",
+        "options": [
+          "buy",
+          "bought",
+          "buying",
+          "buys"
+        ],
+        "ans": 1,
+        "exp": "Affirmative Simple Past mein V2 (bought) lagta hai."
+      },
+      {
+        "q": "Why did he ___ so early?",
+        "options": [
+          "left",
+          "leave",
+          "leaves",
+          "leaving"
+        ],
+        "ans": 1,
+        "exp": "'did' ke saath base form V1 (leave) aati hai."
+      },
+      {
+        "q": "We ___ football all evening yesterday.",
+        "options": [
+          "play",
+          "plays",
+          "played",
+          "playing"
+        ],
+        "ans": 2,
+        "exp": "'Play' ki second form 'played' hoti hai."
+      },
+      {
+        "q": "She ___ me a nice gift on my birthday.",
+        "options": [
+          "give",
+          "gives",
+          "gave",
+          "given"
+        ],
+        "ans": 2,
+        "exp": "'Give' ki second form 'gave' hoti hai."
+      },
+      {
+        "q": "Did they ___ the match?",
+        "options": [
+          "win",
+          "won",
+          "wins",
+          "winning"
+        ],
+        "ans": 0,
+        "exp": "'Did' ke saath V1 (win) use hota hai."
+      },
+      {
+        "q": "I ___ my keys in the car.",
+        "options": [
+          "leave",
+          "left",
+          "leaving",
+          "leaves"
+        ],
+        "ans": 1,
+        "exp": "'Leave' ki second form 'left' hoti hai."
+      },
+      {
+        "q": "He did not ___ to my message.",
+        "options": [
+          "replied",
+          "replies",
+          "reply",
+          "replying"
+        ],
+        "ans": 2,
+        "exp": "'did not' ke baad V1 (reply) lagta hai."
+      }
+    ]
+  },
+  "6": {
+    "title": "Past Continuous Tense",
+    "id": "पहचान: रहा था, रही थी, रहे थे",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + was/were + V1+ing + Obj",
+        "ex": [
+          "I was reading a book at 8 PM. (मैं रात 8 बजे एक किताब पढ़ रहा था।)",
+          "They were playing football in the rain. (वे बारिश में फुटबॉल खेल रहे थे।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + was/were + not + V1+ing + Obj",
+        "ex": [
+          "She was not sleeping when I called. (जब मैंने कॉल किया तो वह सो नहीं रही थी।)",
+          "We were not making a noise. (हम शोर नहीं मचा रहे थे।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Was/Were + Sub + V1+ing + Obj?",
+        "ex": [
+          "Were you watching TV yesterday evening? (क्या आप कल शाम टीवी देख रहे थे?)",
+          "Was it raining last night? (क्या कल रात बारिश हो रही थी?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + was/were + Sub + V1+ing + Obj?",
+        "ex": [
+          "What were you doing at that time? (आप उस समय क्या कर रहे थे?)",
+          "Why was he running so fast? (वह इतनी तेज़ क्यों दौड़ रहा था?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I ___ studying when the lights went out.",
+        "options": [
+          "am",
+          "was",
+          "were",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "'I' ke saath Past Continuous mein 'was' + V-ing lagta hai."
+      },
+      {
+        "q": "They ___ playing cricket yesterday evening.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "is"
+        ],
+        "ans": 1,
+        "exp": "Plural subject 'They' ke saath 'were' lagta hai."
+      },
+      {
+        "q": "She was not ___ to my advice.",
+        "options": [
+          "listen",
+          "listens",
+          "listened",
+          "listening"
+        ],
+        "ans": 3,
+        "exp": "'was not' ke baad V-ing (listening) aata hai."
+      },
+      {
+        "q": "___ you waiting for the bus?",
+        "options": [
+          "Was",
+          "Were",
+          "Did",
+          "Are"
+        ],
+        "ans": 1,
+        "exp": "'You' ke saath Past Continuous interrogative mein 'Were' lagta hai."
+      },
+      {
+        "q": "What ___ your sister cooking?",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "did"
+        ],
+        "ans": 0,
+        "exp": "Singular subject 'your sister' ke saath 'was' lagta hai."
+      },
+      {
+        "q": "The children were ___ in the park.",
+        "options": [
+          "run",
+          "runs",
+          "running",
+          "ran"
+        ],
+        "ans": 2,
+        "exp": "'were' ke baad V-ing (running) use hota hai."
+      },
+      {
+        "q": "It ___ snowing heavily all night.",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "had"
+        ],
+        "ans": 1,
+        "exp": "'It' ke saath 'was' lagta hai."
+      },
+      {
+        "q": "Why were they ___ at each other?",
+        "options": [
+          "shout",
+          "shouted",
+          "shouting",
+          "shouts"
+        ],
+        "ans": 2,
+        "exp": "'were' ke saath V-ing (shouting) aata hai."
+      },
+      {
+        "q": "My phone ___ ringing while I was driving.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "are"
+        ],
+        "ans": 0,
+        "exp": "Singular subject 'My phone' ke saath 'was' lagta hai."
+      },
+      {
+        "q": "He ___ reading the newspaper at 7 AM.",
+        "options": [
+          "were",
+          "is",
+          "was",
+          "had"
+        ],
+        "ans": 2,
+        "exp": "'He' ke saath Past Continuous mein 'was' lagta hai."
+      }
+    ]
+  },
+  "7": {
+    "title": "Past Perfect Tense",
+    "id": "पहचान: चुका था, चुकी थी, चुके थे / लिया था",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + had + V3 + Obj",
+        "ex": [
+          "The train had left before I reached. (मेरे पहुँचने से पहले ट्रेन जा चुकी थी।)",
+          "She had finished her work. (वह अपना काम पूरा कर चुकी थी।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + had + not + V3 + Obj",
+        "ex": [
+          "I had not seen him before. (मैंने उसे पहले नहीं देखा था।)",
+          "They had not eaten dinner. (उन्होंने रात का खाना नहीं खाया था।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Had + Sub + V3 + Obj?",
+        "ex": [
+          "Had you booked the ticket? (क्या आपने टिकट बुक कर लिया था?)",
+          "Had the match started? (क्या मैच शुरू हो चुका था?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + had + Sub + V3 + Obj?",
+        "ex": [
+          "Why had he left the room? (वह कमरे से क्यों जा चुका था?)",
+          "Where had they gone? (वे कहाँ जा चुके थे?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The patient had ___ before the doctor arrived.",
+        "options": [
+          "die",
+          "dies",
+          "died",
+          "dying"
+        ],
+        "ans": 2,
+        "exp": "'had' ke baad hamesha V3 (died) aata hai."
+      },
+      {
+        "q": "I ___ never seen the Taj Mahal before 2020.",
+        "options": [
+          "have",
+          "has",
+          "had",
+          "was"
+        ],
+        "ans": 2,
+        "exp": "Past se pehle ke anubhav ke liye 'had' lagta hai."
+      },
+      {
+        "q": "She had not ___ her homework yet.",
+        "options": [
+          "finish",
+          "finishes",
+          "finished",
+          "finishing"
+        ],
+        "ans": 2,
+        "exp": "'had not' ke saath V3 (finished) lagta hai."
+      },
+      {
+        "q": "___ they left before you reached home?",
+        "options": [
+          "Have",
+          "Has",
+          "Had",
+          "Did"
+        ],
+        "ans": 2,
+        "exp": "Past Perfect interrogative mein 'Had' lagta hai."
+      },
+      {
+        "q": "We had ___ all the water before noon.",
+        "options": [
+          "drink",
+          "drank",
+          "drunk",
+          "drinking"
+        ],
+        "ans": 2,
+        "exp": "'Drink' ki third form 'drunk' hoti hai."
+      },
+      {
+        "q": "Why had he ___ the door unlocked?",
+        "options": [
+          "leave",
+          "left",
+          "leaving",
+          "leaves"
+        ],
+        "ans": 1,
+        "exp": "'Leave' ki third form 'left' hoti hai."
+      },
+      {
+        "q": "The film had already ___ when we entered.",
+        "options": [
+          "begin",
+          "began",
+          "begun",
+          "beginning"
+        ],
+        "ans": 2,
+        "exp": "'Begin' ki third form 'begun' hoti hai."
+      },
+      {
+        "q": "She ___ written the letter before sunset.",
+        "options": [
+          "has",
+          "have",
+          "had",
+          "was"
+        ],
+        "ans": 2,
+        "exp": "Past Perfect mein sabhi subjects ke saath 'had' lagta hai."
+      },
+      {
+        "q": "Had you ___ the keys inside?",
+        "options": [
+          "forget",
+          "forgot",
+          "forgotten",
+          "forgetting"
+        ],
+        "ans": 2,
+        "exp": "'Forget' ki third form 'forgotten' hoti hai."
+      },
+      {
+        "q": "After he had ___ his meal, he went to sleep.",
+        "options": [
+          "eat",
+          "ate",
+          "eaten",
+          "eating"
+        ],
+        "ans": 2,
+        "exp": "'had' ke saath V3 (eaten) lagta hai."
+      }
+    ]
+  },
+  "8": {
+    "title": "Past Perfect Continuous Tense",
+    "id": "पहचान: से रहा था, से रही थी, से रहे थे (time given)",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + had + been + V1+ing + Obj + since/for + time",
+        "ex": [
+          "He had been studying since morning. (वह सुबह से पढ़ रहा था।)",
+          "We had been living there for three years. (हम तीन साल से वहाँ रह रहे थे।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + had + not + been + V1+ing + Obj + since/for + time",
+        "ex": [
+          "She had not been working for two weeks. (वह दो हफ्ते से काम नहीं कर रही थी।)",
+          "They had not been talking since Monday. (वे सोमवार से बात नहीं कर रहे थे।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Had + Sub + been + V1+ing + Obj + since/for + time?",
+        "ex": [
+          "Had you been waiting for two hours? (क्या आप दो घंटे से इंतज़ार कर रहे थे?)",
+          "Had it been raining since 4 PM? (क्या शाम 4 बजे से बारिश हो रही थी?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + had + Sub + been + V1+ing + since/for + time?",
+        "ex": [
+          "How long had she been singing? (वह कितनी देर से गा रही थी?)",
+          "Why had they been fighting since noon? (वे दोपहर से क्यों लड़ रहे थे?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She had been reading ___ three hours.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "by"
+        ],
+        "ans": 1,
+        "exp": "Duration (three hours) ke liye 'for' lagta hai."
+      },
+      {
+        "q": "It had been raining ___ yesterday morning.",
+        "options": [
+          "for",
+          "since",
+          "in",
+          "at"
+        ],
+        "ans": 1,
+        "exp": "Point of time (yesterday morning) ke liye 'since' lagta hai."
+      },
+      {
+        "q": "They ___ been playing since 5 PM.",
+        "options": [
+          "has",
+          "have",
+          "had",
+          "were"
+        ],
+        "ans": 2,
+        "exp": "Past Perfect Continuous mein 'had been' lagta hai."
+      },
+      {
+        "q": "He had been ___ in that company for five years.",
+        "options": [
+          "work",
+          "works",
+          "worked",
+          "working"
+        ],
+        "ans": 3,
+        "exp": "'had been' ke baad V-ing (working) aata hai."
+      },
+      {
+        "q": "Had you ___ waiting long before I came?",
+        "options": [
+          "be",
+          "being",
+          "been",
+          "was"
+        ],
+        "ans": 2,
+        "exp": "Perfect Continuous mein 'been' zaroori hota hai."
+      },
+      {
+        "q": "I had not been ___ well for a few days.",
+        "options": [
+          "sleep",
+          "slept",
+          "sleeping",
+          "sleeps"
+        ],
+        "ans": 2,
+        "exp": "'had not been' ke baad V-ing (sleeping) lagta hai."
+      },
+      {
+        "q": "We had been traveling ___ Monday.",
+        "options": [
+          "for",
+          "since",
+          "during",
+          "on"
+        ],
+        "ans": 1,
+        "exp": "Fixed day 'Monday' ke liye 'since' lagta hai."
+      },
+      {
+        "q": "How long had he ___ driving before the break?",
+        "options": [
+          "been",
+          "being",
+          "be",
+          "was"
+        ],
+        "ans": 0,
+        "exp": "'had' ke baad 'been' + V-ing use hota hai."
+      },
+      {
+        "q": "The dog had been ___ for an hour.",
+        "options": [
+          "bark",
+          "barked",
+          "barks",
+          "barking"
+        ],
+        "ans": 3,
+        "exp": "'had been' ke saath V-ing (barking) aata hai."
+      },
+      {
+        "q": "They had been waiting ___ 20 minutes.",
+        "options": [
+          "since",
+          "for",
+          "at",
+          "from"
+        ],
+        "ans": 1,
+        "exp": "Duration (20 minutes) ke liye 'for' lagta hai."
+      }
+    ]
+  },
+  "9": {
+    "title": "Simple Future Tense",
+    "id": "पहचान: गा, गे, गी",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + will/shall + V1 + Obj",
+        "ex": [
+          "I will call you tomorrow. (मैं तुम्हें कल कॉल करूँगा।)",
+          "She will pass the exam. (वह परीक्षा पास कर लेगी।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + will/shall + not + V1 + Obj",
+        "ex": [
+          "I will not go there. (मैं वहाँ नहीं जाऊँगा।)",
+          "They will not attend the meeting. (वे मीटिंग में शामिल नहीं होंगे।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Will/Shall + Sub + V1 + Obj?",
+        "ex": [
+          "Will you help me? (क्या तुम मेरी मदद करोगे?)",
+          "Will it rain today? (क्या आज बारिश होगी?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + will/shall + Sub + V1 + Obj?",
+        "ex": [
+          "When will you come back? (तुम वापस कब आओगे?)",
+          "What will they do now? (वे अब क्या करेंगे?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I ___ meet you next Monday.",
+        "options": [
+          "will",
+          "am",
+          "was",
+          "did"
+        ],
+        "ans": 0,
+        "exp": "Future time 'next Monday' ke liye 'will' lagta hai."
+      },
+      {
+        "q": "She will ___ a new song tomorrow.",
+        "options": [
+          "sings",
+          "sang",
+          "sing",
+          "singing"
+        ],
+        "ans": 2,
+        "exp": "'will' ke baad hamesha V1 (sing) aata hai."
+      },
+      {
+        "q": "They ___ not come to the party.",
+        "options": [
+          "are",
+          "will",
+          "do",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "Simple Future negative mein 'will not' lagta hai."
+      },
+      {
+        "q": "___ you please open the window?",
+        "options": [
+          "Are",
+          "Do",
+          "Will",
+          "Did"
+        ],
+        "ans": 2,
+        "exp": "Polite request ya future question ke liye 'Will' lagta hai."
+      },
+      {
+        "q": "When will the train ___?",
+        "options": [
+          "arrives",
+          "arrived",
+          "arrive",
+          "arriving"
+        ],
+        "ans": 2,
+        "exp": "'will' ke saath base form V1 (arrive) aati hai."
+      },
+      {
+        "q": "He will ___ hard for the test.",
+        "options": [
+          "study",
+          "studies",
+          "studied",
+          "studying"
+        ],
+        "ans": 0,
+        "exp": "'will' ke baad V1 (study) lagta hai."
+      },
+      {
+        "q": "We ___ visit Jaipur next winter.",
+        "options": [
+          "was",
+          "will",
+          "did",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "Future plan ke liye 'will' use hota hai."
+      },
+      {
+        "q": "Don't worry, everything ___ be fine.",
+        "options": [
+          "is",
+          "will",
+          "was",
+          "has"
+        ],
+        "ans": 1,
+        "exp": "Future reassurance ke liye 'will be' lagta hai."
+      },
+      {
+        "q": "Where will she ___ tonight?",
+        "options": [
+          "stayed",
+          "stays",
+          "stay",
+          "staying"
+        ],
+        "ans": 2,
+        "exp": "'will' ke saath V1 (stay) lagta hai."
+      },
+      {
+        "q": "I promise I ___ not tell anyone.",
+        "options": [
+          "did",
+          "will",
+          "do",
+          "am"
+        ],
+        "ans": 1,
+        "exp": "Promise (वादा) dikhane ke liye 'will' lagta hai."
+      }
+    ]
+  },
+  "10": {
+    "title": "Future Continuous Tense",
+    "id": "पहचान: रहा होगा, रही होगी, रहे होंगे",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + will/shall + be + V1+ing + Obj",
+        "ex": [
+          "I will be traveling tomorrow at noon. (मैं कल दोपहर यात्रा कर रहा होऊँगा।)",
+          "She will be studying at 9 PM. (वह रात 9 बजे पढ़ रही होगी।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + will/shall + not + be + V1+ing + Obj",
+        "ex": [
+          "He will not be working on Sunday. (वह रविवार को काम नहीं कर रहा होगा।)",
+          "We will not be watching TV. (हम टीवी नहीं देख रहे होंगे।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Will/Shall + Sub + be + V1+ing + Obj?",
+        "ex": [
+          "Will you be attending the class? (क्या आप क्लास अटेंड कर रहे होंगे?)",
+          "Will they be playing tomorrow? (क्या वे कल खेल रहे होंगे?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + will/shall + Sub + be + V1+ing + Obj?",
+        "ex": [
+          "What will you be doing at 5 PM? (आप शाम 5 बजे क्या कर रहे होंगे?)",
+          "Where will she be staying? (वह कहाँ ठहर रही होगी?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Tomorrow at this time, I will ___ flying to Delhi.",
+        "options": [
+          "is",
+          "be",
+          "been",
+          "being"
+        ],
+        "ans": 1,
+        "exp": "Future Continuous mein 'will be' + V-ing lagta hai."
+      },
+      {
+        "q": "She will be ___ dinner at 8 PM.",
+        "options": [
+          "cook",
+          "cooks",
+          "cooked",
+          "cooking"
+        ],
+        "ans": 3,
+        "exp": "'will be' ke baad V-ing (cooking) aata hai."
+      },
+      {
+        "q": "They ___ not be coming with us.",
+        "options": [
+          "are",
+          "will",
+          "do",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "Future Continuous negative mein 'will not be' lagta hai."
+      },
+      {
+        "q": "___ you be using the laptop tonight?",
+        "options": [
+          "Will",
+          "Are",
+          "Do",
+          "Did"
+        ],
+        "ans": 0,
+        "exp": "Future Continuous question 'Will' se shuru hota hai."
+      },
+      {
+        "q": "We will be ___ for the exam all week.",
+        "options": [
+          "prepare",
+          "prepares",
+          "prepared",
+          "preparing"
+        ],
+        "ans": 3,
+        "exp": "'will be' ke baad V-ing (preparing) lagta hai."
+      },
+      {
+        "q": "What will he be ___ tomorrow morning?",
+        "options": [
+          "do",
+          "did",
+          "done",
+          "doing"
+        ],
+        "ans": 3,
+        "exp": "Continuous tense mein V-ing (doing) use hota hai."
+      },
+      {
+        "q": "The baby will ___ sleeping when you arrive.",
+        "options": [
+          "be",
+          "is",
+          "been",
+          "was"
+        ],
+        "ans": 0,
+        "exp": "'will' ke baad hamesha 'be' aata hai."
+      },
+      {
+        "q": "I will not be ___ any calls during the meeting.",
+        "options": [
+          "take",
+          "takes",
+          "took",
+          "taking"
+        ],
+        "ans": 3,
+        "exp": "'will not be' ke baad V-ing (taking) lagta hai."
+      },
+      {
+        "q": "Will it be ___ outside tomorrow?",
+        "options": [
+          "rain",
+          "rains",
+          "rained",
+          "raining"
+        ],
+        "ans": 3,
+        "exp": "'will ... be' ke saath V-ing (raining) aata hai."
+      },
+      {
+        "q": "She ___ be working from home next week.",
+        "options": [
+          "is",
+          "was",
+          "will",
+          "has"
+        ],
+        "ans": 2,
+        "exp": "Future time 'next week' ke liye 'will be' + V-ing lagta hai."
+      }
+    ]
+  },
+  "11": {
+    "title": "Future Perfect Tense",
+    "id": "पहचान: चुका होगा, चुकी होगी, चुके होंगे / लिया होगा",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + will/shall + have + V3 + Obj",
+        "ex": [
+          "I will have finished my work by evening. (मैं शाम तक अपना काम पूरा कर चुका होऊँगा।)",
+          "She will have reached Delhi by 8 PM. (वह रात 8 बजे तक दिल्ली पहुँच चुकी होगी।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + will/shall + not + have + V3 + Obj",
+        "ex": [
+          "They will not have left before noon. (वे दोपहर से पहले नहीं जा चुके होंगे।)",
+          "He will not have completed the project. (उसने प्रोजेक्ट पूरा नहीं किया होगा।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Will/Shall + Sub + have + V3 + Obj?",
+        "ex": [
+          "Will you have finished the book by Sunday? (क्या आप रविवार तक किताब पूरी कर चुके होंगे?)",
+          "Will the train have departed? (क्या ट्रेन जा चुकी होगी?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + will/shall + Sub + have + V3 + Obj?",
+        "ex": [
+          "How many chapters will you have revised by tomorrow? (आप कल तक कितने अध्याय दोहरा चुके होंगे?)",
+          "Where will she have gone? (वह कहाँ जा चुकी होगी?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "By next year, I ___ completed my degree.",
+        "options": [
+          "will have",
+          "will has",
+          "have",
+          "had"
+        ],
+        "ans": 0,
+        "exp": "Future Perfect mein sabhi subjects ke saath 'will have' + V3 lagta hai."
+      },
+      {
+        "q": "She will have ___ the letter before you arrive.",
+        "options": [
+          "write",
+          "wrote",
+          "written",
+          "writing"
+        ],
+        "ans": 2,
+        "exp": "'will have' ke baad verb ki third form 'written' aati hai."
+      },
+      {
+        "q": "They ___ not have finished the match by 6 PM.",
+        "options": [
+          "are",
+          "will",
+          "do",
+          "have"
+        ],
+        "ans": 1,
+        "exp": "Future Perfect negative mein 'will not have' + V3 lagta hai."
+      },
+      {
+        "q": "___ the guests have arrived before dinner?",
+        "options": [
+          "Will",
+          "Are",
+          "Did",
+          "Has"
+        ],
+        "ans": 0,
+        "exp": "Future Perfect interrogative 'Will' se shuru hota hai."
+      },
+      {
+        "q": "By tomorrow morning, the snow will have ___.",
+        "options": [
+          "melt",
+          "melts",
+          "melted",
+          "melting"
+        ],
+        "ans": 2,
+        "exp": "'will have' ke saath V3 (melted) use hota hai."
+      },
+      {
+        "q": "He will have ___ all his savings by December.",
+        "options": [
+          "spend",
+          "spent",
+          "spending",
+          "spends"
+        ],
+        "ans": 1,
+        "exp": "'Spend' ki third form 'spent' hoti hai."
+      },
+      {
+        "q": "We will have ___ in this city for ten years next June.",
+        "options": [
+          "live",
+          "lives",
+          "lived",
+          "living"
+        ],
+        "ans": 2,
+        "exp": "'will have' ke baad V3 (lived) lagta hai."
+      },
+      {
+        "q": "Will she have ___ dinner before 9 PM?",
+        "options": [
+          "cook",
+          "cooks",
+          "cooked",
+          "cooking"
+        ],
+        "ans": 2,
+        "exp": "Question form mein 'have' ke baad V3 (cooked) aata hai."
+      },
+      {
+        "q": "By the time you wake up, I ___ left for office.",
+        "options": [
+          "will has",
+          "will have",
+          "was",
+          "am"
+        ],
+        "ans": 1,
+        "exp": "Future completion ke liye 'will have' + V3 (left) lagta hai."
+      },
+      {
+        "q": "How much money will he have ___ by then?",
+        "options": [
+          "save",
+          "saves",
+          "saved",
+          "saving"
+        ],
+        "ans": 2,
+        "exp": "'will ... have' ke saath V3 (saved) lagta hai."
+      }
+    ]
+  },
+  "12": {
+    "title": "Future Perfect Continuous Tense",
+    "id": "पहचान: से रहा होगा, से रही होगी, से रहे होंगे (time given)",
+    "parts": [
+      {
+        "type": "Affirmative",
+        "formula": "Sub + will/shall + have + been + V1+ing + Obj + since/for + time",
+        "ex": [
+          "I will have been studying for three hours by 8 PM. (रात 8 बजे तक मैं तीन घंटे से पढ़ रहा होऊँगा।)",
+          "She will have been working here for two years. (वह यहाँ दो साल से काम कर रही होगी।)"
+        ]
+      },
+      {
+        "type": "Negative",
+        "formula": "Sub + will/shall + not + have + been + V1+ing + since/for + time",
+        "ex": [
+          "He will not have been playing for long. (वह ज़्यादा देर से नहीं खेल रहा होगा।)",
+          "They will not have been living there since 2020. (वे 2020 से वहाँ नहीं रह रहे होंगे।)"
+        ]
+      },
+      {
+        "type": "Interrogative",
+        "formula": "Will/Shall + Sub + have + been + V1+ing + since/for + time?",
+        "ex": [
+          "Will you have been waiting for an hour? (क्या आप एक घंटे से इंतज़ार कर रहे होंगे?)",
+          "Will she have been teaching since morning? (क्या वह सुबह से पढ़ा रही होगी?)"
+        ]
+      },
+      {
+        "type": "WH-Interrogative",
+        "formula": "WH + will/shall + Sub + have + been + V1+ing + since/for + time?",
+        "ex": [
+          "How long will you have been driving by noon? (दोपहर तक आप कितनी देर से गाड़ी चला रहे होंगे?)",
+          "Why will he have been working so late? (वह इतनी देर तक क्यों काम कर रहा होगा?)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "By 5 PM, I will have ___ waiting for two hours.",
+        "options": [
+          "be",
+          "being",
+          "been",
+          "was"
+        ],
+        "ans": 2,
+        "exp": "Future Perfect Continuous mein 'will have been' + V-ing lagta hai."
+      },
+      {
+        "q": "She will have been ___ here for five years.",
+        "options": [
+          "work",
+          "works",
+          "worked",
+          "working"
+        ],
+        "ans": 3,
+        "exp": "'will have been' ke baad V-ing (working) aata hai."
+      },
+      {
+        "q": "They will have been playing ___ two hours.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "at"
+        ],
+        "ans": 1,
+        "exp": "Duration (two hours) ke liye 'for' lagta hai."
+      },
+      {
+        "q": "He will ___ have been sleeping long.",
+        "options": [
+          "no",
+          "not",
+          "never",
+          "nor"
+        ],
+        "ans": 1,
+        "exp": "Negative form mein 'will not have been' use hota hai."
+      },
+      {
+        "q": "___ you have been studying since morning?",
+        "options": [
+          "Will",
+          "Are",
+          "Do",
+          "Have"
+        ],
+        "ans": 0,
+        "exp": "Future Perfect Continuous question 'Will' se shuru hota hai."
+      },
+      {
+        "q": "By next month, we will have been ___ in Jaipur for a year.",
+        "options": [
+          "live",
+          "lived",
+          "living",
+          "lives"
+        ],
+        "ans": 2,
+        "exp": "'been' ke baad V-ing (living) aata hai."
+      },
+      {
+        "q": "She will have been reading ___ 6 AM.",
+        "options": [
+          "for",
+          "since",
+          "in",
+          "by"
+        ],
+        "ans": 1,
+        "exp": "Fixed time (6 AM) ke liye 'since' lagta hai."
+      },
+      {
+        "q": "How long ___ he have been driving by tonight?",
+        "options": [
+          "is",
+          "has",
+          "will",
+          "did"
+        ],
+        "ans": 2,
+        "exp": "Future duration question mein 'will' lagta hai."
+      },
+      {
+        "q": "The baby will have been ___ for thirty minutes.",
+        "options": [
+          "cry",
+          "cried",
+          "cries",
+          "crying"
+        ],
+        "ans": 3,
+        "exp": "'will have been' ke saath V-ing (crying) lagta hai."
+      },
+      {
+        "q": "I ___ have been practicing English for six months soon.",
+        "options": [
+          "will",
+          "am",
+          "was",
+          "did"
+        ],
+        "ans": 0,
+        "exp": "Future Perfect Continuous ke liye 'will have been' use hota hai."
+      }
+    ]
+  },
+  "13": {
+    "title": "Modals: Can, Could, May, Might",
+    "id": "क्षमता, अनुमति और संभावना (Ability, Permission & Possibility)",
+    "parts": [
+      {
+        "type": "Can (सकता है - Ability)",
+        "formula": "Sub + can + V1 + Obj",
+        "ex": [
+          "I can speak English fluently. (मैं धाराप्रवाह अंग्रेज़ी बोल सकता हूँ।)",
+          "Can I use your pen? (क्या मैं आपका पेन इस्तेमाल कर सकता हूँ?)"
+        ]
+      },
+      {
+        "type": "Could (सकता था / विनम्र निवेदन)",
+        "formula": "Sub + could + V1 + Obj",
+        "ex": [
+          "I could run fast in my childhood. (मैं बचपन में तेज़ दौड़ सकता था।)",
+          "Could you please help me? (क्या आप कृपया मेरी मदद कर सकते हैं?)"
+        ]
+      },
+      {
+        "type": "May (औपचारिक अनुमति / संभावना)",
+        "formula": "Sub + may + V1 + Obj",
+        "ex": [
+          "May I come in, sir? (क्या मैं अंदर आ सकता हूँ, सर?)",
+          "It may rain today. (आज बारिश हो सकती है।)"
+        ]
+      },
+      {
+        "type": "Might (कम संभावना)",
+        "formula": "Sub + might + V1 + Obj",
+        "ex": [
+          "He might visit us tonight. (शायद वह आज रात हमसे मिलने आए।)",
+          "She might be busy right now. (वह शायद अभी व्यस्त हो।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "___ I come in, madam?",
+        "options": [
+          "May",
+          "Might",
+          "Can't",
+          "Must"
+        ],
+        "ans": 0,
+        "exp": "Formal permission ke liye 'May' sabse sahi hota hai."
+      },
+      {
+        "q": "I ___ swim very well when I was ten.",
+        "options": [
+          "can",
+          "could",
+          "may",
+          "might"
+        ],
+        "ans": 1,
+        "exp": "Past ability dikhane ke liye 'could' lagta hai."
+      },
+      {
+        "q": "Look at the dark clouds! It ___ rain soon.",
+        "options": [
+          "may",
+          "could",
+          "can",
+          "must"
+        ],
+        "ans": 0,
+        "exp": "Strong possibility dikhane ke liye 'may' use hota hai."
+      },
+      {
+        "q": "She ___ solve this puzzle easily.",
+        "options": [
+          "can",
+          "may",
+          "might",
+          "could"
+        ],
+        "ans": 0,
+        "exp": "Present ability ke liye 'can' lagta hai."
+      },
+      {
+        "q": "___ you please pass me the salt?",
+        "options": [
+          "Could",
+          "May",
+          "Might",
+          "Must"
+        ],
+        "ans": 0,
+        "exp": "Polite request ke liye 'Could you please' best hai."
+      },
+      {
+        "q": "He ___ come to the party, but I am not sure.",
+        "options": [
+          "can",
+          "might",
+          "must",
+          "shall"
+        ],
+        "ans": 1,
+        "exp": "Weak possibility (shayad) ke liye 'might' lagta hai."
+      },
+      {
+        "q": "You ___ not park your car here.",
+        "options": [
+          "can",
+          "may",
+          "could",
+          "might"
+        ],
+        "ans": 0,
+        "exp": "Prohibition ya no permission ke liye 'cannot / can not' lagta hai."
+      },
+      {
+        "q": "___ God bless you with success!",
+        "options": [
+          "Can",
+          "Could",
+          "May",
+          "Might"
+        ],
+        "ans": 2,
+        "exp": "Wishes aur blessings ke liye hamesha 'May' lagta hai."
+      },
+      {
+        "q": "We ___ finish the work if we start now.",
+        "options": [
+          "can",
+          "might",
+          "mustn't",
+          "did"
+        ],
+        "ans": 0,
+        "exp": "Present capacity/ability ke liye 'can' use hota hai."
+      },
+      {
+        "q": "After modals like 'can' and 'may', we always use ___.",
+        "options": [
+          "V2",
+          "V3",
+          "V1 (base form)",
+          "V-ing"
+        ],
+        "ans": 2,
+        "exp": "Sabhi modal verbs ke baad hamesha V1 aata hai."
+      }
+    ]
+  },
+  "14": {
+    "title": "Modals: Should, Must, Ought to",
+    "id": "सलाह, कर्तव्य और अनिवार्यता (Advice, Duty & Obligation)",
+    "parts": [
+      {
+        "type": "Should (चाहिए - सामान्य सलाह)",
+        "formula": "Sub + should + V1 + Obj",
+        "ex": [
+          "You should drink more water. (आपको ज़्यादा पानी पीना चाहिए।)",
+          "We should respect our elders. (हमें अपने बड़ों का सम्मान करना चाहिए।)"
+        ]
+      },
+      {
+        "type": "Must (अवश्य चाहिए - सख्त नियम)",
+        "formula": "Sub + must + V1 + Obj",
+        "ex": [
+          "You must wear a helmet while riding. (बाइक चलाते समय आपको हेलमेट अवश्य पहनना चाहिए।)",
+          "We must follow traffic rules. (हमें ट्रैफिक नियमों का पालन अवश्य करना चाहिए।)"
+        ]
+      },
+      {
+        "type": "Ought to (नैतिक कर्तव्य)",
+        "formula": "Sub + ought to + V1 + Obj",
+        "ex": [
+          "We ought to help the poor. (हमें गरीबों की मदद करनी चाहिए।)",
+          "Students ought to obey their teachers. (विद्यार्थियों को अपने शिक्षकों की आज्ञा माननी चाहिए।)"
+        ]
+      },
+      {
+        "type": "Negative (Should not / Must not)",
+        "formula": "Sub + should/must + not + V1 + Obj",
+        "ex": [
+          "You should not waste time. (आपको समय बर्बाद नहीं करना चाहिए।)",
+          "You must not touch live wires. (आपको खुले बिजली के तार नहीं छूने चाहिए।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "You ___ brush your teeth twice a day.",
+        "options": [
+          "should",
+          "might",
+          "could",
+          "would"
+        ],
+        "ans": 0,
+        "exp": "General advice ke liye 'should' lagta hai."
+      },
+      {
+        "q": "Passengers ___ wear seatbelts during takeoff.",
+        "options": [
+          "might",
+          "must",
+          "may",
+          "can"
+        ],
+        "ans": 1,
+        "exp": "Strict rule/obligation ke liye 'must' lagta hai."
+      },
+      {
+        "q": "We ought ___ help those in need.",
+        "options": [
+          "for",
+          "to",
+          "with",
+          "at"
+        ],
+        "ans": 1,
+        "exp": "'ought' ke baad hamesha 'to' aata hai."
+      },
+      {
+        "q": "You ___ not tell lies to your parents.",
+        "options": [
+          "should",
+          "might",
+          "are",
+          "have"
+        ],
+        "ans": 0,
+        "exp": "Moral advice negative mein 'should not' lagta hai."
+      },
+      {
+        "q": "It is getting late; I ___ leave now.",
+        "options": [
+          "must",
+          "could",
+          "might",
+          "was"
+        ],
+        "ans": 0,
+        "exp": "Urgent necessity dikhane ke liye 'must' lagta hai."
+      },
+      {
+        "q": "He looks tired. He ___ take some rest.",
+        "options": [
+          "should",
+          "mustn't",
+          "cannot",
+          "won't"
+        ],
+        "ans": 0,
+        "exp": "Sujhav (suggestion) ke liye 'should' best hai."
+      },
+      {
+        "q": "You ___ smoke inside the hospital.",
+        "options": [
+          "should",
+          "must not",
+          "ought to",
+          "may"
+        ],
+        "ans": 1,
+        "exp": "Strict prohibition ke liye 'must not' lagta hai."
+      },
+      {
+        "q": "Everyone ___ obey the laws of the country.",
+        "options": [
+          "must",
+          "might",
+          "can",
+          "could"
+        ],
+        "ans": 0,
+        "exp": "Compulsory duty ke liye 'must' use hota hai."
+      },
+      {
+        "q": "She should ___ a doctor about her fever.",
+        "options": [
+          "consults",
+          "consulted",
+          "consult",
+          "consulting"
+        ],
+        "ans": 2,
+        "exp": "'should' ke baad base form V1 (consult) aati hai."
+      },
+      {
+        "q": "Children ___ respect their grandparents.",
+        "options": [
+          "ought to",
+          "ought",
+          "must to",
+          "should to"
+        ],
+        "ans": 0,
+        "exp": "Moral duty ke liye 'ought to' sahi hai."
+      }
+    ]
+  },
+  "15": {
+    "title": "Articles: A, An, The",
+    "id": "पहचान: निश्चित (The) और अनिश्चित (A / An) Article",
+    "parts": [
+      {
+        "type": "Use of 'A' (व्यंजन ध्वनि / Consonant Sound)",
+        "formula": "A + Consonant sound singular noun",
+        "ex": [
+          "He is a doctor. (वह एक डॉक्टर है।)",
+          "I saw a university student. ('य' sound इसलिए 'a')"
+        ]
+      },
+      {
+        "type": "Use of 'An' (स्वर ध्वनि / Vowel Sound: a, e, i, o, u)",
+        "formula": "An + Vowel sound singular noun",
+        "ex": [
+          "She ate an apple. (उसने एक सेब खाया।)",
+          "He is an honest man. ('ऑ' sound इसलिए 'an')"
+        ]
+      },
+      {
+        "type": "Use of 'The' (निश्चित / विशेष / Unique)",
+        "formula": "The + Specific / Unique / Superlative noun",
+        "ex": [
+          "The sun rises in the east. (सूर्य पूर्व में उगता है।)",
+          "This is the best book. (यह सबसे अच्छी किताब है।)"
+        ]
+      },
+      {
+        "type": "Zero Article (कोई Article नहीं)",
+        "formula": "No article with proper nouns, languages, meals",
+        "ex": [
+          "I speak English. (Not 'the English')",
+          "We eat breakfast at 8 AM. (Not 'the breakfast')"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He is ___ honest officer.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 1,
+        "exp": "'honest' vowel sound 'ऑ' se shuru hota hai, isliye 'an'."
+      },
+      {
+        "q": "She studies at ___ university in Jaipur.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 0,
+        "exp": "'university' consonant sound 'य' se shuru hota hai, isliye 'a'."
+      },
+      {
+        "q": "___ Ganga is a sacred river in India.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "No article"
+        ],
+        "ans": 2,
+        "exp": "Nadiyon (rivers) ke naam se pehle 'The' lagta hai."
+      },
+      {
+        "q": "I bought ___ umbrella yesterday.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 1,
+        "exp": "'umbrella' vowel sound 'अ' se shuru hota hai, isliye 'an'."
+      },
+      {
+        "q": "Mount Everest is ___ highest peak in the world.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 2,
+        "exp": "Superlative degree (highest) ke pehle 'the' lagta hai."
+      },
+      {
+        "q": "My father is ___ MLA.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 1,
+        "exp": "'MLA' bolne mein 'एम' (vowel sound) se shuru hota hai, isliye 'an'."
+      },
+      {
+        "q": "We saw ___ moon clearly last night.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 2,
+        "exp": "Unique objects (sun, moon, earth) ke pehle 'the' lagta hai."
+      },
+      {
+        "q": "He is ___ European tourist.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 0,
+        "exp": "'European' consonant sound 'य' se shuru hota hai, isliye 'a'."
+      },
+      {
+        "q": "I waited for ___ hour at the station.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 1,
+        "exp": "'hour' mein 'h' silent hai, sound 'आ' (vowel) hai, isliye 'an'."
+      },
+      {
+        "q": "She speaks ___ Hindi and English fluently.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "ans": 3,
+        "exp": "Bhashaon (languages) ke naam se pehle article nahi lagta."
+      }
+    ]
+  },
+  "16": {
+    "title": "Prepositions: In, On, At, By, With",
+    "id": "समय और स्थान बताने वाले शब्द (Prepositions of Time & Place)",
+    "parts": [
+      {
+        "type": "In (बड़े समय / स्थान के अंदर)",
+        "formula": "In + months / years / seasons / enclosed places",
+        "ex": [
+          "I was born in 1998. (मेरा जन्म 1998 में हुआ था।)",
+          "She lives in Jaipur. (वह जयपुर में रहती है।)"
+        ]
+      },
+      {
+        "type": "On (दिन / तारीख / सतह के ऊपर)",
+        "formula": "On + days / dates / surfaces",
+        "ex": [
+          "The meeting is on Monday. (मीटिंग सोमवार को है।)",
+          "The book is on the table. (किताब मेज़ पर है।)"
+        ]
+      },
+      {
+        "type": "At (सटीक समय / छोटा स्थान)",
+        "formula": "At + exact time / night / small locations",
+        "ex": [
+          "I wake up at 6 AM. (मैं सुबह 6 बजे उठता हूँ।)",
+          "He is waiting at the bus stop. (वह बस स्टॉप पर इंतज़ार कर रहा है।)"
+        ]
+      },
+      {
+        "type": "By / With (द्वारा / से)",
+        "formula": "By (person/transport) | With (tool/instrument)",
+        "ex": [
+          "I go to office by bus. (मैं बस से ऑफिस जाता हूँ।)",
+          "He cut the apple with a knife. (उसने चाकू से सेब काटा।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The train arrives ___ 7:30 AM.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "ans": 2,
+        "exp": "Exact time (7:30 AM) ke pehle 'at' lagta hai."
+      },
+      {
+        "q": "My birthday is ___ 15th August.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "with"
+        ],
+        "ans": 1,
+        "exp": "Specific date (15th August) ke pehle 'on' lagta hai."
+      },
+      {
+        "q": "We go to Shimla ___ summer.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "by"
+        ],
+        "ans": 2,
+        "exp": "Seasons (summer, winter) ke pehle 'in' lagta hai."
+      },
+      {
+        "q": "The cat is sitting ___ the roof.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "with"
+        ],
+        "ans": 1,
+        "exp": "Surface ke upar ke liye 'on' lagta hai."
+      },
+      {
+        "q": "He wrote the letter ___ a blue pen.",
+        "options": [
+          "by",
+          "with",
+          "from",
+          "in"
+        ],
+        "ans": 1,
+        "exp": "Instrument/tool (pen) ke liye 'with' lagta hai."
+      },
+      {
+        "q": "She goes to college ___ train.",
+        "options": [
+          "with",
+          "by",
+          "on",
+          "in"
+        ],
+        "ans": 1,
+        "exp": "Mode of transport (by bus, by train) ke liye 'by' lagta hai."
+      },
+      {
+        "q": "I will meet you ___ Monday morning.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "ans": 1,
+        "exp": "Day (Monday) ke saath 'on' lagta hai."
+      },
+      {
+        "q": "There is someone waiting ___ the gate.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "by"
+        ],
+        "ans": 0,
+        "exp": "Specific point/location (the gate) ke liye 'at' lagta hai."
+      },
+      {
+        "q": "India got independence ___ 1947.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "by"
+        ],
+        "ans": 2,
+        "exp": "Years (1947) ke pehle 'in' lagta hai."
+      },
+      {
+        "q": "She cut the vegetables ___ a sharp knife.",
+        "options": [
+          "by",
+          "from",
+          "with",
+          "on"
+        ],
+        "ans": 2,
+        "exp": "Tool (knife) se kaam karne par 'with' lagta hai."
+      }
+    ]
+  },
+  "17": {
+    "title": "Conjunctions: And, But, Because, So, Although",
+    "id": "वाक्यों को जोड़ने वाले शब्द (Joining Words)",
+    "parts": [
+      {
+        "type": "And / But (और / लेकिन)",
+        "formula": "And (addition) | But (contrast)",
+        "ex": [
+          "He is smart and hardworking. (वह समझदार और मेहनती है।)",
+          "He is rich, but he is unhappy. (वह अमीर है, लेकिन दुखी है।)"
+        ]
+      },
+      {
+        "type": "Because / So (क्योंकि / इसलिए)",
+        "formula": "Because (reason) | So (result)",
+        "ex": [
+          "I stayed home because it was raining. (मैं घर पर रहा क्योंकि बारिश हो रही थी।)",
+          "It was raining, so I stayed home. (बारिश हो रही थी, इसलिए मैं घर पर रहा।)"
+        ]
+      },
+      {
+        "type": "Although...yet (यद्यपि...फिर भी)",
+        "formula": "Although + clause 1, (yet) clause 2",
+        "ex": [
+          "Although he ran fast, he missed the train. (हालाँकि वह तेज़ दौड़ा, फिर भी उसकी ट्रेन छूट गई।)",
+          "Although she was tired, she finished the work. (हालाँकि वह थकी हुई थी, उसने काम पूरा किया।)"
+        ]
+      },
+      {
+        "type": "Either...or / Neither...nor",
+        "formula": "Either...or (या तो...या) | Neither...nor (न तो...न ही)",
+        "ex": [
+          "Either come in or go out. (या तो अंदर आओ या बाहर जाओ।)",
+          "He drinks neither tea nor coffee. (वह न तो चाय पीता है और न ही कॉफी।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "I was late ___ I missed the bus.",
+        "options": [
+          "but",
+          "because",
+          "and",
+          "although"
+        ],
+        "ans": 1,
+        "exp": "Reason (कारण) batane ke liye 'because' lagta hai."
+      },
+      {
+        "q": "He worked hard, ___ he failed the test.",
+        "options": [
+          "so",
+          "and",
+          "but",
+          "because"
+        ],
+        "ans": 2,
+        "exp": "Contrast (विरोध) dikhane ke liye 'but' lagta hai."
+      },
+      {
+        "q": "It was very cold, ___ I wore a jacket.",
+        "options": [
+          "so",
+          "but",
+          "because",
+          "or"
+        ],
+        "ans": 0,
+        "exp": "Result (परिणाम) batane ke liye 'so' lagta hai."
+      },
+      {
+        "q": "___ he is poor, he is very honest.",
+        "options": [
+          "Because",
+          "So",
+          "Although",
+          "And"
+        ],
+        "ans": 2,
+        "exp": "Do opposite baaton ko jodne ke liye 'Although' lagta hai."
+      },
+      {
+        "q": "You can have ___ tea or coffee.",
+        "options": [
+          "neither",
+          "either",
+          "both",
+          "not only"
+        ],
+        "ans": 1,
+        "exp": "'or' ke saath hamesha 'either' ka pair banta hai."
+      },
+      {
+        "q": "She speaks neither Hindi ___ English.",
+        "options": [
+          "or",
+          "and",
+          "nor",
+          "but"
+        ],
+        "ans": 2,
+        "exp": "'neither' ke saath hamesha 'nor' ka pair banta hai."
+      },
+      {
+        "q": "Work hard ___ you will fail.",
+        "options": [
+          "and",
+          "but",
+          "or",
+          "so"
+        ],
+        "ans": 2,
+        "exp": "Warning/choice (नहीं तो) ke liye 'or' lagta hai."
+      },
+      {
+        "q": "He bought apples ___ bananas.",
+        "options": [
+          "and",
+          "but",
+          "because",
+          "so"
+        ],
+        "ans": 0,
+        "exp": "Do cheezon ko jodne ke liye 'and' lagta hai."
+      },
+      {
+        "q": "Wait here ___ I come back.",
+        "options": [
+          "until",
+          "because",
+          "but",
+          "so"
+        ],
+        "ans": 0,
+        "exp": "'जब तक...न' ke sense mein 'until' lagta hai."
+      },
+      {
+        "q": "Not only he ___ also his brother came.",
+        "options": [
+          "and",
+          "but",
+          "or",
+          "nor"
+        ],
+        "ans": 1,
+        "exp": "'Not only' ke saath 'but also' ka pair banta hai."
+      }
+    ]
+  },
+  "18": {
+    "title": "Active & Passive Voice (Present & Past)",
+    "id": "कर्ता प्रधान (Active) → कर्म प्रधान (Passive)",
+    "parts": [
+      {
+        "type": "Simple Present Passive",
+        "formula": "Obj + is/am/are + V3 + by + Sub",
+        "ex": [
+          "Active: She writes a letter. → Passive: A letter is written by her.",
+          "Active: They play cricket. → Passive: Cricket is played by them."
+        ]
+      },
+      {
+        "type": "Present Continuous Passive",
+        "formula": "Obj + is/am/are + being + V3 + by + Sub",
+        "ex": [
+          "Active: He is reading a book. → Passive: A book is being read by him.",
+          "Active: She is cooking food. → Passive: Food is being cooked by her."
+        ]
+      },
+      {
+        "type": "Simple Past Passive",
+        "formula": "Obj + was/were + V3 + by + Sub",
+        "ex": [
+          "Active: He broke the cup. → Passive: The cup was broken by him.",
+          "Active: I bought two pens. → Passive: Two pens were bought by me."
+        ]
+      },
+      {
+        "type": "Present Perfect Passive",
+        "formula": "Obj + has/have + been + V3 + by + Sub",
+        "ex": [
+          "Active: She has finished the work. → Passive: The work has been finished by her.",
+          "Active: They have won the match. → Passive: The match has been won by them."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Passive of 'She writes a letter':",
+        "options": [
+          "A letter was written by her.",
+          "A letter is written by her.",
+          "A letter is writing by her.",
+          "A letter written by her."
+        ],
+        "ans": 1,
+        "exp": "Simple Present Passive mein 'is/am/are + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'He is reading a book':",
+        "options": [
+          "A book is read by him.",
+          "A book is being read by him.",
+          "A book was being read by him.",
+          "A book has been read by him."
+        ],
+        "ans": 1,
+        "exp": "Continuous Passive mein 'being + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'I ate an apple':",
+        "options": [
+          "An apple is eaten by me.",
+          "An apple was eaten by me.",
+          "An apple has eaten by me.",
+          "An apple were eaten by me."
+        ],
+        "ans": 1,
+        "exp": "Simple Past Passive mein 'was/were + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'They have built a house':",
+        "options": [
+          "A house is built by them.",
+          "A house was built by them.",
+          "A house has been built by them.",
+          "A house have been built by them."
+        ],
+        "ans": 2,
+        "exp": "Singular object 'A house' ke saath 'has been + V3' lagta hai."
+      },
+      {
+        "q": "In Passive voice, we always use ___ form of the verb.",
+        "options": [
+          "V1",
+          "V2",
+          "V3",
+          "V-ing"
+        ],
+        "ans": 2,
+        "exp": "Passive voice mein hamesha verb ki third form (V3) lagti hai."
+      },
+      {
+        "q": "Passive of 'He helps me':",
+        "options": [
+          "I am helped by him.",
+          "I was helped by him.",
+          "I is helped by him.",
+          "I am helping by him."
+        ],
+        "ans": 0,
+        "exp": "'I' ke saath Simple Present Passive mein 'am + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'She painted the wall':",
+        "options": [
+          "The wall is painted by her.",
+          "The wall was painted by her.",
+          "The wall has painted by her.",
+          "The wall painted by her."
+        ],
+        "ans": 1,
+        "exp": "Simple Past 'painted' ka passive 'was painted' hota hai."
+      },
+      {
+        "q": "Passive of 'We love our country':",
+        "options": [
+          "Our country was loved by us.",
+          "Our country is loved by us.",
+          "Our country has loved by us.",
+          "Our country is loving by us."
+        ],
+        "ans": 1,
+        "exp": "Present Simple passive: 'Our country is loved by us.'"
+      },
+      {
+        "q": "In Passive voice, 'She' changes to ___.",
+        "options": [
+          "she",
+          "her",
+          "hers",
+          "him"
+        ],
+        "ans": 1,
+        "exp": "Pronoun 'She' object position mein 'her' ban jata hai."
+      },
+      {
+        "q": "Passive of 'Ram killed Ravana':",
+        "options": [
+          "Ravana is killed by Ram.",
+          "Ravana was killed by Ram.",
+          "Ravana has been killed by Ram.",
+          "Ravana were killed by Ram."
+        ],
+        "ans": 1,
+        "exp": "Simple Past singular object ke saath 'was + V3' lagta hai."
+      }
+    ]
+  },
+  "19": {
+    "title": "Direct & Indirect Speech (Assertive)",
+    "id": "कथन परिवर्तन: Simple/Assertive Sentences",
+    "parts": [
+      {
+        "type": "Reporting Verb Rule",
+        "formula": "said → said | said to → told (remove 'to')",
+        "ex": [
+          "He said to me, \"I am busy.\" → He told me that he was busy.",
+          "She said, \"I am happy.\" → She said that she was happy."
+        ]
+      },
+      {
+        "type": "Tense Change Rule",
+        "formula": "Present Simple → Past Simple | Present Cont. → Past Cont.",
+        "ex": [
+          "\"I play cricket.\" → he played cricket.",
+          "\"I am reading.\" → he was reading."
+        ]
+      },
+      {
+        "type": "Modal Change Rule",
+        "formula": "can → could | will → would | may → might",
+        "ex": [
+          "\"I can do it.\" → he could do it.",
+          "\"I will go.\" → he would go."
+        ]
+      },
+      {
+        "type": "Time/Place Word Change",
+        "formula": "today → that day | tomorrow → the next day | here → there",
+        "ex": [
+          "\"I will come tomorrow.\" → he would come the next day.",
+          "\"I live here.\" → he lived there."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He said to me, \"I am tired.\"",
+        "options": [
+          "He told me that he is tired.",
+          "He told me that he was tired.",
+          "He said me that he was tired.",
+          "He told to me that he was tired."
+        ],
+        "ans": 1,
+        "exp": "'said to' → 'told' aur 'am' → 'was' ho jata hai."
+      },
+      {
+        "q": "She said, \"I can swim.\"",
+        "options": [
+          "She said that she can swim.",
+          "She said that she could swim.",
+          "She told that she could swim.",
+          "She said that I could swim."
+        ],
+        "ans": 1,
+        "exp": "Indirect speech mein 'can' change hokar 'could' ban jata hai."
+      },
+      {
+        "q": "In Indirect speech, 'today' changes to ___.",
+        "options": [
+          "yesterday",
+          "tomorrow",
+          "that day",
+          "this day"
+        ],
+        "ans": 2,
+        "exp": "'today' → 'that day' mein badal jata hai."
+      },
+      {
+        "q": "Ram said, \"I will go to Delhi.\"",
+        "options": [
+          "Ram said that he will go to Delhi.",
+          "Ram said that he would go to Delhi.",
+          "Ram told that he would go to Delhi.",
+          "Ram said that I would go to Delhi."
+        ],
+        "ans": 1,
+        "exp": "'will' change hokar 'would' ban jata hai."
+      },
+      {
+        "q": "He said, \"The sun rises in the east.\"",
+        "options": [
+          "He said that the sun rose in the east.",
+          "He said that the sun rises in the east.",
+          "He told that the sun rises in the east.",
+          "He said the sun had risen in the east."
+        ],
+        "ans": 1,
+        "exp": "Universal truth ka tense kabhi change nahi hota."
+      },
+      {
+        "q": "In Indirect speech, 'tomorrow' becomes ___.",
+        "options": [
+          "the previous day",
+          "the next day",
+          "that day",
+          "today"
+        ],
+        "ans": 1,
+        "exp": "'tomorrow' → 'the next day' ho jata hai."
+      },
+      {
+        "q": "She said to him, \"You are late.\"",
+        "options": [
+          "She told him that he was late.",
+          "She told him that you were late.",
+          "She said him that he was late.",
+          "She told him that he is late."
+        ],
+        "ans": 0,
+        "exp": "'You' object 'him' ke according 'he' ban jata hai."
+      },
+      {
+        "q": "They said, \"We are playing.\"",
+        "options": [
+          "They said that they are playing.",
+          "They said that they were playing.",
+          "They told that they were playing.",
+          "They said that we were playing."
+        ],
+        "ans": 1,
+        "exp": "'are playing' → 'were playing' ho jata hai."
+      },
+      {
+        "q": "In Indirect speech, 'now' changes to ___.",
+        "options": [
+          "then",
+          "there",
+          "that",
+          "here"
+        ],
+        "ans": 0,
+        "exp": "'now' → 'then' mein badal jata hai."
+      },
+      {
+        "q": "He said, \"I bought a car.\"",
+        "options": [
+          "He said that he bought a car.",
+          "He said that he had bought a car.",
+          "He said that he has bought a car.",
+          "He said that I had bought a car."
+        ],
+        "ans": 1,
+        "exp": "Simple Past (bought) → Past Perfect (had bought) ho jata hai."
+      }
+    ]
+  },
+  "20": {
+    "title": "Direct & Indirect Speech (Interrogative)",
+    "id": "प्रश्नवाचक वाक्यों का Narration परिवर्तन",
+    "parts": [
+      {
+        "type": "Reporting Verb Rule",
+        "formula": "said / said to → asked (no 'that' used!)",
+        "ex": [
+          "He said to me, \"Are you happy?\" → He asked me if I was happy.",
+          "She said, \"Where do you live?\" → She asked where I lived."
+        ]
+      },
+      {
+        "type": "Yes/No Questions (if / whether)",
+        "formula": "asked + obj + if/whether + Sub + Verb",
+        "ex": [
+          "\"Do you like tea?\" → asked if I liked tea.",
+          "\"Can you help me?\" → asked if I could help him."
+        ]
+      },
+      {
+        "type": "WH-Questions (same WH word)",
+        "formula": "asked + obj + WH-word + Sub + Verb",
+        "ex": [
+          "\"What is your name?\" → asked what my name was.",
+          "\"Why are you crying?\" → asked why I was crying."
+        ]
+      },
+      {
+        "type": "Sentence Order Rule",
+        "formula": "Question mark (?) हट जाता है और वाक्य Assertive बनता है",
+        "ex": [
+          "Wrong: He asked where was I going?",
+          "Right: He asked where I was going."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He said to me, \"Are you a student?\"",
+        "options": [
+          "He asked me that I was a student.",
+          "He asked me if I was a student.",
+          "He asked me if was I a student.",
+          "He told me if I am a student."
+        ],
+        "ans": 1,
+        "exp": "Yes/No question mein 'if' + assertive order (I was) lagta hai."
+      },
+      {
+        "q": "She said to him, \"Where do you live?\"",
+        "options": [
+          "She asked him where did he live.",
+          "She asked him where he lived.",
+          "She asked him that where he lived.",
+          "She told him where he lives."
+        ],
+        "ans": 1,
+        "exp": "WH-question mein 'that' nahi lagta aur sentence assertive (he lived) banta hai."
+      },
+      {
+        "q": "In Interrogative narration, 'said to' changes to ___.",
+        "options": [
+          "told",
+          "said",
+          "asked",
+          "ordered"
+        ],
+        "ans": 2,
+        "exp": "Question wale sentences mein 'asked' use hota hai."
+      },
+      {
+        "q": "He said, \"What is your name?\"",
+        "options": [
+          "He asked what was my name.",
+          "He asked what my name was.",
+          "He asked that what my name was.",
+          "He asked what is my name."
+        ],
+        "ans": 1,
+        "exp": "Assertive order: 'what my name was' (full stop ke saath)."
+      },
+      {
+        "q": "My friend said to me, \"Will you help me?\"",
+        "options": [
+          "My friend asked me if I will help him.",
+          "My friend asked me if I would help him.",
+          "My friend told me if I would help him.",
+          "My friend asked me that I would help him."
+        ],
+        "ans": 1,
+        "exp": "'Will' → 'would' aur Yes/No question mein 'if' lagta hai."
+      },
+      {
+        "q": "She asked, \"Can you drive a car?\"",
+        "options": [
+          "She asked if I could drive a car.",
+          "She asked if could I drive a car.",
+          "She asked that I could drive a car.",
+          "She asked if I can drive a car."
+        ],
+        "ans": 0,
+        "exp": "'Can' → 'could' aur assertive order 'I could drive'."
+      },
+      {
+        "q": "In Interrogative Indirect speech, we use ___ at the end.",
+        "options": [
+          "question mark (?)",
+          "exclamation (!)",
+          "full stop (.)",
+          "comma (,)"
+        ],
+        "ans": 2,
+        "exp": "Indirect question assertive ban jata hai, isliye full stop (.) lagta hai."
+      },
+      {
+        "q": "The teacher said, \"Why are you late?\"",
+        "options": [
+          "The teacher asked why was I late.",
+          "The teacher asked why I was late.",
+          "The teacher asked that why I was late.",
+          "The teacher told why I am late."
+        ],
+        "ans": 1,
+        "exp": "WH-word + Sub + Verb: 'why I was late.'"
+      },
+      {
+        "q": "Which conjunction is used for Yes/No questions?",
+        "options": [
+          "that",
+          "if / whether",
+          "because",
+          "and"
+        ],
+        "ans": 1,
+        "exp": "Yes/No questions mein 'if' ya 'whether' use hota hai."
+      },
+      {
+        "q": "He asked me, \"Did you see my pen?\"",
+        "options": [
+          "He asked me if I saw his pen.",
+          "He asked me if I had seen his pen.",
+          "He asked me if did I see his pen.",
+          "He asked me that I had seen his pen."
+        ],
+        "ans": 1,
+        "exp": "Simple Past (Did you see) → Past Perfect (I had seen) ho jata hai."
+      }
+    ]
+  },
+  "21": {
+    "title": "Degrees of Comparison (Positive, Comparative, Superlative)",
+    "id": "विशेषण की तीन अवस्थाएँ (Adjective Degrees)",
+    "parts": [
+      {
+        "type": "Positive Degree (सामान्य तुलना)",
+        "formula": "as + adjective + as / so + adjective + as",
+        "ex": [
+          "Rahul is as tall as Amit. (राहुल अमित जितना लंबा है।)",
+          "This book is not so good as that one. (यह किताब उस जितनी अच्छी नहीं है।)"
+        ]
+      },
+      {
+        "type": "Comparative Degree (दो की तुलना)",
+        "formula": "adjective+er / more + adjective + than",
+        "ex": [
+          "Rahul is taller than Amit. (राहुल अमित से ज़्यादा लंबा है।)",
+          "Gold is more expensive than silver. (सोना चाँदी से ज़्यादा महंगा है।)"
+        ]
+      },
+      {
+        "type": "Superlative Degree (सबसे बेहतर)",
+        "formula": "the + adjective+est / the most + adjective",
+        "ex": [
+          "Mount Everest is the highest peak. (माउंट एवरेस्ट सबसे ऊँची चोटी है।)",
+          "She is the most intelligent student. (वह सबसे समझदार छात्रा है।)"
+        ]
+      },
+      {
+        "type": "Irregular Degrees (अपवाद)",
+        "formula": "good - better - best | bad - worse - worst | far - farther - farthest",
+        "ex": [
+          "He is my best friend. (वह मेरा सबसे अच्छा दोस्त है।)",
+          "Today's weather is worse than yesterday's. (आज का मौसम कल से भी खराब है।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He is ___ than his younger brother.",
+        "options": [
+          "tall",
+          "taller",
+          "tallest",
+          "more tall"
+        ],
+        "ans": 1,
+        "exp": "Do logon ki tulna ('than') ke liye comparative degree 'taller' lagti hai."
+      },
+      {
+        "q": "This is the ___ movie I have ever seen.",
+        "options": [
+          "good",
+          "better",
+          "best",
+          "most good"
+        ],
+        "ans": 2,
+        "exp": "'the' ke baad superlative degree 'best' aati hai."
+      },
+      {
+        "q": "Iron is ___ useful than gold.",
+        "options": [
+          "more",
+          "most",
+          "very",
+          "much"
+        ],
+        "ans": 0,
+        "exp": "Lambe adjectives (useful) ke comparative mein 'more useful' lagta hai."
+      },
+      {
+        "q": "She is as ___ as her mother.",
+        "options": [
+          "kind",
+          "kinder",
+          "kindest",
+          "more kind"
+        ],
+        "ans": 0,
+        "exp": "'as ... as' ke beech hamesha Positive degree (kind) aati hai."
+      },
+      {
+        "q": "Which word is the superlative form of 'bad'?",
+        "options": [
+          "badder",
+          "baddest",
+          "worse",
+          "worst"
+        ],
+        "ans": 3,
+        "exp": "bad → worse (comparative) → worst (superlative)."
+      },
+      {
+        "q": "The Ganga is ___ than many other rivers.",
+        "options": [
+          "long",
+          "longer",
+          "longest",
+          "more long"
+        ],
+        "ans": 1,
+        "exp": "'than' ke saath comparative degree 'longer' use hoti hai."
+      },
+      {
+        "q": "January is the ___ month of the year.",
+        "options": [
+          "cold",
+          "colder",
+          "coldest",
+          "more cold"
+        ],
+        "ans": 2,
+        "exp": "'the' ke saath superlative degree 'coldest' lagti hai."
+      },
+      {
+        "q": "Preventing an accident is ___ than curing it.",
+        "options": [
+          "good",
+          "better",
+          "best",
+          "well"
+        ],
+        "ans": 1,
+        "exp": "Do baaton ki tulna ke liye 'better than' lagta hai."
+      },
+      {
+        "q": "Which degree is correct: 'more better'?",
+        "options": [
+          "Correct",
+          "Wrong (double comparative)",
+          "Only in spoken English",
+          "Only for nouns"
+        ],
+        "ans": 1,
+        "exp": "'more' aur 'better' dono ek saath use nahi hote (double comparative error)."
+      },
+      {
+        "q": "Riya is the ___ girl in the entire class.",
+        "options": [
+          "smart",
+          "smarter",
+          "smartest",
+          "more smart"
+        ],
+        "ans": 2,
+        "exp": "Poori class mein tulna ke liye 'the smartest' use hota hai."
+      }
+    ]
+  },
+  "22": {
+    "title": "Subject-Verb Agreement (Syntax)",
+    "id": "Subject (कर्ता) के अनुसार सही Verb (क्रिया) का चुनाव",
+    "parts": [
+      {
+        "type": "Basic Rule (Singular / Plural)",
+        "formula": "Singular Sub → Singular Verb | Plural Sub → Plural Verb",
+        "ex": [
+          "The boy plays football. (लड़का फुटबॉल खेलता है।)",
+          "The boys play football. (लड़के फुटबॉल खेलते हैं।)"
+        ]
+      },
+      {
+        "type": "Each / Every / Everyone / Someone",
+        "formula": "Always takes a Singular Verb (is, was, has, V5)",
+        "ex": [
+          "Everyone is ready for the trip. (हर कोई यात्रा के लिए तैयार है।)",
+          "Each student has a book. (प्रत्येक छात्र के पास एक किताब है।)"
+        ]
+      },
+      {
+        "type": "Either...or / Neither...nor",
+        "formula": "Verb agrees with the NEAREST subject",
+        "ex": [
+          "Either Ram or his friends are coming. (verb 'friends' ke hisab se)",
+          "Neither the students nor the teacher is present. (verb 'teacher' ke hisab se)"
+        ]
+      },
+      {
+        "type": "As well as / Along with / Together with",
+        "formula": "Verb agrees with the FIRST subject",
+        "ex": [
+          "The teacher, along with the students, is in the hall.",
+          "My friends, as well as I, are going."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Everyone ___ invited to the wedding.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "ans": 2,
+        "exp": "'Everyone' ke saath hamesha singular verb (is) lagti hai."
+      },
+      {
+        "q": "Each of the boys ___ given a prize.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "have"
+        ],
+        "ans": 0,
+        "exp": "'Each of' ke saath singular verb (was) use hoti hai."
+      },
+      {
+        "q": "Neither Riya nor her friends ___ coming today.",
+        "options": [
+          "is",
+          "was",
+          "are",
+          "has"
+        ],
+        "ans": 2,
+        "exp": "'Neither...nor' mein verb nearest subject (friends - plural) ke according aati hai."
+      },
+      {
+        "q": "The captain, along with his players, ___ arrived.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "'along with' mein verb first subject (The captain - singular) ke according aati hai."
+      },
+      {
+        "q": "Bread and butter ___ my favorite breakfast.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "have"
+        ],
+        "ans": 0,
+        "exp": "Ek hi dish/idea ko darshane wale pair ke saath singular verb (is) lagti hai."
+      },
+      {
+        "q": "Mathematics ___ an interesting subject.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "ans": 2,
+        "exp": "Subjects ke naam (Mathematics, Physics) dikhne mein plural par hote singular hain."
+      },
+      {
+        "q": "One of my friends ___ in London.",
+        "options": [
+          "live",
+          "lives",
+          "living",
+          "are living"
+        ],
+        "ans": 1,
+        "exp": "'One of + plural noun' ke saath singular verb (lives) lagti hai."
+      },
+      {
+        "q": "Slow and steady ___ the race.",
+        "options": [
+          "win",
+          "wins",
+          "winning",
+          "won"
+        ],
+        "ans": 1,
+        "exp": "Is proverb mein 'Slow and steady' ko ek unit maan kar 'wins' lagta hai."
+      },
+      {
+        "q": "Either you or he ___ to pay the bill.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "Nearest subject 'he' singular hai, isliye 'has' lagega."
+      },
+      {
+        "q": "The news ___ true.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "ans": 2,
+        "exp": "'News' hamesha uncountable singular noun hai, isliye 'is' lagta hai."
+      }
+    ]
+  },
+  "23": {
+    "title": "Question Tags",
+    "id": "वाक्य के अंत में पुष्टि के लिए छोटा प्रश्न ('है ना?')",
+    "parts": [
+      {
+        "type": "Positive Sentence → Negative Tag",
+        "formula": "Auxiliary + n't + Pronoun?",
+        "ex": [
+          "You are happy, aren't you? (तुम खुश हो, है ना?)",
+          "She plays well, doesn't she? (वह अच्छा खेलती है, है ना?)"
+        ]
+      },
+      {
+        "type": "Negative Sentence → Positive Tag",
+        "formula": "Auxiliary + Pronoun?",
+        "ex": [
+          "He is not busy, is he? (वह व्यस्त नहीं है, है ना?)",
+          "They didn't come, did they? (वे नहीं आए, है ना?)"
+        ]
+      },
+      {
+        "type": "Special Case: 'I am'",
+        "formula": "I am → aren't I? | I am not → am I?",
+        "ex": [
+          "I am late, aren't I? (मैं लेट हूँ, है ना?)",
+          "I am not wrong, am I? (मैं गलत नहीं हूँ, है ना?)"
+        ]
+      },
+      {
+        "type": "Imperative / Let's Rule",
+        "formula": "Order/Request → will you? | Let's → shall we?",
+        "ex": [
+          "Open the door, will you?",
+          "Let's go home, shall we?"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "She is a doctor, ___?",
+        "options": [
+          "is she",
+          "isn't she",
+          "wasn't she",
+          "doesn't she"
+        ],
+        "ans": 1,
+        "exp": "Positive sentence ka tag negative (isn't she) banta hai."
+      },
+      {
+        "q": "They don't like tea, ___?",
+        "options": [
+          "do they",
+          "don't they",
+          "did they",
+          "are they"
+        ],
+        "ans": 0,
+        "exp": "Negative sentence ka tag positive (do they) banta hai."
+      },
+      {
+        "q": "I am your best friend, ___?",
+        "options": [
+          "amn't I",
+          "aren't I",
+          "isn't I",
+          "am I"
+        ],
+        "ans": 1,
+        "exp": "'I am' ka negative question tag hamesha 'aren't I' hota hai."
+      },
+      {
+        "q": "Let's play cricket, ___?",
+        "options": [
+          "will we",
+          "shall we",
+          "do we",
+          "can we"
+        ],
+        "ans": 1,
+        "exp": "'Let's' se shuru hone wale sentence ka tag 'shall we' hota hai."
+      },
+      {
+        "q": "He went to Delhi, ___?",
+        "options": [
+          "did he",
+          "didn't he",
+          "doesn't he",
+          "wasn't he"
+        ],
+        "ans": 1,
+        "exp": "Simple Past positive (went) ka tag 'didn't he' hota hai."
+      },
+      {
+        "q": "You can swim, ___?",
+        "options": [
+          "can you",
+          "can't you",
+          "don't you",
+          "won't you"
+        ],
+        "ans": 1,
+        "exp": "Modal 'can' ka negative tag 'can't you' banta hai."
+      },
+      {
+        "q": "Please close the window, ___?",
+        "options": [
+          "will you",
+          "shall you",
+          "do you",
+          "are you"
+        ],
+        "ans": 0,
+        "exp": "Imperative request ka tag 'will you' hota hai."
+      },
+      {
+        "q": "Nobody called me, ___?",
+        "options": [
+          "didn't they",
+          "did they",
+          "did he",
+          "doesn't he"
+        ],
+        "ans": 1,
+        "exp": "'Nobody' negative word hai, isliye tag positive 'did they' banega."
+      },
+      {
+        "q": "Ram speaks English, ___?",
+        "options": [
+          "doesn't he",
+          "don't he",
+          "isn't he",
+          "didn't he"
+        ],
+        "ans": 0,
+        "exp": "'speaks' (V5) ke liye tag 'doesn't he' lagta hai."
+      },
+      {
+        "q": "We haven't met before, ___?",
+        "options": [
+          "haven't we",
+          "have we",
+          "did we",
+          "do we"
+        ],
+        "ans": 1,
+        "exp": "Negative 'haven't' ka positive tag 'have we' hota hai."
+      }
+    ]
+  },
+  "24": {
+    "title": "Conditional Sentences (If Clauses)",
+    "id": "शर्त वाले वाक्य ('अगर... तो...')",
+    "parts": [
+      {
+        "type": "Type 0 (वैज्ञानिक सत्य / General Truth)",
+        "formula": "If + Present Simple, Present Simple",
+        "ex": [
+          "If you heat ice, it melts. (अगर आप बर्फ को गर्म करते हैं, तो वह पिघल जाती है।)"
+        ]
+      },
+      {
+        "type": "Type 1 (भविष्य की संभव शर्त)",
+        "formula": "If + Present Simple, Sub + will + V1",
+        "ex": [
+          "If it rains, I will stay at home. (अगर बारिश हुई, तो मैं घर पर रहूँगा।)",
+          "If you study hard, you will pass. (अगर तुम मेहनत करोगे, तो पास हो जाओगे।)"
+        ]
+      },
+      {
+        "type": "Type 2 (काल्पनिक स्थिति / Unreal Present)",
+        "formula": "If + Past Simple (were/V2), Sub + would + V1",
+        "ex": [
+          "If I were a bird, I would fly. (अगर मैं पक्षी होता, तो उड़ता।)",
+          "If I had money, I would buy a car. (अगर मेरे पास पैसे होते, तो मैं कार खरीदता।)"
+        ]
+      },
+      {
+        "type": "Type 3 (बीते समय का पछतावा / Unreal Past)",
+        "formula": "If + had + V3, Sub + would have + V3",
+        "ex": [
+          "If you had studied, you would have passed. (अगर तुम पढ़े होते, तो पास हो गए होते।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "If it rains, we ___ cancel the picnic.",
+        "options": [
+          "will",
+          "would",
+          "would have",
+          "are"
+        ],
+        "ans": 0,
+        "exp": "Type 1 Conditional: If + Present Simple → will + V1."
+      },
+      {
+        "q": "If I ___ a king, I would help the poor.",
+        "options": [
+          "am",
+          "was",
+          "were",
+          "had"
+        ],
+        "ans": 2,
+        "exp": "Unreal imagination mein sabhi subjects ke saath 'were' lagta hai."
+      },
+      {
+        "q": "If you heat water to 100°C, it ___.",
+        "options": [
+          "boils",
+          "will boil",
+          "would boil",
+          "boiled"
+        ],
+        "ans": 0,
+        "exp": "Scientific truth (Type 0) mein dono taraf Present Simple lagta hai."
+      },
+      {
+        "q": "If she ___ hard, she will get the job.",
+        "options": [
+          "work",
+          "works",
+          "worked",
+          "will work"
+        ],
+        "ans": 1,
+        "exp": "'If' clause mein 'will' nahi lagta, Present Simple (works) lagta hai."
+      },
+      {
+        "q": "If I had seen him, I ___ have told him.",
+        "options": [
+          "will",
+          "would",
+          "can",
+          "may"
+        ],
+        "ans": 1,
+        "exp": "Type 3 Conditional: If + had + V3 → would have + V3."
+      },
+      {
+        "q": "If he had a car, he ___ drive to office.",
+        "options": [
+          "will",
+          "would",
+          "shall",
+          "can"
+        ],
+        "ans": 1,
+        "exp": "Type 2 Conditional: If + V2 (had) → would + V1."
+      },
+      {
+        "q": "We will miss the train if we ___ hurry.",
+        "options": [
+          "don't",
+          "didn't",
+          "won't",
+          "aren't"
+        ],
+        "ans": 0,
+        "exp": "Type 1 negative: 'if we don't hurry'."
+      },
+      {
+        "q": "If I were you, I ___ accept the offer.",
+        "options": [
+          "will",
+          "would",
+          "shall",
+          "must"
+        ],
+        "ans": 1,
+        "exp": "'If I were you' ke saath hamesha 'would + V1' lagta hai."
+      },
+      {
+        "q": "Unless you work hard, you ___ succeed.",
+        "options": [
+          "will",
+          "won't",
+          "would",
+          "can"
+        ],
+        "ans": 1,
+        "exp": "'Unless' ka matlab 'if not' hota hai, isliye result negative (won't) hoga."
+      },
+      {
+        "q": "If she had invited me, I ___ attended the party.",
+        "options": [
+          "will have",
+          "would have",
+          "would",
+          "had"
+        ],
+        "ans": 1,
+        "exp": "Type 3: If + had + V3 → would have + V3 (attended)."
+      }
+    ]
+  },
+  "25": {
+    "title": "Gerund (V+ing) vs. Infinitive (to + V1)",
+    "id": "Non-Finite Verbs का सही प्रयोग",
+    "parts": [
+      {
+        "type": "Gerund (V1 + ing as a Noun)",
+        "formula": "Verb+ing used as Subject, Object, or after Prepositions",
+        "ex": [
+          "Swimming is a good exercise. (तैरना एक अच्छा व्यायाम है।)",
+          "I enjoy reading books. (मुझे किताबें पढ़ना पसंद है।)"
+        ]
+      },
+      {
+        "type": "Infinitive (to + V1)",
+        "formula": "to + V1 used after want, decide, hope, promise, agree",
+        "ex": [
+          "I want to learn English. (मैं अंग्रेज़ी सीखना चाहता हूँ।)",
+          "She decided to leave early. (उसने जल्दी जाने का फैसला किया।)"
+        ]
+      },
+      {
+        "type": "Verbs followed by Gerund only",
+        "formula": "enjoy, avoid, finish, mind, suggest, keep",
+        "ex": [
+          "Avoid eating junk food. (जंक फूड खाने से बचो।)",
+          "Keep trying until you succeed. (सफल होने तक कोशिश करते रहो।)"
+        ]
+      },
+      {
+        "type": "Bare Infinitive (without 'to')",
+        "formula": "let, make, help, modals (can/may/must) + V1",
+        "ex": [
+          "Let me go now. (मुझे अब जाने दो।)",
+          "She made me laugh. (उसने मुझे हँसाया।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "___ is good for health.",
+        "options": [
+          "Walk",
+          "Walking",
+          "Walked",
+          "To walking"
+        ],
+        "ans": 1,
+        "exp": "Sentence ke subject ke roop mein Gerund (Walking) use hota hai."
+      },
+      {
+        "q": "I want ___ a new laptop.",
+        "options": [
+          "buying",
+          "buy",
+          "to buy",
+          "bought"
+        ],
+        "ans": 2,
+        "exp": "'want' verb ke baad hamesha Infinitive (to + V1) lagta hai."
+      },
+      {
+        "q": "He avoids ___ fast food.",
+        "options": [
+          "to eat",
+          "eating",
+          "eat",
+          "eaten"
+        ],
+        "ans": 1,
+        "exp": "'avoid' ke baad hamesha Gerund (eating) lagta hai."
+      },
+      {
+        "q": "She is good at ___.",
+        "options": [
+          "sing",
+          "to sing",
+          "singing",
+          "sang"
+        ],
+        "ans": 2,
+        "exp": "Preposition (at, in, of) ke baad hamesha Gerund (singing) lagta hai."
+      },
+      {
+        "q": "Let him ___ inside the room.",
+        "options": [
+          "to come",
+          "come",
+          "coming",
+          "came"
+        ],
+        "ans": 1,
+        "exp": "'Let' ke baad bare infinitive (without 'to' - come) lagta hai."
+      },
+      {
+        "q": "They decided ___ to Goa this winter.",
+        "options": [
+          "going",
+          "to go",
+          "go",
+          "gone"
+        ],
+        "ans": 1,
+        "exp": "'decide' ke baad 'to + V1' (to go) lagta hai."
+      },
+      {
+        "q": "Would you mind ___ the door?",
+        "options": [
+          "to close",
+          "closing",
+          "close",
+          "closed"
+        ],
+        "ans": 1,
+        "exp": "'mind' ke baad hamesha Gerund (closing) lagta hai."
+      },
+      {
+        "q": "My teacher made me ___ the poem.",
+        "options": [
+          "to write",
+          "writing",
+          "write",
+          "wrote"
+        ],
+        "ans": 2,
+        "exp": "'make' (made) ke baad bare infinitive (write) lagta hai."
+      },
+      {
+        "q": "She promised ___ me tomorrow.",
+        "options": [
+          "calling",
+          "to call",
+          "call",
+          "called"
+        ],
+        "ans": 1,
+        "exp": "'promise' ke baad 'to + V1' (to call) use hota hai."
+      },
+      {
+        "q": "Stop ___ so much noise!",
+        "options": [
+          "to make",
+          "making",
+          "make",
+          "made"
+        ],
+        "ans": 1,
+        "exp": "Kisi chalti hui kriya ko rokne ke liye 'stop + V-ing' (making) lagta hai."
+      }
+    ]
+  },
+  "26": {
+    "title": "Relative Pronouns (Who, Whom, Whose, Which, That)",
+    "id": "दो वाक्यों को जोड़ने वाले सर्वनाम (Joining Pronouns)",
+    "parts": [
+      {
+        "type": "Who / Whom (इंसानों के लिए - Persons)",
+        "formula": "Who = Subject (जो/जिसने) | Whom = Object (जिसे/जिसको)",
+        "ex": [
+          "The boy who won the race is my brother. (जो लड़का रेस जीता, वह मेरा भाई है।)",
+          "The man whom I met yesterday was a doctor. (जिस आदमी से मैं कल मिला, वह डॉक्टर था।)"
+        ]
+      },
+      {
+        "type": "Whose (अधिकार / Possession)",
+        "formula": "Whose + Noun (जिसका / जिसकी / जिसके)",
+        "ex": [
+          "This is the girl whose bag was stolen. (यह वह लड़की है जिसका बैग चोरी हो गया।)",
+          "I know a man whose son lives in Canada. (मैं एक आदमी को जानता हूँ जिसका बेटा कनाडा में रहता है।)"
+        ]
+      },
+      {
+        "type": "Which (वस्तुओं और जानवरों के लिए)",
+        "formula": "Which = for non-living things and animals",
+        "ex": [
+          "The book which I bought is very good. (जो किताब मैंने खरीदी, वह बहुत अच्छी है।)",
+          "The dog which barked is very friendly. (जो कुत्ता भौंका, वह बहुत दोस्ताना है।)"
+        ]
+      },
+      {
+        "type": "That (इंसान / वस्तु दोनों के लिए)",
+        "formula": "Used after superlatives, all, only, same, nothing",
+        "ex": [
+          "All that glitters is not gold. (हर चमकने वाली चीज़ सोना नहीं होती।)",
+          "This is the best movie that I have seen. (यह सबसे अच्छी फ़िल्म है जो मैंने देखी है।)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The man ___ stole my wallet was caught.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "ans": 0,
+        "exp": "Subject ke roop mein insaan (The man) ke liye 'who' lagta hai."
+      },
+      {
+        "q": "This is the car ___ I bought last month.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "ans": 2,
+        "exp": "Non-living thing (car) ke liye 'which' use hota hai."
+      },
+      {
+        "q": "The girl ___ father is a pilot is my friend.",
+        "options": [
+          "who",
+          "whose",
+          "whom",
+          "which"
+        ],
+        "ans": 1,
+        "exp": "Possession (जिसके पिता) dikhane ke liye 'whose' lagta hai."
+      },
+      {
+        "q": "All ___ glitters is not gold.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "whom"
+        ],
+        "ans": 2,
+        "exp": "'All' ke baad hamesha relative pronoun 'that' lagta hai."
+      },
+      {
+        "q": "The teacher ___ we respect is retiring today.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "ans": 1,
+        "exp": "Object position ('we respect him') ke liye 'whom' lagta hai."
+      },
+      {
+        "q": "I lost the watch ___ my uncle gave me.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "ans": 2,
+        "exp": "Non-living object (watch) ke liye 'which' sahi hai."
+      },
+      {
+        "q": "He is the best player ___ I have ever seen.",
+        "options": [
+          "who",
+          "that",
+          "which",
+          "whom"
+        ],
+        "ans": 1,
+        "exp": "Superlative degree (the best) ke baad 'that' prefer kiya jata hai."
+      },
+      {
+        "q": "The dog ___ bit the boy belongs to our neighbor.",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "ans": 1,
+        "exp": "Animals (dog) ke liye 'which' use hota hai."
+      },
+      {
+        "q": "Do you know the woman ___ lives next door?",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "ans": 0,
+        "exp": "Subject person (the woman) ke liye 'who' lagta hai."
+      },
+      {
+        "q": "I have nothing ___ I can offer you.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "whom"
+        ],
+        "ans": 2,
+        "exp": "'nothing', 'everything', 'only' ke baad 'that' lagta hai."
+      }
+    ]
+  },
+  "27": {
+    "title": "Active & Passive Voice (Future & Modals)",
+    "id": "Future Tense और Modal Verbs का Passive Voice",
+    "parts": [
+      {
+        "type": "Simple Future Passive",
+        "formula": "Obj + will/shall + be + V3 + by + Sub",
+        "ex": [
+          "Active: She will write a letter. → Passive: A letter will be written by her.",
+          "Active: They will win the match. → Passive: The match will be won by them."
+        ]
+      },
+      {
+        "type": "Future Perfect Passive",
+        "formula": "Obj + will/shall + have + been + V3 + by + Sub",
+        "ex": [
+          "Active: He will have finished the task. → Passive: The task will have been finished by him."
+        ]
+      },
+      {
+        "type": "Modal Verbs Passive",
+        "formula": "Obj + Modal (can/may/must/should) + be + V3 + by + Sub",
+        "ex": [
+          "Active: You should help him. → Passive: He should be helped by you.",
+          "Active: I can solve this sum. → Passive: This sum can be solved by me."
+        ]
+      },
+      {
+        "type": "Imperative Sentences Passive",
+        "formula": "Let + Obj + be + V3 (OR) You are ordered/requested to + V1",
+        "ex": [
+          "Active: Open the door. → Passive: Let the door be opened.",
+          "Active: Please sit down. → Passive: You are requested to sit down."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Passive of 'She will sing a song':",
+        "options": [
+          "A song will sung by her.",
+          "A song will be sung by her.",
+          "A song is sung by her.",
+          "A song will being sung by her."
+        ],
+        "ans": 1,
+        "exp": "Simple Future Passive mein 'will be + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'I can lift this box':",
+        "options": [
+          "This box can lifted by me.",
+          "This box can be lifted by me.",
+          "This box could be lifted by me.",
+          "This box is lifted by me."
+        ],
+        "ans": 1,
+        "exp": "Modal Passive mein 'modal + be + V3' (can be lifted) lagta hai."
+      },
+      {
+        "q": "Passive of 'You must follow the rules':",
+        "options": [
+          "The rules must followed by you.",
+          "The rules must be followed by you.",
+          "The rules are followed by you.",
+          "The rules should be followed by you."
+        ],
+        "ans": 1,
+        "exp": "'must' ka passive 'must be + V3' hota hai."
+      },
+      {
+        "q": "Passive of 'Close the window':",
+        "options": [
+          "Let the window closed.",
+          "Let the window be closed.",
+          "The window is closed.",
+          "Let be the window closed."
+        ],
+        "ans": 1,
+        "exp": "Imperative order ka passive 'Let + Obj + be + V3' hota hai."
+      },
+      {
+        "q": "Passive of 'Please help me':",
+        "options": [
+          "Let me be helped.",
+          "You are requested to help me.",
+          "I am requested to help.",
+          "You are ordered to help me."
+        ],
+        "ans": 1,
+        "exp": "'Please' wale sentences ka passive 'You are requested to + V1' banta hai."
+      },
+      {
+        "q": "Passive of 'We should respect our elders':",
+        "options": [
+          "Our elders should respected by us.",
+          "Our elders should be respected by us.",
+          "Our elders are respected by us.",
+          "Our elders were respected by us."
+        ],
+        "ans": 1,
+        "exp": "'should' ka passive 'should be + V3' (should be respected) hota hai."
+      },
+      {
+        "q": "Passive of 'He will have completed the work':",
+        "options": [
+          "The work will be completed by him.",
+          "The work will have been completed by him.",
+          "The work has been completed by him.",
+          "The work would be completed by him."
+        ],
+        "ans": 1,
+        "exp": "Future Perfect Passive mein 'will have been + V3' lagta hai."
+      },
+      {
+        "q": "Passive of 'May I take this pen?':",
+        "options": [
+          "May this pen taken by me?",
+          "May this pen be taken by me?",
+          "Might this pen be taken by me?",
+          "Can this pen be taken by me?"
+        ],
+        "ans": 1,
+        "exp": "Interrogative modal passive: 'May + Obj + be + V3?'"
+      },
+      {
+        "q": "Which of these is NOT a valid passive structure?",
+        "options": [
+          "will be done",
+          "can be made",
+          "must been seen",
+          "should be read"
+        ],
+        "ans": 2,
+        "exp": "Modals ke baad 'been' nahi balki 'be' + V3 lagta hai."
+      },
+      {
+        "q": "Passive of 'Don't touch it':",
+        "options": [
+          "Let it not be touched.",
+          "Let not it touched.",
+          "It is not touched.",
+          "Let it be not touch."
+        ],
+        "ans": 0,
+        "exp": "Negative imperative passive: 'Let + Obj + not + be + V3'."
+      }
+    ]
+  },
+  "28": {
+    "title": "Direct & Indirect (Imperative & Exclamatory)",
+    "id": "आज्ञा, प्रार्थना और विस्मयादिबोधक वाक्यों का Narration",
+    "parts": [
+      {
+        "type": "Imperative (Order / Request / Advice)",
+        "formula": "said to → ordered / requested / advised + Obj + to + V1",
+        "ex": [
+          "He said to me, \"Please help me.\" → He requested me to help him.",
+          "The teacher said, \"Sit down.\" → The teacher ordered to sit down."
+        ]
+      },
+      {
+        "type": "Negative Imperative (Don't / Forbid)",
+        "formula": "not to + V1 (OR) forbade + Obj + to + V1",
+        "ex": [
+          "Mother said to me, \"Don't go out.\" → Mother advised me not to go out.",
+          "OR: Mother forbade me to go out."
+        ]
+      },
+      {
+        "type": "Exclamatory (Joy / Sorrow / Surprise)",
+        "formula": "exclaimed with joy/sorrow/surprise + that + assertive sentence",
+        "ex": [
+          "He said, \"Hurrah! We won.\" → He exclaimed with joy that they had won.",
+          "She said, \"Alas! I am ruined.\" → She exclaimed with sorrow that she was ruined."
+        ]
+      },
+      {
+        "type": "Optative (Wish / Prayer)",
+        "formula": "said → prayed / wished + that + Sub + might + V1",
+        "ex": [
+          "He said to me, \"May God bless you!\" → He prayed that God might bless me."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He said to me, \"Please open the door.\"",
+        "options": [
+          "He ordered me to open the door.",
+          "He requested me to open the door.",
+          "He told me that open the door.",
+          "He asked me if open the door."
+        ],
+        "ans": 1,
+        "exp": "'Please' ke liye 'requested + Obj + to + V1' lagta hai."
+      },
+      {
+        "q": "The doctor said to him, \"Take rest.\"",
+        "options": [
+          "The doctor advised him to take rest.",
+          "The doctor advised him take rest.",
+          "The doctor requested him to take rest.",
+          "The doctor told him that take rest."
+        ],
+        "ans": 0,
+        "exp": "Doctor ki salah ke liye 'advised + Obj + to + V1' lagta hai."
+      },
+      {
+        "q": "She said, \"Don't make a noise.\"",
+        "options": [
+          "She told to not make a noise.",
+          "She told me not to make a noise.",
+          "She ordered me don't make a noise.",
+          "She said not making a noise."
+        ],
+        "ans": 1,
+        "exp": "Negative imperative mein 'not to + V1' use hota hai."
+      },
+      {
+        "q": "He said, \"Hurrah! I passed the exam.\"",
+        "options": [
+          "He said that he passed.",
+          "He exclaimed with joy that he had passed the exam.",
+          "He exclaimed with sorrow that he had passed.",
+          "He told with joy that I passed."
+        ],
+        "ans": 1,
+        "exp": "'Hurrah!' khushi (joy) dikhata hai, aur tense Past Perfect ho jata hai."
+      },
+      {
+        "q": "She said, \"Alas! My dog is dead.\"",
+        "options": [
+          "She exclaimed with joy that her dog was dead.",
+          "She exclaimed with sorrow that her dog was dead.",
+          "She said that her dog is dead.",
+          "She asked if her dog was dead."
+        ],
+        "ans": 1,
+        "exp": "'Alas!' dukh (sorrow) dikhata hai, isliye 'exclaimed with sorrow'."
+      },
+      {
+        "q": "My mother said, \"May you live long!\"",
+        "options": [
+          "My mother wished that I may live long.",
+          "My mother prayed that I might live long.",
+          "My mother ordered that I might live long.",
+          "My mother told me that live long."
+        ],
+        "ans": 1,
+        "exp": "Blessing/Prayer mein 'May' change hokar 'might' ban jata hai."
+      },
+      {
+        "q": "In Indirect speech, 'forbade' already has a negative meaning, so we use ___.",
+        "options": [
+          "not to + V1",
+          "to + V1",
+          "don't + V1",
+          "never + V1"
+        ],
+        "ans": 1,
+        "exp": "'forbade' khud negative hai, isliye iske baad 'not' nahi lagta (sirf 'to + V1')."
+      },
+      {
+        "q": "The captain said, \"March forward!\"",
+        "options": [
+          "The captain requested to march forward.",
+          "The captain ordered them to march forward.",
+          "The captain asked them to march forward.",
+          "The captain wished to march forward."
+        ],
+        "ans": 1,
+        "exp": "Command/Order ke liye 'ordered + to + V1' lagta hai."
+      },
+      {
+        "q": "He said, \"What a beautiful flower!\"",
+        "options": [
+          "He exclaimed that it was a very beautiful flower.",
+          "He asked what a beautiful flower it was.",
+          "He told that it is a beautiful flower.",
+          "He said that what a beautiful flower."
+        ],
+        "ans": 0,
+        "exp": "Exclamatory 'What a...' assertive 'it was a very...' ban jata hai."
+      },
+      {
+        "q": "Which reporting verb is used for 'Good morning!'?",
+        "options": [
+          "ordered",
+          "asked",
+          "wished",
+          "forbade"
+        ],
+        "ans": 2,
+        "exp": "Greetings (Good morning, Happy birthday) ke liye 'wished' lagta hai."
+      }
+    ]
+  },
+  "29": {
+    "title": "Punctuation & Capitalization Rules",
+    "id": "विराम चिह्न और बड़े अक्षरों (Capital Letters) के नियम",
+    "parts": [
+      {
+        "type": "Capital Letters (बड़े अक्षर)",
+        "formula": "First letter of sentence, pronoun 'I', proper nouns (names, cities, days, months)",
+        "ex": [
+          "On Monday, Amit and I went to Jaipur.",
+          "Hindi and English are spoken in India."
+        ]
+      },
+      {
+        "type": "Full Stop (.) / Question Mark (?) / Exclamation (!)",
+        "formula": "Statement (.) | Question (?) | Strong feeling (!)",
+        "ex": [
+          "She lives in Delhi. (Statement)",
+          "Where do you live? (Question) | Wow! That is amazing! (Exclamation)"
+        ]
+      },
+      {
+        "type": "Comma (,)",
+        "formula": "Used to separate items in a list or after introductory words",
+        "ex": [
+          "I bought apples, bananas, oranges, and grapes.",
+          "Yes, I am coming with you."
+        ]
+      },
+      {
+        "type": "Apostrophe (')",
+        "formula": "Shows possession (Rahul's book) or contraction (don't = do not)",
+        "ex": [
+          "This is my sister's phone. (Possession)",
+          "I can't come today. (Contraction)"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which sentence has correct capitalization?",
+        "options": [
+          "i live in jaipur.",
+          "I live in jaipur.",
+          "I live in Jaipur.",
+          "i live in Jaipur."
+        ],
+        "ans": 2,
+        "exp": "Pronoun 'I' aur Proper Noun 'Jaipur' dono capital mein hote hain."
+      },
+      {
+        "q": "Which punctuation mark ends a question?",
+        "options": [
+          "Full stop (.)",
+          "Comma (,)",
+          "Question mark (?)",
+          "Apostrophe (')"
+        ],
+        "ans": 2,
+        "exp": "Questions ke end mein Question mark (?) lagta hai."
+      },
+      {
+        "q": "Choose the correct contraction for 'do not':",
+        "options": [
+          "do'nt",
+          "don't",
+          "dont'",
+          "d'not"
+        ],
+        "ans": 1,
+        "exp": "Sahi apostrophe placement 'don't' hota hai."
+      },
+      {
+        "q": "Which punctuation mark shows possession?",
+        "options": [
+          "Comma (,)",
+          "Apostrophe (')",
+          "Semicolon (;)",
+          "Colon (:)"
+        ],
+        "ans": 1,
+        "exp": "Adhikar (e.g., Ram's book) ke liye apostrophe ('s) lagta hai."
+      },
+      {
+        "q": "Choose the correctly punctuated sentence:",
+        "options": [
+          "Wow what a great shot.",
+          "Wow! What a great shot!",
+          "Wow, what a great shot?",
+          "wow! what a great shot!"
+        ],
+        "ans": 1,
+        "exp": "Strong emotion ke liye exclamation mark (!) lagta hai."
+      },
+      {
+        "q": "Which word should ALWAYS be capitalized?",
+        "options": [
+          "he",
+          "she",
+          "they",
+          "i (pronoun)"
+        ],
+        "ans": 3,
+        "exp": "Pronoun 'I' sentence mein kahin bhi ho, hamesha capital rehta hai."
+      },
+      {
+        "q": "Which punctuation separates items in a list?",
+        "options": [
+          "Comma (,)",
+          "Question mark (?)",
+          "Exclamation (!)",
+          "Apostrophe (')"
+        ],
+        "ans": 0,
+        "exp": "List ke items ko alag karne ke liye Comma (,) use hota hai."
+      },
+      {
+        "q": "Choose the correct plural possessive for 'boys':",
+        "options": [
+          "boy's hostel",
+          "boys' hostel",
+          "boys hostel's",
+          "boy hostel"
+        ],
+        "ans": 1,
+        "exp": "Plural noun 'boys' (ending in s) ke baad sirf apostrophe (boys') lagta hai."
+      },
+      {
+        "q": "Days of the week (Monday, Sunday) start with a ___.",
+        "options": [
+          "small letter",
+          "capital letter",
+          "comma",
+          "hyphen"
+        ],
+        "ans": 1,
+        "exp": "Days aur Months ke naam proper nouns hain, isliye capital se shuru hote hain."
+      },
+      {
+        "q": "Select the correct sentence:",
+        "options": [
+          "No i am busy.",
+          "No, I am busy.",
+          "no, I am busy.",
+          "No I am busy?"
+        ],
+        "ans": 1,
+        "exp": "'No,' ke baad comma aur 'I' capital aata hai."
+      }
+    ]
+  },
+  "30": {
+    "title": "Common Grammar Errors (SSC Special)",
+    "id": "परीक्षा में सबसे ज़्यादा पूछे जाने वाले Grammar Rules",
+    "parts": [
+      {
+        "type": "Uncountable Nouns (No 's/es')",
+        "formula": "furniture, luggage, advice, information, scenery, hair (always singular)",
+        "ex": [
+          "Wrong: Give me some advices. → Right: Give me some advice.",
+          "Wrong: The sceneries are nice. → Right: The scenery is nice."
+        ]
+      },
+      {
+        "type": "Redundancy (दोहराए गए शब्द हटाएँ)",
+        "formula": "return back ❌ | repeat again ❌ | cousin brother/sister ❌",
+        "ex": [
+          "Wrong: He returned back home. → Right: He returned home.",
+          "Wrong: She is my cousin sister. → Right: She is my cousin."
+        ]
+      },
+      {
+        "type": "Senior / Junior / Prefer + 'to' (not 'than')",
+        "formula": "senior to | junior to | superior to | prefer ... to",
+        "ex": [
+          "Wrong: He is senior than me. → Right: He is senior to me.",
+          "Wrong: I prefer tea than coffee. → Right: I prefer tea to coffee."
+        ]
+      },
+      {
+        "type": "No Future Tense after 'if / when / unless'",
+        "formula": "If + Present Simple, Future Simple",
+        "ex": [
+          "Wrong: If he will come, I will go. → Right: If he comes, I will go.",
+          "Wrong: Unless you do not work hard... → Right: Unless you work hard..."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "He is senior ___ me by two years.",
+        "options": [
+          "than",
+          "to",
+          "from",
+          "by"
+        ],
+        "ans": 1,
+        "exp": "'senior', 'junior', 'superior' ke saath 'than' nahi 'to' lagta hai."
+      },
+      {
+        "q": "I prefer coffee ___ tea.",
+        "options": [
+          "than",
+          "to",
+          "over",
+          "from"
+        ],
+        "ans": 1,
+        "exp": "'prefer' ke saath comparison ke liye 'to' lagta hai."
+      },
+      {
+        "q": "Choose the correct sentence:",
+        "options": [
+          "She gave me good advices.",
+          "She gave me good advice.",
+          "She gave me an advice.",
+          "She gave me many advices."
+        ],
+        "ans": 1,
+        "exp": "'advice' uncountable noun hai, ismein 's' ya 'an' nahi lagta."
+      },
+      {
+        "q": "Find the error: 'He returned back from Delhi.'",
+        "options": [
+          "He",
+          "returned back",
+          "from",
+          "Delhi"
+        ],
+        "ans": 1,
+        "exp": "'return' ka matlab hi wapas aana hota hai, isliye 'back' redundant hai."
+      },
+      {
+        "q": "Choose the correct sentence:",
+        "options": [
+          "He is my cousin brother.",
+          "He is my cousin.",
+          "He is my cousin's brother.",
+          "He is mine cousin."
+        ],
+        "ans": 1,
+        "exp": "'cousin' ke saath 'brother' ya 'sister' nahi lagate."
+      },
+      {
+        "q": "If it ___ tomorrow, we will cancel the trip.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained",
+          "is raining"
+        ],
+        "ans": 1,
+        "exp": "'If' clause mein 'will' nahi balki Present Simple (rains) lagta hai."
+      },
+      {
+        "q": "The scenery of Kashmir ___ very beautiful.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "ans": 2,
+        "exp": "'scenery' uncountable singular noun hai, isliye 'is' lagta hai."
+      },
+      {
+        "q": "She is afraid ___ spiders.",
+        "options": [
+          "from",
+          "of",
+          "with",
+          "by"
+        ],
+        "ans": 1,
+        "exp": "Fixed preposition: 'afraid of' (not 'afraid from')."
+      },
+      {
+        "q": "He is good ___ mathematics.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "with"
+        ],
+        "ans": 1,
+        "exp": "Kisi subject ya skill mein accha hone ke liye 'good at' lagta hai."
+      },
+      {
+        "q": "Please ___ the question again.",
+        "options": [
+          "repeat",
+          "repeat again",
+          "repeating",
+          "repeats"
+        ],
+        "ans": 0,
+        "exp": "'repeat' ke saath 'again' lagana galat (redundant) hai."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7622 @@
+{
+  "1": {
+    "Synonyms": [
+      {
+        "w": "Abandon",
+        "m": "त्याग देना (Leave / Forsake)"
+      },
+      {
+        "w": "Abolish",
+        "m": "समाप्त करना (Cancel / Eradicate)"
+      },
+      {
+        "w": "Abundant",
+        "m": "प्रचुर (Plentiful / Ample)"
+      },
+      {
+        "w": "Adept",
+        "m": "निपुण (Skilled / Proficient)"
+      },
+      {
+        "w": "Adversity",
+        "m": "विपत्ति (Misfortune / Hardship)"
+      },
+      {
+        "w": "Agile",
+        "m": "फुर्तीला (Nimble / Active)"
+      },
+      {
+        "w": "Alleviate",
+        "m": "कम करना (Reduce / Relieve)"
+      },
+      {
+        "w": "Ambiguous",
+        "m": "अस्पष्ट (Unclear / Vague)"
+      },
+      {
+        "w": "Amicable",
+        "m": "मित्रवत (Friendly / Cordial)"
+      },
+      {
+        "w": "Anxiety",
+        "m": "चिंता (Worry / Apprehension)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Ancient",
+        "m": "प्राचीन × Modern (आधुनिक)"
+      },
+      {
+        "w": "Accept",
+        "m": "स्वीकार करना × Reject (अस्वीकार करना)"
+      },
+      {
+        "w": "Arrogant",
+        "m": "घमंडी × Humble (विनम्र)"
+      },
+      {
+        "w": "Artificial",
+        "m": "कृत्रिम × Natural (प्राकृतिक)"
+      },
+      {
+        "w": "Ascend",
+        "m": "ऊपर चढ़ना × Descend (नीचे उतरना)"
+      },
+      {
+        "w": "Attract",
+        "m": "आकर्षित करना × Repel (प्रतिकर्षित करना)"
+      },
+      {
+        "w": "Abundance",
+        "m": "प्रचुरता × Scarcity (कमी)"
+      },
+      {
+        "w": "Acquit",
+        "m": "बरी करना × Convict (दोषी ठहराना)"
+      },
+      {
+        "w": "Active",
+        "m": "सक्रिय × Passive / Lazy (निष्क्रिय)"
+      },
+      {
+        "w": "Advance",
+        "m": "आगे बढ़ना × Retreat (पीछे हटना)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Optimist",
+        "m": "आशावादी (One who looks at the bright side)"
+      },
+      {
+        "w": "Pessimist",
+        "m": "निराशावादी (One who looks at the dark side)"
+      },
+      {
+        "w": "Atheist",
+        "m": "नास्तिक (One who does not believe in God)"
+      },
+      {
+        "w": "Theist",
+        "m": "आस्तिक (One who believes in God)"
+      },
+      {
+        "w": "Omnipotent",
+        "m": "सर्वशक्तिमान (All-powerful)"
+      },
+      {
+        "w": "Omnipresent",
+        "m": "सर्वव्यापी (Present everywhere)"
+      },
+      {
+        "w": "Omniscient",
+        "m": "सर्वज्ञ (All-knowing)"
+      },
+      {
+        "w": "Philanthropist",
+        "m": "परोपकारी (Lover of mankind)"
+      },
+      {
+        "w": "Misanthrope",
+        "m": "मानवद्वेषी (Hater of mankind)"
+      },
+      {
+        "w": "Autobiography",
+        "m": "आत्मकथा (Life story written by oneself)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Break the ice",
+        "m": "चुप्पी तोड़ना (Start a conversation)"
+      },
+      {
+        "w": "A piece of cake",
+        "m": "बहुत आसान काम (Very easy task)"
+      },
+      {
+        "w": "Once in a blue moon",
+        "m": "कभी-कभार (Very rarely)"
+      },
+      {
+        "w": "Blessing in disguise",
+        "m": "दुख के भेष में सुख (Hidden good fortune)"
+      },
+      {
+        "w": "At the eleventh hour",
+        "m": "अंतिम समय में (At the very last moment)"
+      },
+      {
+        "w": "Bed of roses",
+        "m": "आरामदायक स्थिति (Easy and comfortable situation)"
+      },
+      {
+        "w": "Call it a day",
+        "m": "आज का काम समाप्त करना (Stop working)"
+      },
+      {
+        "w": "Burn the midnight oil",
+        "m": "देर रात तक मेहनत करना (Study/work late)"
+      },
+      {
+        "w": "Hit the nail on the head",
+        "m": "सटीक बात कहना (Be exactly right)"
+      },
+      {
+        "w": "Bite the bullet",
+        "m": "कठिन स्थिति का सामना करना (Face difficulty bravely)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Give up",
+        "m": "हार मान लेना (Stop trying / Quit)"
+      },
+      {
+        "w": "Look after",
+        "m": "देखभाल करना (Take care of)"
+      },
+      {
+        "w": "Call off",
+        "m": "रद्द करना (Cancel)"
+      },
+      {
+        "w": "Put off",
+        "m": "स्थगित करना (Postpone)"
+      },
+      {
+        "w": "Carry on",
+        "m": "जारी रखना (Continue)"
+      },
+      {
+        "w": "Find out",
+        "m": "पता लगाना (Discover)"
+      },
+      {
+        "w": "Break down",
+        "m": "खराब हो जाना (Stop functioning)"
+      },
+      {
+        "w": "Bring up",
+        "m": "पालन-पोषण करना (Raise a child)"
+      },
+      {
+        "w": "Come across",
+        "m": "संयोग से मिलना (Meet by chance)"
+      },
+      {
+        "w": "Get over",
+        "m": "उबर जाना (Recover from)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Accommodate",
+        "m": "जगह देना (Double c, Double m)"
+      },
+      {
+        "w": "Achieve",
+        "m": "हासिल करना (i before e)"
+      },
+      {
+        "w": "Acquire",
+        "m": "प्राप्त करना (a-c-q-u-i-r-e)"
+      },
+      {
+        "w": "Address",
+        "m": "पता (Double d, Double s)"
+      },
+      {
+        "w": "Aggressive",
+        "m": "आक्रामक (Double g, Double s)"
+      },
+      {
+        "w": "Amateur",
+        "m": "शौकिया (a-m-a-t-e-u-r)"
+      },
+      {
+        "w": "Apparent",
+        "m": "स्पष्ट (Double p, -ent)"
+      },
+      {
+        "w": "Argument",
+        "m": "बहस (No 'e' after 'u')"
+      },
+      {
+        "w": "Beginning",
+        "m": "शुरुआत (Single g, Double n)"
+      },
+      {
+        "w": "Believe",
+        "m": "विश्वास करना (i before e)"
+      }
+    ]
+  },
+  "2": {
+    "Synonyms": [
+      {
+        "w": "Benevolent",
+        "m": "दयालु (Kind / Generous)"
+      },
+      {
+        "w": "Brisk",
+        "m": "तेज़ / फुर्तीला (Quick / Energetic)"
+      },
+      {
+        "w": "Brittle",
+        "m": "भंगुर / नाज़ुक (Fragile / Breakable)"
+      },
+      {
+        "w": "Candid",
+        "m": "स्पष्टवादी (Frank / Honest)"
+      },
+      {
+        "w": "Chaos",
+        "m": "अराजकता (Disorder / Confusion)"
+      },
+      {
+        "w": "Commence",
+        "m": "प्रारंभ करना (Begin / Start)"
+      },
+      {
+        "w": "Compassion",
+        "m": "करुणा (Sympathy / Pity)"
+      },
+      {
+        "w": "Conceal",
+        "m": "छिपाना (Hide / Cover)"
+      },
+      {
+        "w": "Concur",
+        "m": "सहमत होना (Agree / Consent)"
+      },
+      {
+        "w": "Courageous",
+        "m": "साहसी (Brave / Valiant)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Barren",
+        "m": "बंजर × Fertile (उपजाऊ)"
+      },
+      {
+        "w": "Blunt",
+        "m": "कुंद / भोथरा × Sharp (तेज़)"
+      },
+      {
+        "w": "Bold",
+        "m": "निडर × Timid (डरपोक)"
+      },
+      {
+        "w": "Boon",
+        "m": "वरदान × Bane / Curse (अभिशाप)"
+      },
+      {
+        "w": "Bright",
+        "m": "चमकीला × Dull / Dim (फीका)"
+      },
+      {
+        "w": "Broad",
+        "m": "चौड़ा × Narrow (संकीर्ण)"
+      },
+      {
+        "w": "Brutal",
+        "m": "क्रूर × Gentle / Kind (दयालु)"
+      },
+      {
+        "w": "Calm",
+        "m": "शांत × Agitated (उत्तेजित)"
+      },
+      {
+        "w": "Capture",
+        "m": "पकड़ना × Release (मुक्त करना)"
+      },
+      {
+        "w": "Careful",
+        "m": "सावधान × Careless (लापरवाह)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Biography",
+        "m": "जीवनी (Life story written by someone else)"
+      },
+      {
+        "w": "Bibliophile",
+        "m": "पुस्तक प्रेमी (Lover of books)"
+      },
+      {
+        "w": "Altruist",
+        "m": "परोपकारी (Selfless helper of others)"
+      },
+      {
+        "w": "Ambidextrous",
+        "m": "उभयहस्त (Can use both hands equally)"
+      },
+      {
+        "w": "Anonymous",
+        "m": "गुमनाम (Without a name)"
+      },
+      {
+        "w": "Aristocracy",
+        "m": "कुलीनतंत्र (Government by nobles)"
+      },
+      {
+        "w": "Autocracy",
+        "m": "तानाशाही (Government by one person)"
+      },
+      {
+        "w": "Bureaucracy",
+        "m": "नौकरशाही (Government by officials)"
+      },
+      {
+        "w": "Calligraphy",
+        "m": "सुलेखन (Art of beautiful handwriting)"
+      },
+      {
+        "w": "Cacography",
+        "m": "कुलेखन (Bad handwriting)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Crocodile tears",
+        "m": "मगरमच्छ के आँसू (False sorrow)"
+      },
+      {
+        "w": "Cost an arm and a leg",
+        "m": "बहुत महंगा होना (Very expensive)"
+      },
+      {
+        "w": "Cry over spilled milk",
+        "m": "व्यर्थ पछताना (Regret past loss)"
+      },
+      {
+        "w": "Cut corners",
+        "m": "सस्ता/लापरवाह काम करना (Do poorly to save money)"
+      },
+      {
+        "w": "Dark horse",
+        "m": "छुपा रुस्तम (Unexpected winner)"
+      },
+      {
+        "w": "Beat around the bush",
+        "m": "घुमा-फिराकर बात करना (Avoid main topic)"
+      },
+      {
+        "w": "Back to square one",
+        "m": "फिर से शुरुआत करना (Start over)"
+      },
+      {
+        "w": "Face the music",
+        "m": "परिणाम भुगतना (Accept punishment)"
+      },
+      {
+        "w": "A hot potato",
+        "m": "विवादास्पद मुद्दा (Controversial issue)"
+      },
+      {
+        "w": "In hot water",
+        "m": "मुसीबत में (In trouble)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Give in",
+        "m": "झुक जाना / हार मानना (Surrender)"
+      },
+      {
+        "w": "Give away",
+        "m": "बाँटना (Distribute)"
+      },
+      {
+        "w": "Look into",
+        "m": "जाँच करना (Investigate)"
+      },
+      {
+        "w": "Look for",
+        "m": "तलाश करना (Search for)"
+      },
+      {
+        "w": "Look down upon",
+        "m": "नीचा दिखाना (Despise)"
+      },
+      {
+        "w": "Put on",
+        "m": "पहनना (Wear clothes)"
+      },
+      {
+        "w": "Put out",
+        "m": "बुझाना (Extinguish fire)"
+      },
+      {
+        "w": "Run out of",
+        "m": "समाप्त हो जाना (Have no more left)"
+      },
+      {
+        "w": "Take off",
+        "m": "उतारना / उड़ान भरना (Remove / Fly)"
+      },
+      {
+        "w": "Turn down",
+        "m": "ठुकरा देना (Reject an offer)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Bureaucracy",
+        "m": "नौकरशाही (b-u-r-e-a-u-c-r-a-c-y)"
+      },
+      {
+        "w": "Calendar",
+        "m": "पंचांग (-ar at the end)"
+      },
+      {
+        "w": "Camouflage",
+        "m": "छलावरण (c-a-m-o-u-f-l-a-g-e)"
+      },
+      {
+        "w": "Caribbean",
+        "m": "कैरेबियाई (Single r, Double b)"
+      },
+      {
+        "w": "Category",
+        "m": "श्रेणी (c-a-t-e-g-o-r-y)"
+      },
+      {
+        "w": "Cemetery",
+        "m": "कब्रिस्तान (Three 'e's, no 'a')"
+      },
+      {
+        "w": "Changeable",
+        "m": "परिवर्तनशील (Keep 'e' before -able)"
+      },
+      {
+        "w": "Colleague",
+        "m": "सहकर्मी (Double l, -eague)"
+      },
+      {
+        "w": "Committee",
+        "m": "समिति (Double m, Double t, Double e)"
+      },
+      {
+        "w": "Conscience",
+        "m": "अंतरात्मा (con + science)"
+      }
+    ]
+  },
+  "3": {
+    "Synonyms": [
+      {
+        "w": "Dearth",
+        "m": "कमी (Scarcity / Shortage)"
+      },
+      {
+        "w": "Diligent",
+        "m": "मेहनती (Hardworking / Industrious)"
+      },
+      {
+        "w": "Dismal",
+        "m": "निराशाजनक (Gloomy / Bleak)"
+      },
+      {
+        "w": "Eager",
+        "m": "उत्सुक (Keen / Enthusiastic)"
+      },
+      {
+        "w": "Eccentric",
+        "m": "सनकी (Peculiar / Strange)"
+      },
+      {
+        "w": "Eloquence",
+        "m": "वाक्पटुता (Fluency / Articulateness)"
+      },
+      {
+        "w": "Eminent",
+        "m": "प्रसिद्ध (Famous / Distinguished)"
+      },
+      {
+        "w": "Enormous",
+        "m": "विशाल (Huge / Massive)"
+      },
+      {
+        "w": "Eradicate",
+        "m": "जड़ से मिटाना (Destroy / Eliminate)"
+      },
+      {
+        "w": "Essential",
+        "m": "आवश्यक (Vital / Necessary)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Cautious",
+        "m": "सतर्क × Reckless (लापरवाह)"
+      },
+      {
+        "w": "Cheap",
+        "m": "सस्ता × Expensive (महंगा)"
+      },
+      {
+        "w": "Cheerful",
+        "m": "प्रसन्न × Gloomy (उदास)"
+      },
+      {
+        "w": "Civilized",
+        "m": "सभ्य × Savage (असभ्य)"
+      },
+      {
+        "w": "Coarse",
+        "m": "खुरदरा × Fine / Smooth (चिकना)"
+      },
+      {
+        "w": "Conceal",
+        "m": "छिपाना × Reveal (प्रकट करना)"
+      },
+      {
+        "w": "Condemn",
+        "m": "निंदा करना × Praise (प्रशंसा करना)"
+      },
+      {
+        "w": "Confess",
+        "m": "स्वीकार करना × Deny (मना करना)"
+      },
+      {
+        "w": "Courage",
+        "m": "साहस × Cowardice (कायरता)"
+      },
+      {
+        "w": "Create",
+        "m": "बनाना × Destroy (नष्ट करना)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Cannibal",
+        "m": "नरभक्षी (One who eats human flesh)"
+      },
+      {
+        "w": "Carnivore",
+        "m": "मांसाहारी (Meat eater)"
+      },
+      {
+        "w": "Herbivore",
+        "m": "शाकाहारी (Plant eater)"
+      },
+      {
+        "w": "Omnivore",
+        "m": "सर्वाहारी (Eats both plants and meat)"
+      },
+      {
+        "w": "Contemporary",
+        "m": "समकालीन (Living at the same time)"
+      },
+      {
+        "w": "Credulous",
+        "m": "भोला / आसानी से विश्वास करने वाला"
+      },
+      {
+        "w": "Cynic",
+        "m": "निंदक (Doubts everyone's sincerity)"
+      },
+      {
+        "w": "Democracy",
+        "m": "लोकतंत्र (Government by the people)"
+      },
+      {
+        "w": "Egoist",
+        "m": "अहंकारी (Self-centered person)"
+      },
+      {
+        "w": "Ephemeral",
+        "m": "क्षणभंगुर (Lasting for a very short time)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Keep at arm's length",
+        "m": "दूरी बनाए रखना (Avoid closeness)"
+      },
+      {
+        "w": "Kill two birds with one stone",
+        "m": "एक तीर से दो शिकार (Two results, one action)"
+      },
+      {
+        "w": "Leave no stone unturned",
+        "m": "कोई कसर न छोड़ना (Try every possible way)"
+      },
+      {
+        "w": "Let the cat out of the bag",
+        "m": "राज़ खोल देना (Reveal a secret)"
+      },
+      {
+        "w": "Make both ends meet",
+        "m": "गुज़ारा करना (Manage expenses)"
+      },
+      {
+        "w": "Nip in the bud",
+        "m": "शुरुआत में ही नष्ट करना (Stop early)"
+      },
+      {
+        "w": "On cloud nine",
+        "m": "बहुत खुश होना (Extremely happy)"
+      },
+      {
+        "w": "Out of the blue",
+        "m": "अचानक (Unexpectedly)"
+      },
+      {
+        "w": "Pull someone's leg",
+        "m": "मज़ाक उड़ाना (Tease playfully)"
+      },
+      {
+        "w": "Read between the lines",
+        "m": "छिपा अर्थ समझना (Understand hidden meaning)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Break out",
+        "m": "अचानक फैलना (Start suddenly - war/fire)"
+      },
+      {
+        "w": "Break into",
+        "m": "ज़बरदस्ती घुसना (Enter illegally)"
+      },
+      {
+        "w": "Bring about",
+        "m": "घटित करना (Cause to happen)"
+      },
+      {
+        "w": "Call on",
+        "m": "भेंट करना (Visit a person)"
+      },
+      {
+        "w": "Cut down on",
+        "m": "कम करना (Reduce consumption)"
+      },
+      {
+        "w": "Drop out",
+        "m": "छोड़ देना (Quit school/race)"
+      },
+      {
+        "w": "Fall apart",
+        "m": "बिखर जाना (Break into pieces)"
+      },
+      {
+        "w": "Get along with",
+        "m": "अच्छे संबंध होना (Have a friendly relation)"
+      },
+      {
+        "w": "Hold on",
+        "m": "इंतज़ार करना (Wait a moment)"
+      },
+      {
+        "w": "Keep up with",
+        "m": "बराबरी करना (Stay at same level)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Conscious",
+        "m": "सचेत (c-o-n-s-c-i-o-u-s)"
+      },
+      {
+        "w": "Controversy",
+        "m": "विवाद (-ersy)"
+      },
+      {
+        "w": "Definitely",
+        "m": "निश्चित रूप से (No 'a' in the middle)"
+      },
+      {
+        "w": "Dilemma",
+        "m": "दुविधा (Double m)"
+      },
+      {
+        "w": "Disappear",
+        "m": "गायब होना (Single s, Double p)"
+      },
+      {
+        "w": "Disappoint",
+        "m": "निराश करना (Single s, Double p)"
+      },
+      {
+        "w": "Embarrass",
+        "m": "शर्मिंदा करना (Double r, Double s)"
+      },
+      {
+        "w": "Environment",
+        "m": "पर्यावरण (n before m)"
+      },
+      {
+        "w": "Exaggerate",
+        "m": "बढ़ा-चढ़ाकर कहना (Double g)"
+      },
+      {
+        "w": "Existence",
+        "m": "अस्तित्व (-ence)"
+      }
+    ]
+  },
+  "4": {
+    "Synonyms": [
+      {
+        "w": "Fabulous",
+        "m": "शानदार (Marvelous / Fantastic)"
+      },
+      {
+        "w": "Feeble",
+        "m": "कमज़ोर (Weak / Frail)"
+      },
+      {
+        "w": "Ferocious",
+        "m": "क्रूर / खूँखार (Fierce / Savage)"
+      },
+      {
+        "w": "Flawless",
+        "m": "दोषरहित (Perfect / Faultless)"
+      },
+      {
+        "w": "Frugal",
+        "m": "मितव्ययी (Thrifty / Economical)"
+      },
+      {
+        "w": "Genuine",
+        "m": "असली (Authentic / Real)"
+      },
+      {
+        "w": "Gigantic",
+        "m": "विशालकाय (Colossal / Huge)"
+      },
+      {
+        "w": "Gregarious",
+        "m": "मिलनसार (Sociable / Outgoing)"
+      },
+      {
+        "w": "Hazard",
+        "m": "खतरा (Danger / Peril)"
+      },
+      {
+        "w": "Hostile",
+        "m": "शत्रुतापूर्ण (Unfriendly / Antagonistic)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Dawn",
+        "m": "भोर × Dusk (संध्या)"
+      },
+      {
+        "w": "Deep",
+        "m": "गहरा × Shallow (उथला)"
+      },
+      {
+        "w": "Deficit",
+        "m": "घाटा × Surplus (अधिशेष)"
+      },
+      {
+        "w": "Dense",
+        "m": "घना × Sparse (विरल)"
+      },
+      {
+        "w": "Diligent",
+        "m": "मेहनती × Lazy / Indolent (आलसी)"
+      },
+      {
+        "w": "Domestic",
+        "m": "घरेलू × Wild / Foreign (जंगली)"
+      },
+      {
+        "w": "Dynamic",
+        "m": "गतिशील × Static (स्थिर)"
+      },
+      {
+        "w": "Economy",
+        "m": "मितव्ययिता × Extravagance (फिजूलखर्ची)"
+      },
+      {
+        "w": "Encourage",
+        "m": "प्रोत्साहित करना × Discourage (हतोत्साहित करना)"
+      },
+      {
+        "w": "Expand",
+        "m": "फैलाना × Contract (सिकोड़ना)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Fatalist",
+        "m": "भाग्यवादी (Believes in destiny)"
+      },
+      {
+        "w": "Feminist",
+        "m": "नारीवादी (Advocates women's rights)"
+      },
+      {
+        "w": "Fugitive",
+        "m": "भगोड़ा (One who runs from justice)"
+      },
+      {
+        "w": "Gregarious",
+        "m": "समूह में रहने वाला (Likes company)"
+      },
+      {
+        "w": "Honorary",
+        "m": "अवैतनिक (Work without salary)"
+      },
+      {
+        "w": "Illegible",
+        "m": "अपठनीय (Cannot be read)"
+      },
+      {
+        "w": "Illiterate",
+        "m": "निरक्षर (Cannot read or write)"
+      },
+      {
+        "w": "Incorrigible",
+        "m": "असुधार्य (Cannot be corrected)"
+      },
+      {
+        "w": "Inevitable",
+        "m": "अपरिहार्य (Cannot be avoided)"
+      },
+      {
+        "w": "Infallible",
+        "m": "अचूक (Never makes a mistake)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "See eye to eye",
+        "m": "पूरी तरह सहमत होना (Agree completely)"
+      },
+      {
+        "w": "Sit on the fence",
+        "m": "तटस्थ रहना (Avoid taking a side)"
+      },
+      {
+        "w": "Spill the beans",
+        "m": "राज़ उगल देना (Reveal a secret)"
+      },
+      {
+        "w": "Take with a grain of salt",
+        "m": "संदेह के साथ मानना (Be skeptical)"
+      },
+      {
+        "w": "The ball is in your court",
+        "m": "अब आपकी बारी है (Your turn to decide)"
+      },
+      {
+        "w": "Through thick and thin",
+        "m": "हर सुख-दुख में (In all conditions)"
+      },
+      {
+        "w": "Under the weather",
+        "m": "अस्वस्थ महसूस करना (Feeling sick)"
+      },
+      {
+        "w": "Wild goose chase",
+        "m": "व्यर्थ का प्रयास (Useless search)"
+      },
+      {
+        "w": "A wolf in sheep's clothing",
+        "m": "कपटी मित्र (Dangerous hypocrite)"
+      },
+      {
+        "w": "Zero hour",
+        "m": "निर्णायक समय (Exact start time)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Make up",
+        "m": "मनगढ़ंत कहानी बनाना / सुलह करना"
+      },
+      {
+        "w": "Pass away",
+        "m": "निधन हो जाना (Die)"
+      },
+      {
+        "w": "Pass out",
+        "m": "बेहोश हो जाना (Faint)"
+      },
+      {
+        "w": "Pick up",
+        "m": "उठाना / सीखना (Lift / Learn)"
+      },
+      {
+        "w": "Point out",
+        "m": "ध्यान दिलाना (Indicate)"
+      },
+      {
+        "w": "Put up with",
+        "m": "सहन करना (Tolerate)"
+      },
+      {
+        "w": "Run into",
+        "m": "अचानक मिल जाना (Meet unexpectedly)"
+      },
+      {
+        "w": "Set off",
+        "m": "यात्रा शुरू करना (Start a journey)"
+      },
+      {
+        "w": "Set up",
+        "m": "स्थापित करना (Establish)"
+      },
+      {
+        "w": "Show off",
+        "m": "दिखावा करना (Boast)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Fahrenheit",
+        "m": "तापमान इकाई (f-a-h-r-e-n-h-e-i-t)"
+      },
+      {
+        "w": "February",
+        "m": "फरवरी (r before u)"
+      },
+      {
+        "w": "Foreign",
+        "m": "विदेशी (e before i)"
+      },
+      {
+        "w": "Forty",
+        "m": "चालीस (No 'u' in forty)"
+      },
+      {
+        "w": "Fulfill",
+        "m": "पूरा करना (US: fulfill / UK: fulfil)"
+      },
+      {
+        "w": "Government",
+        "m": "सरकार (n before m)"
+      },
+      {
+        "w": "Grammar",
+        "m": "व्याकरण (-ar at the end)"
+      },
+      {
+        "w": "Guarantee",
+        "m": "आश्वासन (g-u-a-r-a-n-t-e-e)"
+      },
+      {
+        "w": "Handkerchief",
+        "m": "रूमाल (d is silent)"
+      },
+      {
+        "w": "Harass",
+        "m": "तंग करना (Single r, Double s)"
+      }
+    ]
+  },
+  "5": {
+    "Synonyms": [
+      {
+        "w": "Humane",
+        "m": "दयालु (Compassionate / Kind)"
+      },
+      {
+        "w": "Ignorant",
+        "m": "अज्ञानी (Unaware / Uneducated)"
+      },
+      {
+        "w": "Illustrious",
+        "m": "प्रख्यात (Famous / Renowned)"
+      },
+      {
+        "w": "Immaculate",
+        "m": "बेदाग / स्वच्छ (Spotless / Pure)"
+      },
+      {
+        "w": "Immense",
+        "m": "असीम / विशाल (Vast / Huge)"
+      },
+      {
+        "w": "Impartial",
+        "m": "निष्पक्ष (Neutral / Unbiased)"
+      },
+      {
+        "w": "Incentive",
+        "m": "प्रोत्साहन (Motivation / Reward)"
+      },
+      {
+        "w": "Insolent",
+        "m": "धृष्ट / अशिष्ट (Rude / Disrespectful)"
+      },
+      {
+        "w": "Intrepid",
+        "m": "निडर (Fearless / Brave)"
+      },
+      {
+        "w": "Jeopardy",
+        "m": "खतरा (Danger / Risk)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Exterior",
+        "m": "बाहरी × Interior (आंतरिक)"
+      },
+      {
+        "w": "Famous",
+        "m": "प्रसिद्ध × Obscure / Unknown (अज्ञात)"
+      },
+      {
+        "w": "Flexible",
+        "m": "लचीला × Rigid (कठोर)"
+      },
+      {
+        "w": "Foolish",
+        "m": "मूर्ख × Wise (बुद्धिमान)"
+      },
+      {
+        "w": "Fortunate",
+        "m": "भाग्यशाली × Unfortunate (दुर्भाग्यशाली)"
+      },
+      {
+        "w": "Fresh",
+        "m": "ताज़ा × Stale (बासी)"
+      },
+      {
+        "w": "Gain",
+        "m": "लाभ × Loss (हानि)"
+      },
+      {
+        "w": "Generous",
+        "m": "उदार × Stingy / Miser (कंजूस)"
+      },
+      {
+        "w": "Guilty",
+        "m": "दोषी × Innocent (निर्दोष)"
+      },
+      {
+        "w": "Harsh",
+        "m": "कठोर × Mild / Gentle (मृदु)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Insomnia",
+        "m": "अनिद्रा (Inability to sleep)"
+      },
+      {
+        "w": "Introvert",
+        "m": "अंतर्मुखी (Shy, reserved person)"
+      },
+      {
+        "w": "Extrovert",
+        "m": "बहिर्मुखी (Outgoing, social person)"
+      },
+      {
+        "w": "Ambivert",
+        "m": "उभयमुखी (Both introvert and extrovert)"
+      },
+      {
+        "w": "Invincible",
+        "m": "अजेय (Too strong to be defeated)"
+      },
+      {
+        "w": "Irrevocable",
+        "m": "अपरिवर्तनीय (Cannot be changed)"
+      },
+      {
+        "w": "Linguist",
+        "m": "बहुभाषी (Knows many languages)"
+      },
+      {
+        "w": "Manuscript",
+        "m": "पांडुलिपि (Handwritten document)"
+      },
+      {
+        "w": "Martyr",
+        "m": "शहीद (Dies for a noble cause)"
+      },
+      {
+        "w": "Mercenary",
+        "m": "किराये का सैनिक (Works only for money)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Add fuel to the fire",
+        "m": "आग में घी डालना (Make a problem worse)"
+      },
+      {
+        "w": "Apple of one's eye",
+        "m": "आँखों का तारा (Very dear)"
+      },
+      {
+        "w": "At a snail's pace",
+        "m": "बहुत धीमी गति से (Very slowly)"
+      },
+      {
+        "w": "Blow one's own trumpet",
+        "m": "अपने मुँह मियाँ मिट्ठू बनना (Boast)"
+      },
+      {
+        "w": "Bolt from the blue",
+        "m": "अचानक मुसीबत (Sudden shock)"
+      },
+      {
+        "w": "Build castles in the air",
+        "m": "हवाई किले बनाना (Daydream)"
+      },
+      {
+        "w": "By hook or by crook",
+        "m": "जैसे भी हो (By any means)"
+      },
+      {
+        "w": "Call a spade a spade",
+        "m": "साफ-साफ बोलना (Speak plainly)"
+      },
+      {
+        "w": "Chicken-hearted",
+        "m": "डरपोक (Cowardly)"
+      },
+      {
+        "w": "Close shave",
+        "m": "बाल-बाल बचना (Narrow escape)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Turn up",
+        "m": "पहुँच जाना (Arrive / Appear)"
+      },
+      {
+        "w": "Turn out",
+        "m": "साबित होना (Prove to be)"
+      },
+      {
+        "w": "Work out",
+        "m": "व्यायाम करना / हल निकालना (Exercise / Solve)"
+      },
+      {
+        "w": "Back up",
+        "m": "समर्थन करना (Support)"
+      },
+      {
+        "w": "Blow up",
+        "m": "विस्फोट होना (Explode)"
+      },
+      {
+        "w": "Check in",
+        "m": "होटल में प्रवेश करना (Register arrival)"
+      },
+      {
+        "w": "Check out",
+        "m": "होटल छोड़ना (Leave / Pay bill)"
+      },
+      {
+        "w": "Count on",
+        "m": "भरोसा करना (Rely on)"
+      },
+      {
+        "w": "Do away with",
+        "m": "समाप्त करना (Abolish)"
+      },
+      {
+        "w": "Figure out",
+        "m": "समझना / हल करना (Understand)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Hierarchy",
+        "m": "पदानुक्रम (i before e)"
+      },
+      {
+        "w": "Humorous",
+        "m": "हास्यपूर्ण (No 'u' after 'm')"
+      },
+      {
+        "w": "Hygiene",
+        "m": "स्वच्छता (i before e)"
+      },
+      {
+        "w": "Immediate",
+        "m": "तुरंत (Double m)"
+      },
+      {
+        "w": "Independent",
+        "m": "स्वतंत्र (-ent at the end)"
+      },
+      {
+        "w": "Intelligence",
+        "m": "बुद्धिमत्ता (Double l, -ence)"
+      },
+      {
+        "w": "Knowledge",
+        "m": "ज्ञान (d before g)"
+      },
+      {
+        "w": "Leisure",
+        "m": "फुरसत (e before i)"
+      },
+      {
+        "w": "Liaison",
+        "m": "संपर्क (l-i-a-i-s-o-n)"
+      },
+      {
+        "w": "Lieutenant",
+        "m": "लेफ्टिनेंट (l-i-e-u-t-e-n-a-n-t)"
+      }
+    ]
+  },
+  "6": {
+    "Synonyms": [
+      {
+        "w": "Jovial",
+        "m": "हँसमुख (Cheerful / Jolly)"
+      },
+      {
+        "w": "Judicious",
+        "m": "विवेकपूर्ण (Wise / Prudent)"
+      },
+      {
+        "w": "Keen",
+        "m": "उत्सुक / तेज़ (Eager / Sharp)"
+      },
+      {
+        "w": "Lethargic",
+        "m": "आलसी / सुस्त (Sluggish / Lazy)"
+      },
+      {
+        "w": "Lucid",
+        "m": "स्पष्ट (Clear / Transparent)"
+      },
+      {
+        "w": "Magnanimous",
+        "m": "उदार / विशाल हृदय वाला (Generous / Noble)"
+      },
+      {
+        "w": "Mandatory",
+        "m": "अनिवार्य (Compulsory / Obligatory)"
+      },
+      {
+        "w": "Meagre",
+        "m": "अल्प / बहुत कम (Scanty / Insufficient)"
+      },
+      {
+        "w": "Meticulous",
+        "m": "अति सावधान (Careful / Thorough)"
+      },
+      {
+        "w": "Mitigate",
+        "m": "कम करना (Lessen / Alleviate)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Haughty",
+        "m": "घमंडी × Humble / Modest (विनम्र)"
+      },
+      {
+        "w": "Heaven",
+        "m": "स्वर्ग × Hell (नरक)"
+      },
+      {
+        "w": "Hollow",
+        "m": "खोखला × Solid (ठोस)"
+      },
+      {
+        "w": "Honest",
+        "m": "ईमानदार × Dishonest (बेईमान)"
+      },
+      {
+        "w": "Hostile",
+        "m": "शत्रुतापूर्ण × Friendly (मित्रवत)"
+      },
+      {
+        "w": "Humid",
+        "m": "नमीयुक्त × Arid / Dry (शुष्क)"
+      },
+      {
+        "w": "Ignorant",
+        "m": "अज्ञानी × Knowledgeable (ज्ञानी)"
+      },
+      {
+        "w": "Import",
+        "m": "आयात करना × Export (निर्यात करना)"
+      },
+      {
+        "w": "Include",
+        "m": "शामिल करना × Exclude (बाहर रखना)"
+      },
+      {
+        "w": "Increase",
+        "m": "बढ़ाना × Decrease (घटाना)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Misogynist",
+        "m": "स्त्री-द्वेषी (Hater of women)"
+      },
+      {
+        "w": "Misogamist",
+        "m": "विवाह-द्वेषी (Hater of marriage)"
+      },
+      {
+        "w": "Monarchy",
+        "m": "राजतंत्र (Government by a king/queen)"
+      },
+      {
+        "w": "Narcissist",
+        "m": "आत्म-मुग्ध (Loves himself excessively)"
+      },
+      {
+        "w": "Nepotism",
+        "m": "भाई-भतीजावाद (Favoring relatives in jobs)"
+      },
+      {
+        "w": "Notorious",
+        "m": "कुख्यात (Famous for bad deeds)"
+      },
+      {
+        "w": "Obsolete",
+        "m": "अप्रचलित (No longer in use)"
+      },
+      {
+        "w": "Opaque",
+        "m": "अपारदर्शी (Light cannot pass through)"
+      },
+      {
+        "w": "Transparent",
+        "m": "पारदर्शी (Light can pass through)"
+      },
+      {
+        "w": "Translucent",
+        "m": "अर्धपारदर्शी (Light passes partially)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Cold feet",
+        "m": "घबरा जाना (Lose confidence suddenly)"
+      },
+      {
+        "w": "Crying for the moon",
+        "m": "असंभव चीज़ की माँग करना (Ask for impossible)"
+      },
+      {
+        "w": "Dog in the manger",
+        "m": "स्वार्थी व्यक्ति (Selfishly keeps others away)"
+      },
+      {
+        "w": "Eat humble pie",
+        "m": "अपनी गलती मानकर अपमान सहना (Apologize humbly)"
+      },
+      {
+        "w": "Every cloud has a silver lining",
+        "m": "हर बुरे में कुछ अच्छा (Hope in difficulty)"
+      },
+      {
+        "w": "Fair-weather friend",
+        "m": "सुख का साथी (Leaves in hard times)"
+      },
+      {
+        "w": "Feather in one's cap",
+        "m": "नई उपलब्धि (An achievement to be proud of)"
+      },
+      {
+        "w": "Fish out of water",
+        "m": "असहज स्थिति में (Uncomfortable situation)"
+      },
+      {
+        "w": "Fool's paradise",
+        "m": "झूठी आशा में जीना (False happiness)"
+      },
+      {
+        "w": "Gift of the gab",
+        "m": "वाक्पटुता (Ability to speak fluently)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Hold back",
+        "m": "रोकना / छिपाना (Restrain / Hide emotion)"
+      },
+      {
+        "w": "Keep away",
+        "m": "दूर रहना (Stay at a distance)"
+      },
+      {
+        "w": "Lay off",
+        "m": "नौकरी से निकालना (Dismiss employees)"
+      },
+      {
+        "w": "Let down",
+        "m": "निराश करना (Disappoint)"
+      },
+      {
+        "w": "Look forward to",
+        "m": "बेसब्री से इंतज़ार करना (Await eagerly)"
+      },
+      {
+        "w": "Look up to",
+        "m": "सम्मान करना (Respect / Admire)"
+      },
+      {
+        "w": "Make out",
+        "m": "समझ पाना (Understand with effort)"
+      },
+      {
+        "w": "Put aside",
+        "m": "बचाकर रखना (Save money/time)"
+      },
+      {
+        "w": "Put down",
+        "m": "नीचा दिखाना / लिख लेना (Humiliate / Write)"
+      },
+      {
+        "w": "Run away",
+        "m": "भाग जाना (Escape)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Maintenance",
+        "m": "रखरखाव (-tenance, not -tainance)"
+      },
+      {
+        "w": "Manoeuvre",
+        "m": "पैंतरेबाज़ी (m-a-n-o-e-u-v-r-e)"
+      },
+      {
+        "w": "Millennium",
+        "m": "सहस्राब्दी (Double l, Double n)"
+      },
+      {
+        "w": "Miscellaneous",
+        "m": "विविध (m-i-s-c-e-l-l-a-n-e-o-u-s)"
+      },
+      {
+        "w": "Mischievous",
+        "m": "शरारती (No 'i' after 'v')"
+      },
+      {
+        "w": "Necessary",
+        "m": "आवश्यक (Single c, Double s)"
+      },
+      {
+        "w": "Neighbour",
+        "m": "पड़ोसी (e before i)"
+      },
+      {
+        "w": "Nuisance",
+        "m": "उपद्रव (n-u-i-s-a-n-c-e)"
+      },
+      {
+        "w": "Occasion",
+        "m": "अवसर (Double c, Single s)"
+      },
+      {
+        "w": "Occurrence",
+        "m": "घटना (Double c, Double r, -ence)"
+      }
+    ]
+  },
+  "7": {
+    "Synonyms": [
+      {
+        "w": "Naive",
+        "m": "भोला-भाला (Innocent / Simple)"
+      },
+      {
+        "w": "Negligent",
+        "m": "लापरवाह (Careless / Inattentive)"
+      },
+      {
+        "w": "Notorious",
+        "m": "कुख्यात (Infamous / Disreputable)"
+      },
+      {
+        "w": "Obscure",
+        "m": "अस्पष्ट / अज्ञात (Unclear / Unknown)"
+      },
+      {
+        "w": "Obstinate",
+        "m": "ज़िद्दी (Stubborn / Headstrong)"
+      },
+      {
+        "w": "Omit",
+        "m": "छोड़ देना (Leave out / Exclude)"
+      },
+      {
+        "w": "Ornate",
+        "m": "अत्यधिक सजा हुआ (Elaborate / Decorative)"
+      },
+      {
+        "w": "Pacify",
+        "m": "शांत करना (Calm / Appease)"
+      },
+      {
+        "w": "Peril",
+        "m": "खतरा (Danger / Hazard)"
+      },
+      {
+        "w": "Plausible",
+        "m": "विश्वसनीय (Believable / Reasonable)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Inferior",
+        "m": "घटिया × Superior (उत्कृष्ट)"
+      },
+      {
+        "w": "Inhale",
+        "m": "साँस अंदर लेना × Exhale (साँस छोड़ना)"
+      },
+      {
+        "w": "Innocent",
+        "m": "निर्दोष × Guilty (दोषी)"
+      },
+      {
+        "w": "Intentional",
+        "m": "जानबूझकर × Accidental (अनजाने में)"
+      },
+      {
+        "w": "Joy",
+        "m": "खुशी × Sorrow / Grief (दुख)"
+      },
+      {
+        "w": "Junior",
+        "m": "कनिष्ठ × Senior (वरिष्ठ)"
+      },
+      {
+        "w": "Justice",
+        "m": "न्याय × Injustice (अन्याय)"
+      },
+      {
+        "w": "Kind",
+        "m": "दयालु × Cruel (क्रूर)"
+      },
+      {
+        "w": "Knowledge",
+        "m": "ज्ञान × Ignorance (अज्ञानता)"
+      },
+      {
+        "w": "Lenient",
+        "m": "उदार / नरम × Strict / Severe (कठोर)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Panacea",
+        "m": "रामबाण इलाज (Cure for all diseases)"
+      },
+      {
+        "w": "Parasite",
+        "m": "परजीवी (Lives on another organism)"
+      },
+      {
+        "w": "Pedestrian",
+        "m": "पैदल यात्री (One who walks on foot)"
+      },
+      {
+        "w": "Plagiarism",
+        "m": "साहित्यिक चोरी (Copying someone's work)"
+      },
+      {
+        "w": "Polyglot",
+        "m": "बहुभाषी (Speaks many languages)"
+      },
+      {
+        "w": "Posthumous",
+        "m": "मरणोपरांत (Happening after death)"
+      },
+      {
+        "w": "Pragmatic",
+        "m": "व्यावहारिक (Practical approach)"
+      },
+      {
+        "w": "Samaritan",
+        "m": "नेक दिल इंसान (Charitable/helpful person)"
+      },
+      {
+        "w": "Somnambulist",
+        "m": "नींद में चलने वाला (Sleepwalker)"
+      },
+      {
+        "w": "Somniloquist",
+        "m": "नींद में बोलने वाला (Talks in sleep)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Go the extra mile",
+        "m": "अतिरिक्त प्रयास करना (Make extra effort)"
+      },
+      {
+        "w": "Green-eyed monster",
+        "m": "ईर्ष्या (Jealousy)"
+      },
+      {
+        "w": "Hand in glove",
+        "m": "गहरी दोस्ती / मिलीभगत (In close association)"
+      },
+      {
+        "w": "Herculean task",
+        "m": "अत्यंत कठिन कार्य (Very difficult task)"
+      },
+      {
+        "w": "Hit the sack",
+        "m": "सोने जाना (Go to sleep)"
+      },
+      {
+        "w": "In a nutshell",
+        "m": "संक्षेप में (In brief)"
+      },
+      {
+        "w": "In black and white",
+        "m": "लिखित रूप में (In writing)"
+      },
+      {
+        "w": "In cold blood",
+        "m": "निर्दयता से (Without mercy)"
+      },
+      {
+        "w": "Iron will",
+        "m": "दृढ़ इच्छाशक्ति (Strong determination)"
+      },
+      {
+        "w": "Jack of all trades",
+        "m": "हरफनमौला (Can do many different jobs)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Run over",
+        "m": "गाड़ी से कुचल देना (Hit with a vehicle)"
+      },
+      {
+        "w": "See off",
+        "m": "विदा करना (Say goodbye at station/airport)"
+      },
+      {
+        "w": "Send for",
+        "m": "बुलवा भेजना (Summon / Call)"
+      },
+      {
+        "w": "Stand by",
+        "m": "साथ देना (Support)"
+      },
+      {
+        "w": "Take after",
+        "m": "हमशक्ल होना (Resemble a parent)"
+      },
+      {
+        "w": "Take over",
+        "m": "कार्यभार संभालना (Assume control)"
+      },
+      {
+        "w": "Tear up",
+        "m": "फाड़ देना (Rip into pieces)"
+      },
+      {
+        "w": "Throw away",
+        "m": "फेंक देना (Discard)"
+      },
+      {
+        "w": "Turn on",
+        "m": "चालू करना (Switch on)"
+      },
+      {
+        "w": "Turn off",
+        "m": "बंद करना (Switch off)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Parallel",
+        "m": "समानांतर (Double l in middle, Single l end)"
+      },
+      {
+        "w": "Parliament",
+        "m": "संसद (i before a)"
+      },
+      {
+        "w": "Perseverance",
+        "m": "दृढ़ता (-ance at the end)"
+      },
+      {
+        "w": "Possession",
+        "m": "अधिकार (Double s, Double s)"
+      },
+      {
+        "w": "Privilege",
+        "m": "विशेषाधिकार (No 'd' before 'g')"
+      },
+      {
+        "w": "Pronunciation",
+        "m": "उच्चारण (-nun-, not -noun-)"
+      },
+      {
+        "w": "Queue",
+        "m": "कतार (q-u-e-u-e)"
+      },
+      {
+        "w": "Questionnaire",
+        "m": "प्रश्नावली (Double n)"
+      },
+      {
+        "w": "Receive",
+        "m": "प्राप्त करना (e before i after c)"
+      },
+      {
+        "w": "Recommend",
+        "m": "सिफारिश करना (Single c, Double m)"
+      }
+    ]
+  },
+  "8": {
+    "Synonyms": [
+      {
+        "w": "Precarious",
+        "m": "असुरक्षित / खतरनाक (Risky / Uncertain)"
+      },
+      {
+        "w": "Prudent",
+        "m": "विवेकशील (Wise / Sensible)"
+      },
+      {
+        "w": "Quaint",
+        "m": "अनोखा / पुराना आकर्षक (Charmingly old)"
+      },
+      {
+        "w": "Radiant",
+        "m": "चमकीला (Bright / Shining)"
+      },
+      {
+        "w": "Reckless",
+        "m": "लापरवाह (Careless / Rash)"
+      },
+      {
+        "w": "Reluctant",
+        "m": "अनिच्छुक (Unwilling / Hesitant)"
+      },
+      {
+        "w": "Resilient",
+        "m": "लचीला / जल्दी उबरने वाला (Strong / Adaptable)"
+      },
+      {
+        "w": "Revere",
+        "m": "आदर करना (Respect deeply / Venerate)"
+      },
+      {
+        "w": "Rigid",
+        "m": "कठोर (Stiff / Inflexible)"
+      },
+      {
+        "w": "Robust",
+        "m": "मज़बूत (Strong / Sturdy)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Loyal",
+        "m": "वफ़ादार × Disloyal / Treacherous (गद्दार)"
+      },
+      {
+        "w": "Major",
+        "m": "प्रमुख / बड़ा × Minor (छोटा)"
+      },
+      {
+        "w": "Mandatory",
+        "m": "अनिवार्य × Optional (वैकल्पिक)"
+      },
+      {
+        "w": "Maximum",
+        "m": "अधिकतम × Minimum (न्यूनतम)"
+      },
+      {
+        "w": "Meagre",
+        "m": "अल्प × Abundant (प्रचुर)"
+      },
+      {
+        "w": "Mild",
+        "m": "हल्का / नरम × Severe / Harsh (कठोर)"
+      },
+      {
+        "w": "Miser",
+        "m": "कंजूस × Spendthrift (फिजूलखर्च)"
+      },
+      {
+        "w": "Modern",
+        "m": "आधुनिक × Ancient (प्राचीन)"
+      },
+      {
+        "w": "Native",
+        "m": "स्वदेशी × Foreign (विदेशी)"
+      },
+      {
+        "w": "Optimistic",
+        "m": "आशावादी × Pessimistic (निराशावादी)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Stoic",
+        "m": "उदासीन / सुख-दुख में समान (Indifferent to pain/pleasure)"
+      },
+      {
+        "w": "Teetotaler",
+        "m": "शराब न पीने वाला (Abstains from alcohol)"
+      },
+      {
+        "w": "Veteran",
+        "m": "अनुभवी (Long experience in a field)"
+      },
+      {
+        "w": "Verbose",
+        "m": "शब्दाडंबरपूर्ण (Uses more words than needed)"
+      },
+      {
+        "w": "Vulnerable",
+        "m": "असुरक्षित / संवेदनशील (Easily harmed)"
+      },
+      {
+        "w": "Wardrobe",
+        "m": "कपड़ों की अलमारी (Place for clothes)"
+      },
+      {
+        "w": "Zenith",
+        "m": "चरम सीमा (Highest point)"
+      },
+      {
+        "w": "Nadir",
+        "m": "सबसे निचला बिंदु (Lowest point)"
+      },
+      {
+        "w": "Amnesty",
+        "m": "सामान्य क्षमा (Official pardon)"
+      },
+      {
+        "w": "Anarchy",
+        "m": "अराजकता (Absence of government)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Kith and kin",
+        "m": "सगे-संबंधी (Relatives)"
+      },
+      {
+        "w": "Lame excuse",
+        "m": "झूठा बहाना (Weak/false excuse)"
+      },
+      {
+        "w": "Lion's share",
+        "m": "सबसे बड़ा हिस्सा (The largest part)"
+      },
+      {
+        "w": "Maiden speech",
+        "m": "पहला भाषण (First public speech)"
+      },
+      {
+        "w": "Man of letters",
+        "m": "विद्वान व्यक्ति (A learned scholar)"
+      },
+      {
+        "w": "Narrow escape",
+        "m": "बाल-बाल बचना (Close shave)"
+      },
+      {
+        "w": "Null and void",
+        "m": "अमान्य (Invalid / No legal effect)"
+      },
+      {
+        "w": "Of one's own accord",
+        "m": "अपनी मर्ज़ी से (Willingly)"
+      },
+      {
+        "w": "Open secret",
+        "m": "खुला रहस्य (Known to everyone)"
+      },
+      {
+        "w": "Pros and cons",
+        "m": "पक्ष और विपक्ष (Advantages and disadvantages)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Bear with",
+        "m": "धैर्य रखना (Be patient with)"
+      },
+      {
+        "w": "Call in",
+        "m": "मदद के लिए बुलाना (Summon)"
+      },
+      {
+        "w": "Carry out",
+        "m": "पूरा करना (Execute / Perform)"
+      },
+      {
+        "w": "Come about",
+        "m": "घटित होना (Happen)"
+      },
+      {
+        "w": "Cut off",
+        "m": "काट देना / बंद करना (Disconnect)"
+      },
+      {
+        "w": "Deal in",
+        "m": "व्यापार करना (Trade in)"
+      },
+      {
+        "w": "Deal with",
+        "m": "निपटना (Handle / Manage)"
+      },
+      {
+        "w": "Fall out",
+        "m": "झगड़ा हो जाना (Quarrel)"
+      },
+      {
+        "w": "Get away",
+        "m": "बच निकलना (Escape)"
+      },
+      {
+        "w": "Get through",
+        "m": "पास हो जाना / सफल होना (Succeed / Pass)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Restaurant",
+        "m": "भोजनालय (a-u in middle)"
+      },
+      {
+        "w": "Rhythm",
+        "m": "लय (No vowel except 'y')"
+      },
+      {
+        "w": "Schedule",
+        "m": "समय-सारणी (s-c-h-e-d-u-l-e)"
+      },
+      {
+        "w": "Separate",
+        "m": "अलग करना (a after p, not e)"
+      },
+      {
+        "w": "Sergeant",
+        "m": "सार्जेंट (s-e-r-g-e-a-n-t)"
+      },
+      {
+        "w": "Simultaneous",
+        "m": "एक साथ (s-i-m-u-l-t-a-n-e-o-u-s)"
+      },
+      {
+        "w": "Sovereign",
+        "m": "संप्रभु (e before i)"
+      },
+      {
+        "w": "Successful",
+        "m": "सफल (Double c, Double s, Single l)"
+      },
+      {
+        "w": "Surprise",
+        "m": "आश्चर्य (r before p)"
+      },
+      {
+        "w": "Temporary",
+        "m": "अस्थायी (-ary at the end)"
+      }
+    ]
+  },
+  "9": {
+    "Synonyms": [
+      {
+        "w": "Sacred",
+        "m": "पवित्र (Holy / Divine)"
+      },
+      {
+        "w": "Scanty",
+        "m": "अल्प (Meagre / Insufficient)"
+      },
+      {
+        "w": "Serene",
+        "m": "शांत (Calm / Peaceful)"
+      },
+      {
+        "w": "Shrewd",
+        "m": "चतुर (Clever / Astute)"
+      },
+      {
+        "w": "Sluggish",
+        "m": "सुस्त (Lazy / Lethargic)"
+      },
+      {
+        "w": "Solitary",
+        "m": "अकेला (Lonely / Alone)"
+      },
+      {
+        "w": "Spurious",
+        "m": "नकली (Fake / Counterfeit)"
+      },
+      {
+        "w": "Stern",
+        "m": "कठोर (Strict / Severe)"
+      },
+      {
+        "w": "Subtle",
+        "m": "सूक्ष्म (Delicate / Faint)"
+      },
+      {
+        "w": "Swift",
+        "m": "तेज़ (Fast / Rapid)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Oral",
+        "m": "मौखिक × Written (लिखित)"
+      },
+      {
+        "w": "Permanent",
+        "m": "स्थायी × Temporary (अस्थायी)"
+      },
+      {
+        "w": "Permit",
+        "m": "अनुमति देना × Forbid / Prohibit (मना करना)"
+      },
+      {
+        "w": "Plentiful",
+        "m": "प्रचुर × Scarce (दुर्लभ / कम)"
+      },
+      {
+        "w": "Polite",
+        "m": "विनम्र × Rude / Insolent (अशिष्ट)"
+      },
+      {
+        "w": "Poverty",
+        "m": "गरीबी × Wealth / Affluence (अमीरी)"
+      },
+      {
+        "w": "Praise",
+        "m": "प्रशंसा करना × Criticize / Blame (आलोचना करना)"
+      },
+      {
+        "w": "Private",
+        "m": "निजी × Public (सार्वजनिक)"
+      },
+      {
+        "w": "Profit",
+        "m": "लाभ × Loss (हानि)"
+      },
+      {
+        "w": "Proud",
+        "m": "घमंडी × Humble (विनम्र)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Arsenal",
+        "m": "शस्त्रागार (Place where weapons are kept)"
+      },
+      {
+        "w": "Aviary",
+        "m": "पक्षीशाला (Place where birds are kept)"
+      },
+      {
+        "w": "Apiary",
+        "m": "मधुमक्खीशाला (Place where bees are kept)"
+      },
+      {
+        "w": "Aquarium",
+        "m": "मछलीघर (Glass tank for fish)"
+      },
+      {
+        "w": "Archives",
+        "m": "अभिलेखागार (Public/historical records)"
+      },
+      {
+        "w": "Audience",
+        "m": "श्रोतागण (People listening to a show)"
+      },
+      {
+        "w": "Spectators",
+        "m": "दर्शकगण (People watching a match)"
+      },
+      {
+        "w": "Congregation",
+        "m": "धार्मिक सभा (Gathering of worshippers)"
+      },
+      {
+        "w": "Bohemian",
+        "m": "रूढ़िमुक्त (Unconventional lifestyle)"
+      },
+      {
+        "w": "Chauvinist",
+        "m": "अंधभक्त / कट्टर (Blindly devoted to a cause)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Rain cats and dogs",
+        "m": "मूसलाधार बारिश होना (Rain heavily)"
+      },
+      {
+        "w": "Red-letter day",
+        "m": "महत्वपूर्ण दिन (Memorable/happy day)"
+      },
+      {
+        "w": "Red tape",
+        "m": "लालफीताशाही (Excessive official delay)"
+      },
+      {
+        "w": "Rule of thumb",
+        "m": "व्यावहारिक नियम (Practical method)"
+      },
+      {
+        "w": "Silver lining",
+        "m": "आशा की किरण (Bright side in bad times)"
+      },
+      {
+        "w": "Smell a rat",
+        "m": "दाल में काला लगना (Suspect trickery)"
+      },
+      {
+        "w": "Snake in the grass",
+        "m": "आस्तीन का साँप (Hidden enemy)"
+      },
+      {
+        "w": "Take to heels",
+        "m": "भाग जाना (Run away fast)"
+      },
+      {
+        "w": "Turn a deaf ear",
+        "m": "अनसुना कर देना (Ignore / Refuse to listen)"
+      },
+      {
+        "w": "White elephant",
+        "m": "महंगा पर बेकार (Costly and useless)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Go through",
+        "m": "पढ़ना / अनुभव से गुज़रना (Examine / Experience)"
+      },
+      {
+        "w": "Hand over",
+        "m": "सौंप देना (Transfer control)"
+      },
+      {
+        "w": "Keep back",
+        "m": "छिपाना (Withhold information)"
+      },
+      {
+        "w": "Keep on",
+        "m": "जारी रखना (Continue doing)"
+      },
+      {
+        "w": "Leave out",
+        "m": "छोड़ देना (Omit)"
+      },
+      {
+        "w": "Let off",
+        "m": "माफ़ करके छोड़ देना (Excuse from punishment)"
+      },
+      {
+        "w": "Live up to",
+        "m": "उम्मीद पर खरा उतरना (Meet expectations)"
+      },
+      {
+        "w": "Look out",
+        "m": "सावधान रहना (Be careful / Watch out)"
+      },
+      {
+        "w": "Pull through",
+        "m": "ठीक हो जाना (Recover from illness)"
+      },
+      {
+        "w": "Set aside",
+        "m": "रद्द करना / अलग रखना (Reserve / Cancel)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Tomorrow",
+        "m": "कल (Single m, Double r)"
+      },
+      {
+        "w": "Truly",
+        "m": "सचमुच (No 'e' after 'u')"
+      },
+      {
+        "w": "Twelfth",
+        "m": "बारहवाँ (Include 'f')"
+      },
+      {
+        "w": "Unanimous",
+        "m": "सर्वसम्मत (u-n-a-n-i-m-o-u-s)"
+      },
+      {
+        "w": "Vacuum",
+        "m": "निर्वात (Single c, Double u)"
+      },
+      {
+        "w": "Vengeance",
+        "m": "प्रतिशोध (-eance)"
+      },
+      {
+        "w": "Veterinary",
+        "m": "पशु चिकित्सा (v-e-t-e-r-i-n-a-r-y)"
+      },
+      {
+        "w": "Volunteer",
+        "m": "स्वयंसेवक (v-o-l-u-n-t-e-e-r)"
+      },
+      {
+        "w": "Wednesday",
+        "m": "बुधवार (d before n)"
+      },
+      {
+        "w": "Writing",
+        "m": "लेखन (Single t, not double)"
+      }
+    ]
+  },
+  "10": {
+    "Synonyms": [
+      {
+        "w": "Tedious",
+        "m": "उबाऊ (Boring / Monotonous)"
+      },
+      {
+        "w": "Tenacious",
+        "m": "दृढ़ निश्चयी (Persistent / Determined)"
+      },
+      {
+        "w": "Timid",
+        "m": "डरपोक (Cowardly / Shy)"
+      },
+      {
+        "w": "Tranquil",
+        "m": "शांत (Peaceful / Serene)"
+      },
+      {
+        "w": "Transient",
+        "m": "अस्थायी (Temporary / Brief)"
+      },
+      {
+        "w": "Triumph",
+        "m": "विजय (Victory / Success)"
+      },
+      {
+        "w": "Valiant",
+        "m": "बहादुर (Brave / Courageous)"
+      },
+      {
+        "w": "Vanish",
+        "m": "गायब होना (Disappear / Fade)"
+      },
+      {
+        "w": "Vigilant",
+        "m": "सतर्क (Alert / Watchful)"
+      },
+      {
+        "w": "Zeal",
+        "m": "उत्साह (Enthusiasm / Passion)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Rapid",
+        "m": "तेज़ × Slow / Sluggish (धीमा)"
+      },
+      {
+        "w": "Rational",
+        "m": "तर्कसंगत × Irrational (अतार्किक)"
+      },
+      {
+        "w": "Raw",
+        "m": "कच्चा × Ripe / Cooked (पका हुआ)"
+      },
+      {
+        "w": "Remember",
+        "m": "याद रखना × Forget (भूल जाना)"
+      },
+      {
+        "w": "Reveal",
+        "m": "प्रकट करना × Conceal (छिपाना)"
+      },
+      {
+        "w": "Reward",
+        "m": "इनाम × Punishment (सज़ा)"
+      },
+      {
+        "w": "Rural",
+        "m": "ग्रामीण × Urban (शहरी)"
+      },
+      {
+        "w": "Sacred",
+        "m": "पवित्र × Profane (अपवित्र)"
+      },
+      {
+        "w": "Smooth",
+        "m": "चिकना × Rough (खुरदरा)"
+      },
+      {
+        "w": "Stale",
+        "m": "बासी × Fresh (ताज़ा)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Connoisseur",
+        "m": "पारखी / कला-प्रेमी (Expert judge of art/taste)"
+      },
+      {
+        "w": "Cosmopolitan",
+        "m": "विश्वनागरिक (Feels at home anywhere)"
+      },
+      {
+        "w": "Epitaph",
+        "m": "समाधि-लेख (Words on a tombstone)"
+      },
+      {
+        "w": "Extempore",
+        "m": "बिना तैयारी का भाषण (Speech without preparation)"
+      },
+      {
+        "w": "Fastidious",
+        "m": "नकचढ़ा / अति-चयनशील (Hard to please)"
+      },
+      {
+        "w": "Glutton",
+        "m": "पेटू (One who eats too much)"
+      },
+      {
+        "w": "Hypocrite",
+        "m": "पाखंडी (Pretends to be good)"
+      },
+      {
+        "w": "Iconoclast",
+        "m": "रूढ़िभंजक (Attacks old traditions)"
+      },
+      {
+        "w": "Imposter",
+        "m": "बहुरूपिया (Deceives under false identity)"
+      },
+      {
+        "w": "Kleptomania",
+        "m": "चोरी करने की बीमारी (Compulsion to steal)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "A bone of contention",
+        "m": "झगड़े की जड़ (Cause of dispute)"
+      },
+      {
+        "w": "A hard nut to crack",
+        "m": "कठिन समस्या (Difficult problem)"
+      },
+      {
+        "w": "A man of straw",
+        "m": "कमज़ोर व्यक्ति (Weak, worthless person)"
+      },
+      {
+        "w": "At daggers drawn",
+        "m": "कट्टर दुश्मनी (Bitterly hostile)"
+      },
+      {
+        "w": "At one's wits' end",
+        "m": "हक्का-बक्का / परेशान (Completely puzzled)"
+      },
+      {
+        "w": "Bag and baggage",
+        "m": "बोरिया-बिस्तर समेत (With all belongings)"
+      },
+      {
+        "w": "Bird's-eye view",
+        "m": "सरसरी निगाह (General overview)"
+      },
+      {
+        "w": "Blue blood",
+        "m": "शाही खानदान (Royal/noble birth)"
+      },
+      {
+        "w": "By leaps and bounds",
+        "m": "दिन दूनी रात चौगुनी (Very rapidly)"
+      },
+      {
+        "w": "Carry the day",
+        "m": "विजयी होना (Win a victory)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Take down",
+        "m": "लिख लेना (Write notes)"
+      },
+      {
+        "w": "Take up",
+        "m": "शुरू करना (Start a hobby/job)"
+      },
+      {
+        "w": "Talk over",
+        "m": "चर्चा करना (Discuss)"
+      },
+      {
+        "w": "Think over",
+        "m": "विचार करना (Consider carefully)"
+      },
+      {
+        "w": "Try on",
+        "m": "पहनकर देखना (Test clothes)"
+      },
+      {
+        "w": "Use up",
+        "m": "पूरी तरह इस्तेमाल कर लेना (Consume completely)"
+      },
+      {
+        "w": "Wait on",
+        "m": "सेवा करना (Serve customers)"
+      },
+      {
+        "w": "Watch out",
+        "m": "सावधान रहना (Be alert)"
+      },
+      {
+        "w": "Wear out",
+        "m": "घिस जाना / थक जाना (Become unusable/tired)"
+      },
+      {
+        "w": "Write down",
+        "m": "नोट कर लेना (Record on paper)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Xylophone",
+        "m": "जलतरंग वाद्य (x-y-l-o-p-h-o-n-e)"
+      },
+      {
+        "w": "Yacht",
+        "m": "पाल नौका (y-a-c-h-t)"
+      },
+      {
+        "w": "Zealous",
+        "m": "उत्साही (z-e-a-l-o-u-s)"
+      },
+      {
+        "w": "Absence",
+        "m": "अनुपस्थिति (-ence)"
+      },
+      {
+        "w": "Accidentally",
+        "m": "अचानक (Double c, -ally)"
+      },
+      {
+        "w": "Acknowledge",
+        "m": "स्वीकार करना (d before g)"
+      },
+      {
+        "w": "Acquaintance",
+        "m": "परिचित (a-c-q-u-a-i-n-t-a-n-c-e)"
+      },
+      {
+        "w": "Benefited",
+        "m": "लाभान्वित (Single t in British English)"
+      },
+      {
+        "w": "Brilliant",
+        "m": "प्रतिभाशाली (Double l, -iant)"
+      },
+      {
+        "w": "Correspondence",
+        "m": "पत्राचार (Double r, -ence)"
+      }
+    ]
+  },
+  "11": {
+    "Synonyms": [
+      {
+        "w": "Abhor",
+        "m": "घृणा करना (Hate / Detest)"
+      },
+      {
+        "w": "Acumen",
+        "m": "तीव्र बुद्धि (Shrewdness / Keen insight)"
+      },
+      {
+        "w": "Adhere",
+        "m": "पालन करना / चिपकना (Stick / Follow)"
+      },
+      {
+        "w": "Affluent",
+        "m": "धनी / समृद्ध (Wealthy / Prosperous)"
+      },
+      {
+        "w": "Allay",
+        "m": "कम करना (Calm / Reduce fear)"
+      },
+      {
+        "w": "Anomaly",
+        "m": "असमानता / अपवाद (Irregularity / Exception)"
+      },
+      {
+        "w": "Apathy",
+        "m": "उदासीनता (Indifference / Lack of interest)"
+      },
+      {
+        "w": "Arduous",
+        "m": "कठिन / श्रमसाध्य (Difficult / Strenuous)"
+      },
+      {
+        "w": "Assiduous",
+        "m": "परिश्रमी (Diligent / Hardworking)"
+      },
+      {
+        "w": "Audacious",
+        "m": "निडर / साहसी (Bold / Daring)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Stubborn",
+        "m": "ज़िद्दी × Flexible / Compliant (लचीला / आज्ञाकारी)"
+      },
+      {
+        "w": "Subtle",
+        "m": "सूक्ष्म × Obvious (स्पष्ट)"
+      },
+      {
+        "w": "Superficial",
+        "m": "सतही × Profound / Deep (गहरा)"
+      },
+      {
+        "w": "Swift",
+        "m": "तेज़ × Slow / Sluggish (धीमा)"
+      },
+      {
+        "w": "Tame",
+        "m": "पालतू × Wild / Fierce (जंगली)"
+      },
+      {
+        "w": "Tedious",
+        "m": "उबाऊ × Interesting / Exciting (रोचक)"
+      },
+      {
+        "w": "Timid",
+        "m": "डरपोक × Bold / Courageous (साहसी)"
+      },
+      {
+        "w": "Tragic",
+        "m": "दुखद × Comic / Joyful (सुखद)"
+      },
+      {
+        "w": "Transparent",
+        "m": "पारदर्शी × Opaque (अपारदर्शी)"
+      },
+      {
+        "w": "Triumph",
+        "m": "विजय × Defeat (पराजय)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Martinet",
+        "m": "सख्त अनुशासनप्रिय (Strict disciplinarian)"
+      },
+      {
+        "w": "Megalomania",
+        "m": "सत्ता/महानता का जुनून (Obsession with power)"
+      },
+      {
+        "w": "Numismatist",
+        "m": "सिक्कों का संग्रहकर्ता (Collects coins)"
+      },
+      {
+        "w": "Philatelist",
+        "m": "डाक टिकट संग्रहकर्ता (Collects stamps)"
+      },
+      {
+        "w": "Polyandry",
+        "m": "बहुपतित्व प्रथा (Having many husbands)"
+      },
+      {
+        "w": "Polygamy",
+        "m": "बहुविवाह प्रथा (Having many spouses)"
+      },
+      {
+        "w": "Redundant",
+        "m": "अनावश्यक / अतिरिक्त (No longer needed)"
+      },
+      {
+        "w": "Sacrilege",
+        "m": "अपवित्रता / धर्म-निंदा (Desecration of sacred things)"
+      },
+      {
+        "w": "Soliloquy",
+        "m": "स्वगत कथन (Speaking to oneself)"
+      },
+      {
+        "w": "Usurer",
+        "m": "सूदखोर (Lends money at very high interest)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "A drop in the ocean",
+        "m": "ऊँट के मुँह में जीरा (Very small amount)"
+      },
+      {
+        "w": "All in all",
+        "m": "कुल मिलाकर (Most important / Overall)"
+      },
+      {
+        "w": "At sixes and sevens",
+        "m": "अस्त-व्यस्त (In disorder / Confusion)"
+      },
+      {
+        "w": "Bite off more than one can chew",
+        "m": "क्षमता से अधिक काम लेना (Take too much)"
+      },
+      {
+        "w": "Break the news",
+        "m": "खबर सुनाना (Tell important news)"
+      },
+      {
+        "w": "By fits and starts",
+        "m": "अनियमित रूप से (Irregularly)"
+      },
+      {
+        "w": "Cat and dog life",
+        "m": "लड़ाई-झगड़े वाला जीवन (Quarrelsome life)"
+      },
+      {
+        "w": "Cock and bull story",
+        "m": "मनगढ़ंत कहानी (Absurd/unbelievable story)"
+      },
+      {
+        "w": "Die in harness",
+        "m": "काम करते-करते मरना (Die while still working)"
+      },
+      {
+        "w": "End in smoke",
+        "m": "व्यर्थ जाना (Come to nothing)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Act upon",
+        "m": "अमल करना (Follow advice/rules)"
+      },
+      {
+        "w": "Ask for",
+        "m": "माँगना (Request)"
+      },
+      {
+        "w": "Back out",
+        "m": "वादे से मुकर जाना (Withdraw from promise)"
+      },
+      {
+        "w": "Bear out",
+        "m": "पुष्टि करना (Confirm / Support truth)"
+      },
+      {
+        "w": "Break away",
+        "m": "अलग हो जाना (Escape / Separate)"
+      },
+      {
+        "w": "Bring out",
+        "m": "प्रकाशित करना / स्पष्ट करना (Publish / Highlight)"
+      },
+      {
+        "w": "Call up",
+        "m": "फ़ोन करना / याद करना (Telephone / Recall)"
+      },
+      {
+        "w": "Carry away",
+        "m": "बह जाना / भावुक होना (Lose self-control)"
+      },
+      {
+        "w": "Come by",
+        "m": "प्राप्त करना (Obtain / Get)"
+      },
+      {
+        "w": "Come off",
+        "m": "सफल होना / घटित होना (Succeed / Take place)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Descendant",
+        "m": "वंशज (-ant at the end)"
+      },
+      {
+        "w": "Discipline",
+        "m": "अनुशासन (d-i-s-c-i-p-l-i-n-e)"
+      },
+      {
+        "w": "Ecstasy",
+        "m": "परमानंद (e-c-s-t-a-s-y)"
+      },
+      {
+        "w": "Eighth",
+        "m": "आठवाँ (Single t)"
+      },
+      {
+        "w": "Eligible",
+        "m": "योग्य (-ible)"
+      },
+      {
+        "w": "Entrepreneur",
+        "m": "उद्यमी (e-n-t-r-e-p-r-e-n-e-u-r)"
+      },
+      {
+        "w": "Etiquette",
+        "m": "शिष्टाचार (Double t)"
+      },
+      {
+        "w": "Exhilarate",
+        "m": "प्रसन्न करना (e-x-h-i-l-a-r-a-t-e)"
+      },
+      {
+        "w": "Fluorescent",
+        "m": "चमकीला (u before o)"
+      },
+      {
+        "w": "Foreigner",
+        "m": "विदेशी (e before i)"
+      }
+    ]
+  },
+  "12": {
+    "Synonyms": [
+      {
+        "w": "Austere",
+        "m": "कठोर / सादा (Strict / Severe)"
+      },
+      {
+        "w": "Baffled",
+        "m": "चकित / हैरान (Confused / Puzzled)"
+      },
+      {
+        "w": "Banal",
+        "m": "साधारण / घिसा-पिटा (Commonplace / Boring)"
+      },
+      {
+        "w": "Belligerent",
+        "m": "लड़ाकू (Hostile / Aggressive)"
+      },
+      {
+        "w": "Bizarre",
+        "m": "विचित्र (Weird / Strange)"
+      },
+      {
+        "w": "Blatant",
+        "m": "खुल्लम-खुल्ला (Obvious / Shameless)"
+      },
+      {
+        "w": "Calamity",
+        "m": "आपदा (Disaster / Catastrophe)"
+      },
+      {
+        "w": "Callous",
+        "m": "निष्ठुर / कठोर (Insensitive / Unfeeling)"
+      },
+      {
+        "w": "Capricious",
+        "m": "मनमौजी (Unpredictable / Whimsical)"
+      },
+      {
+        "w": "Censured",
+        "m": "निंदा किया गया (Criticized / Blamed)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Unique",
+        "m": "अद्वितीय × Common (सामान्य)"
+      },
+      {
+        "w": "Unite",
+        "m": "जोड़ना × Separate / Divide (अलग करना)"
+      },
+      {
+        "w": "Urban",
+        "m": "शहरी × Rural (ग्रामीण)"
+      },
+      {
+        "w": "Vacant",
+        "m": "खाली × Occupied (भरा हुआ)"
+      },
+      {
+        "w": "Vague",
+        "m": "अस्पष्ट × Clear / Explicit (स्पष्ट)"
+      },
+      {
+        "w": "Valiant",
+        "m": "बहादुर × Cowardly (कायर)"
+      },
+      {
+        "w": "Vanish",
+        "m": "गायब होना × Appear (प्रकट होना)"
+      },
+      {
+        "w": "Victory",
+        "m": "जीत × Defeat (हार)"
+      },
+      {
+        "w": "Virtue",
+        "m": "सद्गुण × Vice (दुर्गुण)"
+      },
+      {
+        "w": "Voluntary",
+        "m": "स्वैच्छिक × Compulsory (अनिवार्य)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Abattoir",
+        "m": "कसाईखाना (Slaughterhouse)"
+      },
+      {
+        "w": "Aborigines",
+        "m": "मूल निवासी (Original inhabitants)"
+      },
+      {
+        "w": "Acoustics",
+        "m": "ध्वनि विज्ञान (Study of sound)"
+      },
+      {
+        "w": "Aeronautics",
+        "m": "विमानन विज्ञान (Science of flight)"
+      },
+      {
+        "w": "Alimony",
+        "m": "गुज़ारा भत्ता (Allowance after divorce)"
+      },
+      {
+        "w": "Allegory",
+        "m": "रूपक कथा (Story with a hidden moral)"
+      },
+      {
+        "w": "Amphibian",
+        "m": "उभयचर (Lives on land and water)"
+      },
+      {
+        "w": "Anachronism",
+        "m": "कालदोष (Out of its proper time)"
+      },
+      {
+        "w": "Anthropology",
+        "m": "मानव विज्ञान (Study of mankind)"
+      },
+      {
+        "w": "Archaeology",
+        "m": "पुरातत्व विज्ञान (Study of ancient remains)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Fall flat",
+        "m": "असफल हो जाना (Fail to produce effect)"
+      },
+      {
+        "w": "From hand to mouth",
+        "m": "मुश्किल से गुज़ारा करना (Live with bare basics)"
+      },
+      {
+        "w": "Get out of hand",
+        "m": "काबू से बाहर होना (Become uncontrollable)"
+      },
+      {
+        "w": "Give the cold shoulder",
+        "m": "नज़रअंदाज़ करना (Ignore deliberately)"
+      },
+      {
+        "w": "Grease the palm",
+        "m": "रिश्वत देना (Bribe someone)"
+      },
+      {
+        "w": "Hold water",
+        "m": "तर्कसंगत होना (Be valid/logical)"
+      },
+      {
+        "w": "In the same boat",
+        "m": "एक ही स्थिति में (In same difficulty)"
+      },
+      {
+        "w": "Jump the gun",
+        "m": "जल्दबाज़ी करना (Act too soon)"
+      },
+      {
+        "w": "Keep the wolf from the door",
+        "m": "भुखमरी से बचना (Avoid starvation)"
+      },
+      {
+        "w": "Let bygones be bygones",
+        "m": "पुरानी बातें भूल जाओ (Forget past quarrels)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Cry out",
+        "m": "चिल्लाना (Shout loudly)"
+      },
+      {
+        "w": "Die down",
+        "m": "धीमा पड़ जाना (Become weaker - noise/storm)"
+      },
+      {
+        "w": "Die out",
+        "m": "विलुप्त हो जाना (Become extinct)"
+      },
+      {
+        "w": "Draw up",
+        "m": "तैयार करना (Prepare a plan/document)"
+      },
+      {
+        "w": "Fall back on",
+        "m": "सहारा लेना (Use in emergency)"
+      },
+      {
+        "w": "Fall through",
+        "m": "असफल होना (Fail - plan/deal)"
+      },
+      {
+        "w": "Get on with",
+        "m": "आगे बढ़ाना / मिलजुल कर रहना (Continue / Be friendly)"
+      },
+      {
+        "w": "Give off",
+        "m": "बाहर छोड़ना (Emit smell/heat)"
+      },
+      {
+        "w": "Go back on",
+        "m": "वादा तोड़ना (Break a promise)"
+      },
+      {
+        "w": "Hold up",
+        "m": "देरी करना / लूटना (Delay / Rob)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Gauge",
+        "m": "मापना (g-a-u-g-e)"
+      },
+      {
+        "w": "Grievance",
+        "m": "शिकायत (i before e)"
+      },
+      {
+        "w": "Hemorrhage",
+        "m": "रक्तस्राव (Double r)"
+      },
+      {
+        "w": "Honorary",
+        "m": "अवैतनिक (h-o-n-o-r-a-r-y)"
+      },
+      {
+        "w": "Humiliation",
+        "m": "अपमान (Single l)"
+      },
+      {
+        "w": "Idiosyncrasy",
+        "m": "विशिष्ट आदत (-crasy)"
+      },
+      {
+        "w": "Ignorance",
+        "m": "अज्ञानता (-ance)"
+      },
+      {
+        "w": "Imitate",
+        "m": "नकल करना (Single m)"
+      },
+      {
+        "w": "Inoculate",
+        "m": "टीका लगाना (Single n, Single c)"
+      },
+      {
+        "w": "Irrelevant",
+        "m": "अप्रासंगिक (Double r, -ant)"
+      }
+    ]
+  },
+  "13": {
+    "Synonyms": [
+      {
+        "w": "Coherent",
+        "m": "सुसंगत / स्पष्ट (Logical / Clear)"
+      },
+      {
+        "w": "Colossal",
+        "m": "विशालकाय (Gigantic / Enormous)"
+      },
+      {
+        "w": "Complacent",
+        "m": "आत्मसंतुष्ट (Self-satisfied / Smug)"
+      },
+      {
+        "w": "Concise",
+        "m": "संक्षिप्त (Brief / Short)"
+      },
+      {
+        "w": "Credible",
+        "m": "विश्वसनीय (Believable / Trustworthy)"
+      },
+      {
+        "w": "Cryptic",
+        "m": "रहस्यमय (Mysterious / Hidden)"
+      },
+      {
+        "w": "Cynical",
+        "m": "शक्की / निंदक (Distrustful / Skeptical)"
+      },
+      {
+        "w": "Debilitate",
+        "m": "कमज़ोर करना (Weaken / Enfeeble)"
+      },
+      {
+        "w": "Defiant",
+        "m": "विद्रोही / उद्दंड (Disobedient / Bold)"
+      },
+      {
+        "w": "Dexterous",
+        "m": "निपुण / चतुर (Skillful / Adroit)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Wax",
+        "m": "बढ़ना × Wane (घटना)"
+      },
+      {
+        "w": "Weal",
+        "m": "कल्याण × Woe (दुख / विपत्ति)"
+      },
+      {
+        "w": "Wisdom",
+        "m": "बुद्धिमत्ता × Folly (मूर्खता)"
+      },
+      {
+        "w": "Zenith",
+        "m": "शिखर × Nadir (निम्नतम बिंदु)"
+      },
+      {
+        "w": "Absolve",
+        "m": "दोषमुक्त करना × Blame / Convict (दोषी ठहराना)"
+      },
+      {
+        "w": "Acrimony",
+        "m": "कड़वाहट × Amity / Harmony (सद्भाव)"
+      },
+      {
+        "w": "Adverse",
+        "m": "प्रतिकूल × Favorable (अनुकूल)"
+      },
+      {
+        "w": "Altruistic",
+        "m": "परोपकारी × Selfish (स्वार्थी)"
+      },
+      {
+        "w": "Ameliorate",
+        "m": "सुधारना × Worsen / Aggravate (बिगाड़ना)"
+      },
+      {
+        "w": "Apathy",
+        "m": "उदासीनता × Enthusiasm / Interest (उत्साह)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Asylum",
+        "m": "शरणस्थल / पागलखाना (Place of refuge)"
+      },
+      {
+        "w": "Bilingual",
+        "m": "द्विभाषी (Speaks two languages)"
+      },
+      {
+        "w": "Blasphemy",
+        "m": "ईश्वर निंदा (Irreverence toward God)"
+      },
+      {
+        "w": "Bouquet",
+        "m": "गुलदस्ता (Arrangement of flowers)"
+      },
+      {
+        "w": "Cartographer",
+        "m": "मानचित्रकार (Draws maps)"
+      },
+      {
+        "w": "Choreographer",
+        "m": "नृत्य निर्देशक (Teaches dance moves)"
+      },
+      {
+        "w": "Chauffeur",
+        "m": "निजी वाहन चालक (Paid car driver)"
+      },
+      {
+        "w": "Claustrophobia",
+        "m": "बंद जगह का डर (Fear of confined spaces)"
+      },
+      {
+        "w": "Agoraphobia",
+        "m": "खुली जगह का डर (Fear of open spaces)"
+      },
+      {
+        "w": "Hydrophobia",
+        "m": "पानी का डर (Fear of water)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Move heaven and earth",
+        "m": "ज़मीन-आसमान एक करना (Try hardest)"
+      },
+      {
+        "w": "No stone unturned",
+        "m": "कोई कसर न छोड़ना (Try every possible way)"
+      },
+      {
+        "w": "Off the record",
+        "m": "अनौपचारिक रूप से (Confidentially)"
+      },
+      {
+        "w": "Out of order",
+        "m": "खराब होना (Not working)"
+      },
+      {
+        "w": "Part and parcel",
+        "m": "अभिन्न अंग (Essential part)"
+      },
+      {
+        "w": "Pay through the nose",
+        "m": "बहुत अधिक कीमत चुकाना (Pay excessively)"
+      },
+      {
+        "w": "Pin drop silence",
+        "m": "गहरी खामोशी (Complete silence)"
+      },
+      {
+        "w": "Put the cart before the horse",
+        "m": "उल्टा काम करना (Do in wrong order)"
+      },
+      {
+        "w": "Rise to the occasion",
+        "m": "चुनौती का सामना करना (Handle a crisis well)"
+      },
+      {
+        "w": "Show the white feather",
+        "m": "कायरता दिखाना (Show cowardice)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Keep in with",
+        "m": "अच्छे संबंध बनाए रखना (Stay friendly with)"
+      },
+      {
+        "w": "Knock down",
+        "m": "गिरा देना (Hit to the ground)"
+      },
+      {
+        "w": "Look back on",
+        "m": "अतीत को याद करना (Remember the past)"
+      },
+      {
+        "w": "Look up",
+        "m": "खोजना (Search info in dictionary)"
+      },
+      {
+        "w": "Make up for",
+        "m": "भरपाई करना (Compensate for)"
+      },
+      {
+        "w": "Pull off",
+        "m": "कठिन कार्य में सफल होना (Succeed in hard task)"
+      },
+      {
+        "w": "Put forward",
+        "m": "प्रस्ताव रखना (Suggest an idea)"
+      },
+      {
+        "w": "Put up",
+        "m": "ठहरना / लगाना (Stay / Erect)"
+      },
+      {
+        "w": "Run down",
+        "m": "कमज़ोर होना / आलोचना करना (Lose power / Criticize)"
+      },
+      {
+        "w": "Stand out",
+        "m": "अलग दिखना (Be noticeably better)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Irresistible",
+        "m": "अनिवार्य / जिसे रोका न जा सके (-ible)"
+      },
+      {
+        "w": "Jealousy",
+        "m": "ईर्ष्या (j-e-a-l-o-u-s-y)"
+      },
+      {
+        "w": "Judgement",
+        "m": "निर्णय (UK: judgement / US: judgment)"
+      },
+      {
+        "w": "Kaleidoscope",
+        "m": "बहुरूपदर्शक (e before i)"
+      },
+      {
+        "w": "License",
+        "m": "लाइसेंस (US: license / UK: licence)"
+      },
+      {
+        "w": "Magnificent",
+        "m": "भव्य (-icent)"
+      },
+      {
+        "w": "Maneuver",
+        "m": "रणनीति (m-a-n-e-u-v-e-r)"
+      },
+      {
+        "w": "Marriage",
+        "m": "विवाह (Double r, -iage)"
+      },
+      {
+        "w": "Mediterranean",
+        "m": "भूमध्यसागरीय (Single t, Double r)"
+      },
+      {
+        "w": "Memento",
+        "m": "स्मृति चिह्न (e after first m, not o)"
+      }
+    ]
+  },
+  "14": {
+    "Synonyms": [
+      {
+        "w": "Docile",
+        "m": "विनम्र / आज्ञाकारी (Submissive / Gentle)"
+      },
+      {
+        "w": "Dubious",
+        "m": "संदिग्ध (Doubtful / Uncertain)"
+      },
+      {
+        "w": "Eloquent",
+        "m": "सुवक्ता (Fluent / Expressive)"
+      },
+      {
+        "w": "Emulate",
+        "m": "अनुकरण करना (Imitate / Copy)"
+      },
+      {
+        "w": "Ephemeral",
+        "m": "क्षणभंगुर (Short-lived / Fleeting)"
+      },
+      {
+        "w": "Equivocal",
+        "m": "द्विअर्थी / अस्पष्ट (Ambiguous / Unclear)"
+      },
+      {
+        "w": "Erratic",
+        "m": "अनियमित (Unpredictable / Irregular)"
+      },
+      {
+        "w": "Esoteric",
+        "m": "गूढ़ / रहस्यमय (Understood by few)"
+      },
+      {
+        "w": "Exemplary",
+        "m": "आदर्श / अनुकरणीय (Ideal / Model)"
+      },
+      {
+        "w": "Expedite",
+        "m": "तेज़ करना (Speed up / Accelerate)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Authentic",
+        "m": "असली × Spurious / Fake (नकली)"
+      },
+      {
+        "w": "Benevolent",
+        "m": "दयालु × Malevolent (दुर्भावनापूर्ण)"
+      },
+      {
+        "w": "Candid",
+        "m": "स्पष्टवादी × Devious / Reserved (कपटी)"
+      },
+      {
+        "w": "Clandestine",
+        "m": "गुप्त × Open / Overt (खुला)"
+      },
+      {
+        "w": "Coherent",
+        "m": "सुसंगत × Incoherent (असंगत)"
+      },
+      {
+        "w": "Complacent",
+        "m": "आत्मसंतुष्ट × Dissatisfied (असंतुष्ट)"
+      },
+      {
+        "w": "Concise",
+        "m": "संक्षिप्त × Verbose / Lengthy (विस्तृत)"
+      },
+      {
+        "w": "Concur",
+        "m": "सहमत होना × Dissent / Disagree (असहमत होना)"
+      },
+      {
+        "w": "Credible",
+        "m": "विश्वसनीय × Incredible (अविश्वसनीय)"
+      },
+      {
+        "w": "Dearth",
+        "m": "कमी × Abundance / Surplus (प्रचुरता)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Acrophobia",
+        "m": "ऊँचाई का डर (Fear of heights)"
+      },
+      {
+        "w": "Aerophobia",
+        "m": "हवा/उड़ान का डर (Fear of flying)"
+      },
+      {
+        "w": "Demagogue",
+        "m": "जन-उत्तेजक नेता (Arouses emotions for power)"
+      },
+      {
+        "w": "Dermatologist",
+        "m": "त्वचा विशेषज्ञ (Skin doctor)"
+      },
+      {
+        "w": "Cardiologist",
+        "m": "हृदय रोग विशेषज्ञ (Heart doctor)"
+      },
+      {
+        "w": "Neurologist",
+        "m": "तंत्रिका रोग विशेषज्ञ (Brain/nerve doctor)"
+      },
+      {
+        "w": "Ophthalmologist",
+        "m": "नेत्र विशेषज्ञ (Eye doctor)"
+      },
+      {
+        "w": "Pediatrician",
+        "m": "बाल रोग विशेषज्ञ (Children's doctor)"
+      },
+      {
+        "w": "Orthopedist",
+        "m": "हड्डी रोग विशेषज्ञ (Bone doctor)"
+      },
+      {
+        "w": "Gynecologist",
+        "m": "स्त्री रोग विशेषज्ञ (Women's health doctor)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Smooth sailing",
+        "m": "आसान प्रगति (Easy progress without issues)"
+      },
+      {
+        "w": "Sour grapes",
+        "m": "अंगूर खट्टे हैं (Pretending not to want what you can't get)"
+      },
+      {
+        "w": "Storm in a teacup",
+        "m": "बात का बतंगड़ (Big fuss over small issue)"
+      },
+      {
+        "w": "Take by storm",
+        "m": "अचानक प्रभावित करना (Overwhelm with success)"
+      },
+      {
+        "w": "Take the bull by the horns",
+        "m": "मुसीबत का डटकर सामना करना (Face boldly)"
+      },
+      {
+        "w": "Throw in the towel",
+        "m": "हार मान लेना (Admit defeat)"
+      },
+      {
+        "w": "Time and again",
+        "m": "बार-बार (Repeatedly)"
+      },
+      {
+        "w": "Tooth and nail",
+        "m": "पूरी ताकत से (With full force)"
+      },
+      {
+        "w": "Turn over a new leaf",
+        "m": "नया जीवन शुरू करना (Change for the better)"
+      },
+      {
+        "w": "Up in arms",
+        "m": "विद्रोह करना (Protesting angrily)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Take back",
+        "m": "वापस लेना (Retract words/items)"
+      },
+      {
+        "w": "Take in",
+        "m": "समझना / धोखा देना (Understand / Deceive)"
+      },
+      {
+        "w": "Take on",
+        "m": "ज़िम्मेदारी लेना (Accept responsibility)"
+      },
+      {
+        "w": "Turn away",
+        "m": "वापस भेज देना (Refuse entry)"
+      },
+      {
+        "w": "Turn over",
+        "m": "सौंपना / पलटना (Hand over / Flip)"
+      },
+      {
+        "w": "Wear off",
+        "m": "असर कम होना (Fade away gradually)"
+      },
+      {
+        "w": "Wind up",
+        "m": "समाप्त करना (Conclude / Close)"
+      },
+      {
+        "w": "Write off",
+        "m": "बर्बाद मानना / माफ़ करना (Cancel debt)"
+      },
+      {
+        "w": "Abide by",
+        "m": "पालन करना (Follow rules)"
+      },
+      {
+        "w": "Account for",
+        "m": "कारण बताना (Explain the reason)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Miniatures",
+        "m": "लघु चित्र (m-i-n-i-a-t-u-r-e-s)"
+      },
+      {
+        "w": "Misspell",
+        "m": "गलत वर्तनी लिखना (Double s)"
+      },
+      {
+        "w": "Mortgage",
+        "m": "गिरवी (t is silent)"
+      },
+      {
+        "w": "Noticeable",
+        "m": "ध्यान देने योग्य (Keep 'e' before -able)"
+      },
+      {
+        "w": "Obedient",
+        "m": "आज्ञाकारी (-ent)"
+      },
+      {
+        "w": "Omission",
+        "m": "चूक (Single m, Double s)"
+      },
+      {
+        "w": "Optimism",
+        "m": "आशावाद (o-p-t-i-m-i-s-m)"
+      },
+      {
+        "w": "Outrageous",
+        "m": "अपमानजनक (Keep 'e' before -ous)"
+      },
+      {
+        "w": "Pamphlet",
+        "m": "पर्चा (p-a-m-p-h-l-e-t)"
+      },
+      {
+        "w": "Pastime",
+        "m": "मनोरंजन (Single s, Single t)"
+      }
+    ]
+  },
+  "15": {
+    "Synonyms": [
+      {
+        "w": "Explicit",
+        "m": "स्पष्ट (Clear / Direct)"
+      },
+      {
+        "w": "Extravagant",
+        "m": "फिजूलखर्च (Wasteful / Lavish)"
+      },
+      {
+        "w": "Facetious",
+        "m": "मज़ाकिया (Humorous / Playful)"
+      },
+      {
+        "w": "Fastidious",
+        "m": "नकचढ़ा / सूक्ष्मदर्शी (Fussy / Hard to please)"
+      },
+      {
+        "w": "Feasible",
+        "m": "व्यावहारिक / संभव (Practical / Achievable)"
+      },
+      {
+        "w": "Flamboyant",
+        "m": "भड़कीला (Showy / Extravagant)"
+      },
+      {
+        "w": "Fortitude",
+        "m": "धैर्य / साहस (Courage / Endurance)"
+      },
+      {
+        "w": "Frivolous",
+        "m": "तुच्छ / गंभीरता रहित (Silly / Trivial)"
+      },
+      {
+        "w": "Garrulous",
+        "m": "बातूनी (Talkative / Loquacious)"
+      },
+      {
+        "w": "Gluttonous",
+        "m": "पेटू / लालची (Greedy for food)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Docile",
+        "m": "विनम्र × Stubborn / Unruly (ज़िद्दी)"
+      },
+      {
+        "w": "Dubious",
+        "m": "संदिग्ध × Certain (निश्चित)"
+      },
+      {
+        "w": "Eloquent",
+        "m": "सुवक्ता × Inarticulate (अस्पष्ट भाषी)"
+      },
+      {
+        "w": "Ephemeral",
+        "m": "क्षणभंगुर × Permanent / Eternal (स्थायी)"
+      },
+      {
+        "w": "Eradicate",
+        "m": "मिटाना × Preserve / Establish (बचाना)"
+      },
+      {
+        "w": "Extravagant",
+        "m": "फिजूलखर्च × Frugal / Thrifty (मितव्ययी)"
+      },
+      {
+        "w": "Feeble",
+        "m": "कमज़ोर × Robust / Strong (मज़बूत)"
+      },
+      {
+        "w": "Frugal",
+        "m": "मितव्ययी × Wasteful (फिजूलखर्च)"
+      },
+      {
+        "w": "Garrulous",
+        "m": "बातूनी × Taciturn / Reticent (अल्पभाषी)"
+      },
+      {
+        "w": "Gregarious",
+        "m": "मिलनसार × Introvert / Solitary (अकेला)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Elegy",
+        "m": "शोकगीत (Poem of sorrow for the dead)"
+      },
+      {
+        "w": "Epilogue",
+        "m": "उपसंहार (Speech/section at end of book)"
+      },
+      {
+        "w": "Prologue",
+        "m": "प्रस्तावना (Introductory section of book)"
+      },
+      {
+        "w": "Epicure",
+        "m": "स्वादप्रेमी (Fond of fine food/drink)"
+      },
+      {
+        "w": "Euphemism",
+        "m": "मृदु भाषा (Mild word for a harsh one)"
+      },
+      {
+        "w": "Fanatic",
+        "m": "कट्टरपंथी (Overly enthusiastic person)"
+      },
+      {
+        "w": "Flora",
+        "m": "वनस्पति जगत (Plants of a region)"
+      },
+      {
+        "w": "Fauna",
+        "m": "प्राणी जगत (Animals of a region)"
+      },
+      {
+        "w": "Garrison",
+        "m": "सैनिक टुकड़ी (Troops stationed in a fort)"
+      },
+      {
+        "w": "Gourmet",
+        "m": "उत्तम भोजन का पारखी (Connoisseur of food)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Wash one's hands of",
+        "m": "ज़िम्मेदारी से मुक्त होना (Refuse responsibility)"
+      },
+      {
+        "w": "Wear one's heart on one's sleeve",
+        "m": "भावनाएँ खुलकर दिखाना (Show feelings openly)"
+      },
+      {
+        "w": "Wet blanket",
+        "m": "रंग में भंग डालने वाला (Spoilsport)"
+      },
+      {
+        "w": "With open arms",
+        "m": "दिल खोलकर (Warmly / Cordially)"
+      },
+      {
+        "w": "Word for word",
+        "m": "शब्दशः (Literally / Exactly)"
+      },
+      {
+        "w": "Yeoman's service",
+        "m": "उत्कृष्ट सेवा (Excellent/hard work)"
+      },
+      {
+        "w": "A penny for your thoughts",
+        "m": "क्या सोच रहे हो? (Ask what someone is thinking)"
+      },
+      {
+        "w": "A storm in a teacup",
+        "m": "छोटी बात का बड़ा झगड़ा (Fuss over trivial thing)"
+      },
+      {
+        "w": "Above board",
+        "m": "ईमानदार और स्पष्ट (Honest and open)"
+      },
+      {
+        "w": "Achilles' heel",
+        "m": "कमज़ोर कड़ी (A fatal weakness)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Allow for",
+        "m": "ध्यान में रखना (Take into consideration)"
+      },
+      {
+        "w": "Apply for",
+        "m": "आवेदन करना (Make a formal request)"
+      },
+      {
+        "w": "Attend to",
+        "m": "ध्यान देना (Deal with / Serve)"
+      },
+      {
+        "w": "Bank on",
+        "m": "निर्भर रहना (Depend / Rely on)"
+      },
+      {
+        "w": "Blurt out",
+        "m": "बिना सोचे बोल देना (Say suddenly)"
+      },
+      {
+        "w": "Break up",
+        "m": "रिश्ता टूटना / तितर-बितर होना (End relationship / Disperse)"
+      },
+      {
+        "w": "Brush up",
+        "m": "ताज़ा करना (Improve old skill)"
+      },
+      {
+        "w": "Call back",
+        "m": "वापस फ़ोन करना (Return a phone call)"
+      },
+      {
+        "w": "Catch up with",
+        "m": "बराबरी पर आना (Reach same level)"
+      },
+      {
+        "w": "Clear up",
+        "m": "सुलझाना / साफ होना (Solve / Become sunny)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Pneumonia",
+        "m": "निमोनिया (p is silent)"
+      },
+      {
+        "w": "Preceding",
+        "m": "पिछला (p-r-e-c-e-d-i-n-g)"
+      },
+      {
+        "w": "Preferred",
+        "m": "पसंदीदा (Double r)"
+      },
+      {
+        "w": "Procession",
+        "m": "जुलूस (Single c, Double s)"
+      },
+      {
+        "w": "Propaganda",
+        "m": "प्रचार (-ganda)"
+      },
+      {
+        "w": "Psychology",
+        "m": "मनोविज्ञान (p is silent)"
+      },
+      {
+        "w": "Publicly",
+        "m": "सार्वजनिक रूप से (No -ally)"
+      },
+      {
+        "w": "Receipt",
+        "m": "रसीद (p is silent, e before i)"
+      },
+      {
+        "w": "Relevant",
+        "m": "प्रासंगिक (-ant)"
+      },
+      {
+        "w": "Rehearsal",
+        "m": "पूर्वाभ्यास (r-e-h-e-a-r-s-a-l)"
+      }
+    ]
+  },
+  "16": {
+    "Synonyms": [
+      {
+        "w": "Haphazard",
+        "m": "अस्त-व्यस्त (Random / Unplanned)"
+      },
+      {
+        "w": "Harbinger",
+        "m": "अग्रदूत / सूचक (Forerunner / Signal)"
+      },
+      {
+        "w": "Haughty",
+        "m": "घमंडी (Arrogant / Proud)"
+      },
+      {
+        "w": "Heinous",
+        "m": "जघन्य / घोर (Wicked / Horrible)"
+      },
+      {
+        "w": "Impede",
+        "m": "बाधा डालना (Obstruct / Hinder)"
+      },
+      {
+        "w": "Impudent",
+        "m": "बेशर्म / अशिष्ट (Rude / Insolent)"
+      },
+      {
+        "w": "Incessant",
+        "m": "लगातार / निरंतर (Continuous / Unceasing)"
+      },
+      {
+        "w": "Incisive",
+        "m": "तीक्ष्ण / स्पष्ट (Sharp / Analytical)"
+      },
+      {
+        "w": "Indolent",
+        "m": "आलसी (Lazy / Sluggish)"
+      },
+      {
+        "w": "Inevitable",
+        "m": "अपरिहार्य / अटल (Unavoidable / Certain)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Humble",
+        "m": "विनम्र × Haughty / Arrogant (घमंडी)"
+      },
+      {
+        "w": "Hypocrisy",
+        "m": "पाखंड × Sincerity / Honesty (ईमानदारी)"
+      },
+      {
+        "w": "Illegal",
+        "m": "अवैध × Legal / Lawful (वैध)"
+      },
+      {
+        "w": "Immense",
+        "m": "विशाल × Tiny / Minute (सूक्ष्म)"
+      },
+      {
+        "w": "Impartial",
+        "m": "निष्पक्ष × Biased / Partial (पक्षपाती)"
+      },
+      {
+        "w": "Impromptu",
+        "m": "बिना तैयारी के × Rehearsed / Planned (नियोजित)"
+      },
+      {
+        "w": "Inherent",
+        "m": "जन्मजात / स्वाभाविक × Acquired (अर्जित)"
+      },
+      {
+        "w": "Initial",
+        "m": "प्रारंभिक × Final / Ultimate (अंतिम)"
+      },
+      {
+        "w": "Intrepid",
+        "m": "निडर × Cowardly / Timid (डरपोक)"
+      },
+      {
+        "w": "Jovial",
+        "m": "हँसमुख × Gloomy / Morose (उदास)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Herbarium",
+        "m": "सूखे पौधों का संग्रह (Collection of dried plants)"
+      },
+      {
+        "w": "Heresy",
+        "m": "विधर्म / परंपरा विरुद्ध मत (Belief against doctrine)"
+      },
+      {
+        "w": "Horticulture",
+        "m": "बागवानी विज्ञान (Art of growing gardens)"
+      },
+      {
+        "w": "Hypochondriac",
+        "m": "रोगभ्रमी (Excessively anxious about health)"
+      },
+      {
+        "w": "Idolatry",
+        "m": "मूर्तिपूजा (Worship of idols)"
+      },
+      {
+        "w": "Imminent",
+        "m": "शीघ्र होने वाला (About to happen)"
+      },
+      {
+        "w": "Impenetrable",
+        "m": "अभेद्य (Cannot be pierced or entered)"
+      },
+      {
+        "w": "Imperceptible",
+        "m": "अगोचर / सूक्ष्म (Too slight to be noticed)"
+      },
+      {
+        "w": "Inaccessible",
+        "m": "दुर्गम (Cannot be reached)"
+      },
+      {
+        "w": "Inaudible",
+        "m": "अश्रव्य (Too quiet to be heard)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "All Greek to me",
+        "m": "समझ से बाहर (Completely incomprehensible)"
+      },
+      {
+        "w": "An axe to grind",
+        "m": "निजी स्वार्थ (Have a selfish motive)"
+      },
+      {
+        "w": "At a loss",
+        "m": "कुछ समझ न आना (Confused / Unable to decide)"
+      },
+      {
+        "w": "Back out of",
+        "m": "मुकर जाना (Withdraw from an agreement)"
+      },
+      {
+        "w": "Bite the dust",
+        "m": "हार मानना / पराजित होना (Be defeated / Fail)"
+      },
+      {
+        "w": "Black sheep",
+        "m": "कुलकलंक (Disgraceful family member)"
+      },
+      {
+        "w": "Break the bank",
+        "m": "बहुत महंगा होना (Cost too much money)"
+      },
+      {
+        "w": "Bring to book",
+        "m": "सज़ा दिलाना (Punish / Hold accountable)"
+      },
+      {
+        "w": "Bury the hatchet",
+        "m": "दुश्मनी खत्म करना (End a quarrel / Make peace)"
+      },
+      {
+        "w": "By all means",
+        "m": "बेशक / हर हाल में (Certainly / Definitely)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Abstain from",
+        "m": "परहेज़ करना (Avoid doing something)"
+      },
+      {
+        "w": "Adhere to",
+        "m": "पालन करना (Stick to rules/beliefs)"
+      },
+      {
+        "w": "Arrive at",
+        "m": "निष्कर्ष पर पहुँचना (Reach a decision)"
+      },
+      {
+        "w": "Blow out",
+        "m": "फूँक मारकर बुझाना (Extinguish a flame)"
+      },
+      {
+        "w": "Break through",
+        "m": "सफलतापूर्वक पार करना (Force a way through)"
+      },
+      {
+        "w": "Bring down",
+        "m": "कम करना / गिराना (Reduce prices / Overthrow)"
+      },
+      {
+        "w": "Call forth",
+        "m": "उत्पन्न करना (Produce a reaction)"
+      },
+      {
+        "w": "Carry off",
+        "m": "जीत लेना (Win a prize / Succeed)"
+      },
+      {
+        "w": "Come forward",
+        "m": "आगे आना (Offer help / Volunteer)"
+      },
+      {
+        "w": "Cut back on",
+        "m": "खर्च/उपयोग घटाना (Reduce spending)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Reimbursement",
+        "m": "प्रतिपूर्ति (e-i before m)"
+      },
+      {
+        "w": "Remuneration",
+        "m": "पारिश्रमिक (m before n, not n before m)"
+      },
+      {
+        "w": "Repetition",
+        "m": "पुनरावृत्ति (e after p, not i)"
+      },
+      {
+        "w": "Resilience",
+        "m": "लचीलापन (-ience)"
+      },
+      {
+        "w": "Sacrilege",
+        "m": "अपवित्रता (i before e, not e before i)"
+      },
+      {
+        "w": "Satellite",
+        "m": "उपग्रह (Single t, Double l)"
+      },
+      {
+        "w": "Scarcity",
+        "m": "कमी (s-c-a-r-c-i-t-y)"
+      },
+      {
+        "w": "Secretary",
+        "m": "सचिव (-ary at the end)"
+      },
+      {
+        "w": "Seize",
+        "m": "ज़ब्त करना (e before i)"
+      },
+      {
+        "w": "Serenity",
+        "m": "शांति (s-e-r-e-n-i-t-y)"
+      }
+    ]
+  },
+  "17": {
+    "Synonyms": [
+      {
+        "w": "Jubilant",
+        "m": "अति प्रसन्न (Overjoyed / Triumphant)"
+      },
+      {
+        "w": "Knave",
+        "m": "धूर्त / बदमाश (Dishonest person / Scoundrel)"
+      },
+      {
+        "w": "Lament",
+        "m": "विलाप करना (Mourn / Grieve)"
+      },
+      {
+        "w": "Laud",
+        "m": "प्रशंसा करना (Praise / Commend)"
+      },
+      {
+        "w": "Loquacious",
+        "m": "बातूनी (Talkative / Garrulous)"
+      },
+      {
+        "w": "Malevolent",
+        "m": "दुर्भावनापूर्ण (Evil / Spiteful)"
+      },
+      {
+        "w": "Melancholy",
+        "m": "उदासी (Sadness / Gloom)"
+      },
+      {
+        "w": "Mundane",
+        "m": "सांसारिक / उबाऊ (Ordinary / Dull)"
+      },
+      {
+        "w": "Nefarious",
+        "m": "कुटिल / दुष्ट (Wicked / Criminal)"
+      },
+      {
+        "w": "Novice",
+        "m": "नौसिखिया (Beginner / Amateur)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Lucid",
+        "m": "स्पष्ट × Obscure / Confusing (अस्पष्ट)"
+      },
+      {
+        "w": "Magnify",
+        "m": "बढ़ाना × Diminish / Minimize (घटाना)"
+      },
+      {
+        "w": "Melancholy",
+        "m": "उदासी × Cheerfulness / Joy (खुशी)"
+      },
+      {
+        "w": "Meticulous",
+        "m": "सावधान × Careless / Sloppy (लापरवाह)"
+      },
+      {
+        "w": "Mitigate",
+        "m": "कम करना × Aggravate / Intensify (बढ़ाना)"
+      },
+      {
+        "w": "Mundane",
+        "m": "साधारण × Extraordinary (असाधारण)"
+      },
+      {
+        "w": "Naive",
+        "m": "भोला × Cunning / Shrewd (चतुर)"
+      },
+      {
+        "w": "Noble",
+        "m": "महान / नेक × Ignoble / Mean (नीच)"
+      },
+      {
+        "w": "Notorious",
+        "m": "कुख्यात × Reputed / Renowned (प्रख्यात)"
+      },
+      {
+        "w": "Obsolete",
+        "m": "अप्रचलित × Modern / Contemporary (आधुनिक)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Incomprehensible",
+        "m": "अबोधगम्य (Cannot be understood)"
+      },
+      {
+        "w": "Incredulous",
+        "m": "अविश्वासी (Unwilling to believe)"
+      },
+      {
+        "w": "Indefatigable",
+        "m": "अथक (Never gets tired)"
+      },
+      {
+        "w": "Indelible",
+        "m": "अमिट (Cannot be erased)"
+      },
+      {
+        "w": "Indispensable",
+        "m": "अपरिहार्य / अति आवश्यक (Absolutely necessary)"
+      },
+      {
+        "w": "Inexplicable",
+        "m": "अकथनीय (Cannot be explained)"
+      },
+      {
+        "w": "Inflammable",
+        "m": "ज्वलनशील (Catches fire easily)"
+      },
+      {
+        "w": "Inimitable",
+        "m": "अनुपम (Cannot be imitated)"
+      },
+      {
+        "w": "Insatiable",
+        "m": "अतृप्त (Cannot be satisfied)"
+      },
+      {
+        "w": "Insolvent",
+        "m": "दिवालिया (Unable to pay debts / Bankrupt)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Capital punishment",
+        "m": "मृत्युदंड (Death sentence)"
+      },
+      {
+        "w": "Cast pearls before swine",
+        "m": "भैंस के आगे बीन बजाना (Give good things to unappreciative)"
+      },
+      {
+        "w": "Catch red-handed",
+        "m": "रंगे हाथों पकड़ना (Catch while doing wrong)"
+      },
+      {
+        "w": "Change of heart",
+        "m": "हृदय परिवर्तन (Change in opinion/feelings)"
+      },
+      {
+        "w": "Chew the cud",
+        "m": "गहराई से सोचना (Think deeply / Ponder)"
+      },
+      {
+        "w": "Come off with flying colours",
+        "m": "शानदार सफलता पाना (Succeed brilliantly)"
+      },
+      {
+        "w": "Cross one's fingers",
+        "m": "शुभकामना करना (Hope for good luck)"
+      },
+      {
+        "w": "Cut a sorry figure",
+        "m": "शर्मिंदा होना (Make a poor impression)"
+      },
+      {
+        "w": "Day in and day out",
+        "m": "लगातार हर दिन (Continuously)"
+      },
+      {
+        "w": "Devil's advocate",
+        "m": "तर्क के लिए विरोधी (Argues opposite view)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Do up",
+        "m": "मरम्मत / सजावट करना (Renovate / Decorate)"
+      },
+      {
+        "w": "Drop in",
+        "m": "बिना बताए मिलना (Visit casually)"
+      },
+      {
+        "w": "End up",
+        "m": "आखिरकार पहुँचना (Finally reach a state)"
+      },
+      {
+        "w": "Fall for",
+        "m": "धोखे में आना / पसंद करना (Be tricked / Love)"
+      },
+      {
+        "w": "Get ahead",
+        "m": "आगे बढ़ना (Make progress)"
+      },
+      {
+        "w": "Get by",
+        "m": "गुज़ारा करना (Manage to survive)"
+      },
+      {
+        "w": "Give back",
+        "m": "लौटाना (Return something)"
+      },
+      {
+        "w": "Go ahead",
+        "m": "आगे बढ़ना (Proceed / Start)"
+      },
+      {
+        "w": "Grow up",
+        "m": "बड़ा होना (Become an adult)"
+      },
+      {
+        "w": "Hang on",
+        "m": "पकड़े रहना / रुकना (Hold tightly / Wait)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Serendipity",
+        "m": "आकस्मिक सुखद खोज (s-e-r-e-n-d-i-p-i-t-y)"
+      },
+      {
+        "w": "Silhouette",
+        "m": "छायाचित्र (h-o-u-e-t-t-e)"
+      },
+      {
+        "w": "Souvenir",
+        "m": "स्मृति चिह्न (s-o-u-v-e-n-i-r)"
+      },
+      {
+        "w": "Stationery",
+        "m": "लेखन सामग्री (-ery for paper/pens)"
+      },
+      {
+        "w": "Stationary",
+        "m": "स्थिर / अचल (-ary for not moving)"
+      },
+      {
+        "w": "Subtle",
+        "m": "सूक्ष्म (b is silent)"
+      },
+      {
+        "w": "Superintendent",
+        "m": "अधीक्षक (-ent at the end)"
+      },
+      {
+        "w": "Supersede",
+        "m": "स्थान लेना (-sede, not -cede)"
+      },
+      {
+        "w": "Surveillance",
+        "m": "निगरानी (Double l, -ance)"
+      },
+      {
+        "w": "Threshold",
+        "m": "दहलीज़ (Single h at end)"
+      }
+    ]
+  },
+  "18": {
+    "Synonyms": [
+      {
+        "w": "Obliterate",
+        "m": "मिटा देना (Destroy completely / Erase)"
+      },
+      {
+        "w": "Opulent",
+        "m": "धनी / भव्य (Wealthy / Luxurious)"
+      },
+      {
+        "w": "Ostensible",
+        "m": "दिखावटी (Apparent / Supposed)"
+      },
+      {
+        "w": "Paltry",
+        "m": "तुच्छ / नगण्य (Trivial / Meagre)"
+      },
+      {
+        "w": "Paramount",
+        "m": "सर्वोच्च (Supreme / Chief)"
+      },
+      {
+        "w": "Pensive",
+        "m": "विचारमग्न / उदास (Thoughtful / Wistful)"
+      },
+      {
+        "w": "Pernicious",
+        "m": "हानिकारक / घातक (Harmful / Destructive)"
+      },
+      {
+        "w": "Pertinent",
+        "m": "प्रासंगिक (Relevant / Applicable)"
+      },
+      {
+        "w": "Pious",
+        "m": "धार्मिक / पवित्र (Devout / Holy)"
+      },
+      {
+        "w": "Plethora",
+        "m": "अधिकता / भरमार (Excess / Abundance)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Obstinate",
+        "m": "ज़िद्दी × Yielding / Flexible (लचीला)"
+      },
+      {
+        "w": "Opaque",
+        "m": "अपारदर्शी × Clear / Transparent (पारदर्शी)"
+      },
+      {
+        "w": "Pacify",
+        "m": "शांत करना × Provoke / Agitate (भड़काना)"
+      },
+      {
+        "w": "Paramount",
+        "m": "सर्वोच्च × Trivial / Inferior (तुच्छ)"
+      },
+      {
+        "w": "Peril",
+        "m": "खतरा × Safety / Security (सुरक्षा)"
+      },
+      {
+        "w": "Pragmatic",
+        "m": "व्यावहारिक × Idealistic (आदर्शवादी)"
+      },
+      {
+        "w": "Precarious",
+        "m": "असुरक्षित × Secure / Stable (सुरक्षित)"
+      },
+      {
+        "w": "Prudent",
+        "m": "विवेकपूर्ण × Rash / Foolish (लापरवाह)"
+      },
+      {
+        "w": "Radiant",
+        "m": "चमकीला × Dull / Gloomy (फीका)"
+      },
+      {
+        "w": "Reckless",
+        "m": "लापरवाह × Cautious / Careful (सतर्क)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Intestate",
+        "m": "बिना वसीयत के मरा हुआ (Died without a will)"
+      },
+      {
+        "w": "Itinerant",
+        "m": "भ्रमणकारी (Travels from place to place)"
+      },
+      {
+        "w": "Juxtapose",
+        "m": "पास-पास रखना (Place side by side)"
+      },
+      {
+        "w": "Lexicographer",
+        "m": "शब्दकोश लेखक (Compiles dictionaries)"
+      },
+      {
+        "w": "Loquacious",
+        "m": "बातूनी (Talks a great deal)"
+      },
+      {
+        "w": "Magnanimous",
+        "m": "विशाल हृदय वाला (Generous and forgiving)"
+      },
+      {
+        "w": "Malleable",
+        "m": "लचीला / पीटने योग्य (Easily shaped/influenced)"
+      },
+      {
+        "w": "Maverick",
+        "m": "स्वतंत्र विचारक (Unorthodox person)"
+      },
+      {
+        "w": "Memento",
+        "m": "यादगार वस्तु (Object kept as a reminder)"
+      },
+      {
+        "w": "Misnomer",
+        "m": "गलत नाम (Wrong or inaccurate name)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Don't count your chickens",
+        "m": "पहले से अनुमान न लगाओ (Don't assume success early)"
+      },
+      {
+        "w": "Draw the line",
+        "m": "सीमा तय करना (Set a limit)"
+      },
+      {
+        "w": "Eager beaver",
+        "m": "अत्यंत उत्साही व्यक्ति (Very enthusiastic worker)"
+      },
+      {
+        "w": "Eye-wash",
+        "m": "दिखावा (Deception / Pretense)"
+      },
+      {
+        "w": "Fall from grace",
+        "m": "प्रतिष्ठा खोना (Lose respect/status)"
+      },
+      {
+        "w": "Far cry from",
+        "m": "बिल्कुल अलग (Very different from)"
+      },
+      {
+        "w": "Feather one's own nest",
+        "m": "अपना उल्लू सीधा करना (Enrich oneself unfairly)"
+      },
+      {
+        "w": "Flesh and blood",
+        "m": "सगा संबंधी / मानव स्वभाव (Family / Human nature)"
+      },
+      {
+        "w": "Flog a dead horse",
+        "m": "व्यर्थ प्रयास करना (Waste effort on lost cause)"
+      },
+      {
+        "w": "French leave",
+        "m": "बिना अनुमति छुट्टी (Leave without permission)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Hang up",
+        "m": "फ़ोन काटना (End a phone call)"
+      },
+      {
+        "w": "Head for",
+        "m": "की ओर जाना (Move towards)"
+      },
+      {
+        "w": "Hear from",
+        "m": "खबर मिलना (Receive news/letter)"
+      },
+      {
+        "w": "Join in",
+        "m": "भाग लेना (Participate)"
+      },
+      {
+        "w": "Keep up",
+        "m": "बनाए रखना (Maintain pace/standard)"
+      },
+      {
+        "w": "Knock out",
+        "m": "बेहोश कर देना / हरा देना (Make unconscious / Defeat)"
+      },
+      {
+        "w": "Lay down",
+        "m": "निर्धारित करना / त्याग करना (Establish rules / Sacrifice)"
+      },
+      {
+        "w": "Look over",
+        "m": "जल्दी जाँचना (Inspect briefly)"
+      },
+      {
+        "w": "Make for",
+        "m": "की ओर बढ़ना (Move toward)"
+      },
+      {
+        "w": "Nod off",
+        "m": "ऊँघ जाना (Fall asleep lightly)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Tolerance",
+        "m": "सहनशीलता (-ance)"
+      },
+      {
+        "w": "Tournament",
+        "m": "प्रतियोगिता (o-u in tour)"
+      },
+      {
+        "w": "Transferring",
+        "m": "स्थानांतरण (Double r)"
+      },
+      {
+        "w": "Typhoon",
+        "m": "तूफ़ान (t-y-p-h-o-o-n)"
+      },
+      {
+        "w": "Ubiquitous",
+        "m": "सर्वव्यापी (u-b-i-q-u-i-t-o-u-s)"
+      },
+      {
+        "w": "Unbelievable",
+        "m": "अविश्वसनीय (i before e)"
+      },
+      {
+        "w": "Venerable",
+        "m": "आदरणीय (-able)"
+      },
+      {
+        "w": "Vicious",
+        "m": "क्रूर / दुष्ट (v-i-c-i-o-u-s)"
+      },
+      {
+        "w": "Vigilance",
+        "m": "सतर्कता (-ance)"
+      },
+      {
+        "w": "Withdrawal",
+        "m": "निकासी (w-i-t-h-d-r-a-w-a-l)"
+      }
+    ]
+  },
+  "19": {
+    "Synonyms": [
+      {
+        "w": "Pragmatic",
+        "m": "व्यावहारिक (Practical / Realistic)"
+      },
+      {
+        "w": "Profound",
+        "m": "गहरा / गंभीर (Deep / Intense)"
+      },
+      {
+        "w": "Prolific",
+        "m": "उत्पादक / उपजाऊ (Productive / Fruitful)"
+      },
+      {
+        "w": "Querulous",
+        "m": "शिकायत करने वाला (Complaining / Whining)"
+      },
+      {
+        "w": "Quixotic",
+        "m": "अव्यावहारिक आदर्शवादी (Idealistic / Unrealistic)"
+      },
+      {
+        "w": "Rancour",
+        "m": "कड़वाहट / द्वेष (Bitterness / Resentment)"
+      },
+      {
+        "w": "Rebuke",
+        "m": "फटकारना (Scold / Reprimand)"
+      },
+      {
+        "w": "Remorse",
+        "m": "पछतावा (Regret / Guilt)"
+      },
+      {
+        "w": "Resolute",
+        "m": "दृढ़ निश्चयी (Determined / Firm)"
+      },
+      {
+        "w": "Sagacious",
+        "m": "बुद्धिमान (Wise / Shrewd)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Reluctant",
+        "m": "अनिच्छुक × Eager / Willing (इच्छुक)"
+      },
+      {
+        "w": "Resilient",
+        "m": "लचीला × Fragile / Rigid (कमज़ोर)"
+      },
+      {
+        "w": "Revere",
+        "m": "आदर करना × Despise / Scorn (घृणा करना)"
+      },
+      {
+        "w": "Rigid",
+        "m": "कठोर × Flexible / Pliable (लचीला)"
+      },
+      {
+        "w": "Robust",
+        "m": "मज़बूत × Feeble / Weak (कमज़ोर)"
+      },
+      {
+        "w": "Sagacious",
+        "m": "बुद्धिमान × Foolish / Naive (मूर्ख)"
+      },
+      {
+        "w": "Scanty",
+        "m": "अल्प × Plentiful / Abundant (प्रचुर)"
+      },
+      {
+        "w": "Serene",
+        "m": "शांत × Turbulent / Agitated (अशांत)"
+      },
+      {
+        "w": "Solitary",
+        "m": "अकेला × Gregarious / Social (मिलनसार)"
+      },
+      {
+        "w": "Spurious",
+        "m": "नकली × Genuine / Authentic (असली)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Misanthropist",
+        "m": "मानवद्वेषी (Hates human race)"
+      },
+      {
+        "w": "Monologue",
+        "m": "एकल भाषण (Long speech by one person)"
+      },
+      {
+        "w": "Mortuary",
+        "m": "शवगृह (Place where dead bodies are kept)"
+      },
+      {
+        "w": "Nostalgia",
+        "m": "अतीत की याद (Sentimental longing for past)"
+      },
+      {
+        "w": "Oblivion",
+        "m": "विस्मृति (State of being forgotten)"
+      },
+      {
+        "w": "Oligarchy",
+        "m": "अल्पतंत्र (Rule by a few powerful people)"
+      },
+      {
+        "w": "Orator",
+        "m": "उत्कृष्ट वक्ता (Skillful public speaker)"
+      },
+      {
+        "w": "Pacifist",
+        "m": "शांतिवादी (Opposes war and violence)"
+      },
+      {
+        "w": "Palindrome",
+        "m": "विलोमपद (Reads same forward and backward)"
+      },
+      {
+        "w": "Parable",
+        "m": "नीतिकथा (Short story teaching a moral)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Get down to brass tacks",
+        "m": "मुख्य मुद्दे पर आना (Focus on essential facts)"
+      },
+      {
+        "w": "Go to the dogs",
+        "m": "बर्बाद हो जाना (Be ruined)"
+      },
+      {
+        "w": "Greener pastures",
+        "m": "बेहतर अवसर (Better opportunities elsewhere)"
+      },
+      {
+        "w": "Have a chip on one's shoulder",
+        "m": "नाराज़गी पालना (Hold a grudge)"
+      },
+      {
+        "w": "Head over heels",
+        "m": "पूरी तरह से / गहरे प्यार में (Completely / Deeply)"
+      },
+      {
+        "w": "Hit below the belt",
+        "m": "अन्यायपूर्ण वार करना (Fight unfairly)"
+      },
+      {
+        "w": "In a tight corner",
+        "m": "कठिन स्थिति में (In a difficult situation)"
+      },
+      {
+        "w": "In high spirits",
+        "m": "बहुत खुश और उत्साहित (Very cheerful)"
+      },
+      {
+        "w": "In leaps and bounds",
+        "m": "बहुत तेज़ी से (Rapidly)"
+      },
+      {
+        "w": "In the nick of time",
+        "m": "ठीक आखिरी समय पर (Just before it's too late)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Pay back",
+        "m": "बदला लेना / लौटाना (Repay / Take revenge)"
+      },
+      {
+        "w": "Point to",
+        "m": "संकेत करना (Indicate)"
+      },
+      {
+        "w": "Put across",
+        "m": "स्पष्ट समझाना (Communicate ideas)"
+      },
+      {
+        "w": "Put through",
+        "m": "फ़ोन कनेक्ट करना (Connect by phone)"
+      },
+      {
+        "w": "Read up on",
+        "m": "अध्ययन करना (Research by reading)"
+      },
+      {
+        "w": "Rule out",
+        "m": "खारिज करना (Exclude as impossible)"
+      },
+      {
+        "w": "Run across",
+        "m": "संयोग से मिलना (Find by chance)"
+      },
+      {
+        "w": "Run over",
+        "m": "जल्दी दोहराना / कुचलना (Review quickly / Hit)"
+      },
+      {
+        "w": "Set back",
+        "m": "पीछे धकेलना (Delay progress)"
+      },
+      {
+        "w": "Stand up for",
+        "m": "समर्थन करना (Defend someone/belief)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Abbreviate",
+        "m": "संक्षिप्त करना (Double b)"
+      },
+      {
+        "w": "Accessible",
+        "m": "सुलभ (Double c, Double s, -ible)"
+      },
+      {
+        "w": "Accumulate",
+        "m": "इकट्ठा करना (Double c, Single m)"
+      },
+      {
+        "w": "Acknowledgment",
+        "m": "स्वीकृति (a-c-k-n-o-w-l-e-d-g-m-e-n-t)"
+      },
+      {
+        "w": "Adolescence",
+        "m": "किशोरावस्था (s-c in middle)"
+      },
+      {
+        "w": "Affiliation",
+        "m": "संबद्धता (Double f)"
+      },
+      {
+        "w": "Aggression",
+        "m": "आक्रामकता (Double g, Double s)"
+      },
+      {
+        "w": "Allegiance",
+        "m": "निष्ठा (Double l, i before e)"
+      },
+      {
+        "w": "Annihilate",
+        "m": "नष्ट करना (Double n, silent h)"
+      },
+      {
+        "w": "Anonymous",
+        "m": "गुमनाम (a-n-o-n-y-m-o-u-s)"
+      }
+    ]
+  },
+  "20": {
+    "Synonyms": [
+      {
+        "w": "Salient",
+        "m": "प्रमुख / मुख्य (Prominent / Important)"
+      },
+      {
+        "w": "Skeptical",
+        "m": "संदिग्ध / शक्की (Doubtful / Questioning)"
+      },
+      {
+        "w": "Stagnant",
+        "m": "स्थिर / रुका हुआ (Motionless / Inactive)"
+      },
+      {
+        "w": "Succinct",
+        "m": "संक्षिप्त और स्पष्ट (Concise / Brief)"
+      },
+      {
+        "w": "Superfluous",
+        "m": "अनावश्यक / अतिरिक्त (Excessive / Unnecessary)"
+      },
+      {
+        "w": "Taciturn",
+        "m": "अल्पभाषी / मौन (Silent / Reserved)"
+      },
+      {
+        "w": "Tangible",
+        "m": "ठोस / स्पष्ट (Real / Touching)"
+      },
+      {
+        "w": "Turbulent",
+        "m": "अशांत / उग्र (Stormy / Unstable)"
+      },
+      {
+        "w": "Ubiquitous",
+        "m": "सर्वव्यापी (Present everywhere)"
+      },
+      {
+        "w": "Venerate",
+        "m": "गहरा सम्मान करना (Respect deeply / Revere)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Stern",
+        "m": "कठोर × Lenient / Mild (नरम)"
+      },
+      {
+        "w": "Succinct",
+        "m": "संक्षिप्त × Verbose / Wordy (विस्तृत)"
+      },
+      {
+        "w": "Superfluous",
+        "m": "अनावश्यक × Necessary / Essential (आवश्यक)"
+      },
+      {
+        "w": "Taciturn",
+        "m": "अल्पभाषी × Loquacious / Talkative (बातूनी)"
+      },
+      {
+        "w": "Tangible",
+        "m": "ठोस × Intangible / Abstract (अमूर्त)"
+      },
+      {
+        "w": "Tenacious",
+        "m": "दृढ़ × Weak / Yielding (कमज़ोर)"
+      },
+      {
+        "w": "Tranquil",
+        "m": "शांत × Agitated / Noisy (अशांत)"
+      },
+      {
+        "w": "Transient",
+        "m": "अस्थायी × Permanent / Enduring (स्थायी)"
+      },
+      {
+        "w": "Turbulent",
+        "m": "अशांत × Calm / Peaceful (शांत)"
+      },
+      {
+        "w": "Vigilant",
+        "m": "सतर्क × Negligent / Careless (लापरवाह)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Patricide",
+        "m": "पितृहत्या (Killing of one's father)"
+      },
+      {
+        "w": "Matricide",
+        "m": "मातृहत्या (Killing of one's mother)"
+      },
+      {
+        "w": "Fratricide",
+        "m": "भ्रातृहत्या (Killing of one's brother)"
+      },
+      {
+        "w": "Homicide",
+        "m": "मानव हत्या (Killing of a human being)"
+      },
+      {
+        "w": "Genocide",
+        "m": "नरसंहार (Mass killing of a race/group)"
+      },
+      {
+        "w": "Regicide",
+        "m": "राजहत्या (Killing of a king)"
+      },
+      {
+        "w": "Perennial",
+        "m": "सदाबहार / बारहमासी (Lasting throughout the year)"
+      },
+      {
+        "w": "Pseudonym",
+        "m": "उपनाम (Pen name used by an author)"
+      },
+      {
+        "w": "Pugnacious",
+        "m": "झगड़ालू (Eager to fight/argue)"
+      },
+      {
+        "w": "Quorum",
+        "m": "गणपूर्ति (Minimum members needed for meeting)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Keep one's fingers crossed",
+        "m": "अच्छे की उम्मीद करना (Hope for good luck)"
+      },
+      {
+        "w": "Kick the bucket",
+        "m": "मर जाना (Die - informal)"
+      },
+      {
+        "w": "Know the ropes",
+        "m": "काम की बारीकी जानना (Know how things work)"
+      },
+      {
+        "w": "Last straw",
+        "m": "सहनशीलता की अंतिम सीमा (Final problem causing collapse)"
+      },
+      {
+        "w": "Leave in the lurch",
+        "m": "मझधार में छोड़ना (Abandon in trouble)"
+      },
+      {
+        "w": "Let sleeping dogs lie",
+        "m": "गड़े मुर्दे न उखाड़ना (Leave old issues alone)"
+      },
+      {
+        "w": "Lock, stock and barrel",
+        "m": "पूरी तरह से (Completely / Everything)"
+      },
+      {
+        "w": "Look down one's nose",
+        "m": "हेय दृष्टि से देखना (Consider inferior)"
+      },
+      {
+        "w": "Lose heart",
+        "m": "हिम्मत हारना (Become discouraged)"
+      },
+      {
+        "w": "Make a mountain out of a molehill",
+        "m": "राई का पहाड़ बनाना (Exaggerate minor issue)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Stick to",
+        "m": "अड़े रहना (Continue without changing)"
+      },
+      {
+        "w": "Sum up",
+        "m": "सारांश देना (Summarize)"
+      },
+      {
+        "w": "Take apart",
+        "m": "पुर्जे अलग करना (Dismantle)"
+      },
+      {
+        "w": "Talk back",
+        "m": "पलटकर जवाब देना (Reply rudely)"
+      },
+      {
+        "w": "Tear down",
+        "m": "ध्वस्त करना (Demolish a building)"
+      },
+      {
+        "w": "Tell off",
+        "m": "डाँटना (Scold)"
+      },
+      {
+        "w": "Think up",
+        "m": "ईजाद करना / सोचना (Invent an idea)"
+      },
+      {
+        "w": "Throw up",
+        "m": "उल्टी करना (Vomit)"
+      },
+      {
+        "w": "Turn around",
+        "m": "स्थिति सुधारना / मुड़ना (Improve / Rotate)"
+      },
+      {
+        "w": "Zoned out",
+        "m": "ध्यान भटकना (Lose concentration)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Appreciation",
+        "m": "प्रशंसा (Double p)"
+      },
+      {
+        "w": "Approximate",
+        "m": "लगभग (Double p)"
+      },
+      {
+        "w": "Archaeology",
+        "m": "पुरातत्व (a-e before o)"
+      },
+      {
+        "w": "Assassination",
+        "m": "हत्या (Double s, Double s)"
+      },
+      {
+        "w": "Auxiliary",
+        "m": "सहायक (a-u-x-i-l-i-a-r-y)"
+      },
+      {
+        "w": "Balloon",
+        "m": "गुब्बारा (Double l, Double o)"
+      },
+      {
+        "w": "Boulevard",
+        "m": "चौड़ी सड़क (b-o-u-l-e-v-a-r-d)"
+      },
+      {
+        "w": "Cappuccino",
+        "m": "कॉफ़ी प्रकार (Double p, Double c)"
+      },
+      {
+        "w": "Catastrophe",
+        "m": "महाआपदा (c-a-t-a-s-t-r-o-p-h-e)"
+      },
+      {
+        "w": "Champagne",
+        "m": "शैम्पेन (g before n)"
+      }
+    ]
+  },
+  "21": {
+    "Synonyms": [
+      {
+        "w": "Acrimonious",
+        "m": "कटु / तीखा (Bitter / Caustic)"
+      },
+      {
+        "w": "Adamant",
+        "m": "अटल / ज़िद्दी (Stubborn / Unyielding)"
+      },
+      {
+        "w": "Alacrity",
+        "m": "तत्परता / उत्साह (Eagerness / Readiness)"
+      },
+      {
+        "w": "Auspicious",
+        "m": "शुभ (Favorable / Propitious)"
+      },
+      {
+        "w": "Bellicose",
+        "m": "युद्धप्रिय / लड़ाकू (Warlike / Aggressive)"
+      },
+      {
+        "w": "Cacophony",
+        "m": "कर्कश ध्वनि (Harsh noise / Discord)"
+      },
+      {
+        "w": "Cajole",
+        "m": "मीठी बातों से मनाना (Coax / Flatter)"
+      },
+      {
+        "w": "Circumspect",
+        "m": "सावधान / सतर्क (Cautious / Wary)"
+      },
+      {
+        "w": "Clandestine",
+        "m": "गुप्त (Secret / Covert)"
+      },
+      {
+        "w": "Cogent",
+        "m": "प्रभावशाली / तर्कसंगत (Convincing / Logical)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Abate",
+        "m": "कम होना × Intensify / Escalate (बढ़ना)"
+      },
+      {
+        "w": "Abridge",
+        "m": "संक्षिप्त करना × Expand / Lengthen (विस्तार करना)"
+      },
+      {
+        "w": "Acquit",
+        "m": "बरी करना × Convict / Condemn (दोषी ठहराना)"
+      },
+      {
+        "w": "Affluence",
+        "m": "समृद्धि × Poverty / Destitution (गरीबी)"
+      },
+      {
+        "w": "Aggravate",
+        "m": "भड़काना / बिगाड़ना × Alleviate / Pacify (शांत करना)"
+      },
+      {
+        "w": "Allure",
+        "m": "लुभाना × Repel / Deter (दूर हटाना)"
+      },
+      {
+        "w": "Ambiguous",
+        "m": "अस्पष्ट × Explicit / Lucid (स्पष्ट)"
+      },
+      {
+        "w": "Amicable",
+        "m": "मित्रवत × Hostile / Acrimonious (शत्रुतापूर्ण)"
+      },
+      {
+        "w": "Animosity",
+        "m": "शत्रुता × Amity / Goodwill (सद्भाव)"
+      },
+      {
+        "w": "Apparent",
+        "m": "स्पष्ट × Hidden / Obscure (छिपा हुआ)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Recluse",
+        "m": "एकांतवासी (Lives alone, avoids society)"
+      },
+      {
+        "w": "Red tape",
+        "m": "लालफीताशाही (Excessive official rules/delay)"
+      },
+      {
+        "w": "Reticent",
+        "m": "मितभाषी (Reserved / Speaks very little)"
+      },
+      {
+        "w": "Retrospect",
+        "m": "अतीत का अवलोकन (Review of past events)"
+      },
+      {
+        "w": "Sanctuary",
+        "m": "अभयारण्य / शरणस्थल (Place of safety/refuge)"
+      },
+      {
+        "w": "Sceptic",
+        "m": "संशयवादी (Doubts accepted beliefs)"
+      },
+      {
+        "w": "Silhouette",
+        "m": "छायाकृति (Dark outline against light)"
+      },
+      {
+        "w": "Solace",
+        "m": "सांत्वना (Comfort in sorrow)"
+      },
+      {
+        "w": "Souvenir",
+        "m": "स्मृति चिह्न (Object reminding of a place)"
+      },
+      {
+        "w": "Subjugate",
+        "m": "अधीन करना (Bring under control)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Make hay while the sun shines",
+        "m": "मौके का फायदा उठाना (Use an opportunity well)"
+      },
+      {
+        "w": "Miss the boat",
+        "m": "मौका गँवा देना (Miss an opportunity)"
+      },
+      {
+        "w": "No love lost",
+        "m": "आपसी दुश्मनी (Mutual dislike)"
+      },
+      {
+        "w": "On tenterhooks",
+        "m": "बेसब्री / चिंता में (In anxious suspense)"
+      },
+      {
+        "w": "Out of the frying pan into the fire",
+        "m": "एक मुसीबत से दूसरी में (From bad to worse)"
+      },
+      {
+        "w": "Play second fiddle",
+        "m": "गौण भूमिका निभाना (Take a subordinate role)"
+      },
+      {
+        "w": "Poke one's nose into",
+        "m": "दखल देना (Interfere in others' matters)"
+      },
+      {
+        "w": "Put one's foot down",
+        "m": "सख्ती से मना करना (Take a firm stand)"
+      },
+      {
+        "w": "Rest on one's laurels",
+        "m": "पुरानी सफलता पर रुक जाना (Be satisfied with past glory)"
+      },
+      {
+        "w": "Rub salt in the wound",
+        "m": "जले पर नमक छिड़कना (Make a bad situation worse)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Bear down on",
+        "m": "दबाव डालना / तेज़ी से बढ़ना (Press heavily / Approach)"
+      },
+      {
+        "w": "Break in on",
+        "m": "बात काटना (Interrupt a conversation)"
+      },
+      {
+        "w": "Bring round",
+        "m": "होश में लाना / मनाना (Revive / Persuade)"
+      },
+      {
+        "w": "Call at",
+        "m": "किसी जगह पर रुकना (Visit a place briefly)"
+      },
+      {
+        "w": "Care for",
+        "m": "पसंद करना / देखभाल करना (Like / Look after)"
+      },
+      {
+        "w": "Clear out",
+        "m": "खाली करना (Empty / Leave quickly)"
+      },
+      {
+        "w": "Come down with",
+        "m": "बीमार पड़ जाना (Become ill with)"
+      },
+      {
+        "w": "Come round",
+        "m": "होश में आना / सहमत होना (Regain consciousness / Agree)"
+      },
+      {
+        "w": "Cry down",
+        "m": "निंदा करना (Criticize / Belittle)"
+      },
+      {
+        "w": "Cut in",
+        "m": "बीच में बोल पड़ना (Interrupt)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Chauffeur",
+        "m": "कार चालक (c-h-a-u-f-f-e-u-r)"
+      },
+      {
+        "w": "Chronological",
+        "m": "कालानुक्रमिक (h after c)"
+      },
+      {
+        "w": "Claustrophobia",
+        "m": "बंद जगह का डर (-phobia)"
+      },
+      {
+        "w": "Collateral",
+        "m": "संपार्श्विक / गिरवी (Double l)"
+      },
+      {
+        "w": "Commemorate",
+        "m": "स्मरणोत्सव मनाना (Double m, Single m)"
+      },
+      {
+        "w": "Commission",
+        "m": "आयोग / कमीशन (Double m, Double s)"
+      },
+      {
+        "w": "Connoisseur",
+        "m": "पारखी (Double n, Double s)"
+      },
+      {
+        "w": "Consensus",
+        "m": "आम सहमति (c-o-n-s-e-n-s-u-s)"
+      },
+      {
+        "w": "Corroborate",
+        "m": "पुष्टि करना (Double r)"
+      },
+      {
+        "w": "Curiosity",
+        "m": "जिज्ञासा (No 'u' after 'o')"
+      }
+    ]
+  },
+  "22": {
+    "Synonyms": [
+      {
+        "w": "Copious",
+        "m": "प्रचुर / भरपूर (Abundant / Plentiful)"
+      },
+      {
+        "w": "Corroborate",
+        "m": "पुष्टि करना (Confirm / Verify)"
+      },
+      {
+        "w": "Dearth",
+        "m": "अकाल / कमी (Scarcity / Famine)"
+      },
+      {
+        "w": "Decrepit",
+        "m": "जर्जर / बूढ़ा (Worn out / Feeble)"
+      },
+      {
+        "w": "Deference",
+        "m": "आदर / सम्मान (Respect / Esteem)"
+      },
+      {
+        "w": "Deteriorate",
+        "m": "बिगड़ना (Worsen / Decline)"
+      },
+      {
+        "w": "Didactic",
+        "m": "शिक्षाप्रद (Instructive / Educational)"
+      },
+      {
+        "w": "Disparage",
+        "m": "नीचा दिखाना (Belittle / Criticize)"
+      },
+      {
+        "w": "Ecstatic",
+        "m": "अति आनंदित (Overjoyed / Thrilled)"
+      },
+      {
+        "w": "Effervescent",
+        "m": "उत्साही / बुलबुलेदार (Lively / Bubbly)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Arduous",
+        "m": "कठिन × Effortless / Easy (आसान)"
+      },
+      {
+        "w": "Audacious",
+        "m": "साहसी × Timid / Cowardly (डरपोक)"
+      },
+      {
+        "w": "Austere",
+        "m": "कठोर × Lenient / Indulgent (उदार)"
+      },
+      {
+        "w": "Barbarous",
+        "m": "बर्बर × Civilized / Cultured (सभ्य)"
+      },
+      {
+        "w": "Belligerent",
+        "m": "लड़ाकू × Peaceful / Pacifist (शांतिप्रिय)"
+      },
+      {
+        "w": "Blatant",
+        "m": "स्पष्ट / खुल्ला × Subtle / Hidden (सूक्ष्म)"
+      },
+      {
+        "w": "Brittle",
+        "m": "भंगुर × Tough / Durable (टिकाऊ)"
+      },
+      {
+        "w": "Calamity",
+        "m": "आपदा × Blessing / Fortune (वरदान)"
+      },
+      {
+        "w": "Callous",
+        "m": "निष्ठुर × Compassionate / Kind (दयालु)"
+      },
+      {
+        "w": "Capricious",
+        "m": "मनमौजी × Steady / Consistent (स्थिर)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Superannuated",
+        "m": "सेवानिवृत्त (Retired due to old age)"
+      },
+      {
+        "w": "Surreptitious",
+        "m": "गुप्त / छिपा हुआ (Done secretly)"
+      },
+      {
+        "w": "Swarm",
+        "m": "झुंड (Large group of insects)"
+      },
+      {
+        "w": "Sycophant",
+        "m": "चापलूस (Flatterer for personal gain)"
+      },
+      {
+        "w": "Tautology",
+        "m": "पुनरुक्ति (Unnecessary repetition)"
+      },
+      {
+        "w": "Tenacious",
+        "m": "दृढ़ निश्चयी (Holds firmly / Persistent)"
+      },
+      {
+        "w": "Theocracy",
+        "m": "धर्मतंत्र (Government by religious leaders)"
+      },
+      {
+        "w": "Topography",
+        "m": "स्थलाकृति (Physical features of land)"
+      },
+      {
+        "w": "Truant",
+        "m": "बिना बताए अनुपस्थित (Student skipping school)"
+      },
+      {
+        "w": "Uxorious",
+        "m": "पत्नी-प्रेमी (Excessively fond of one's wife)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Run out of steam",
+        "m": "ऊर्जा खो देना (Lose energy/enthusiasm)"
+      },
+      {
+        "w": "Save for a rainy day",
+        "m": "मुसीबत के लिए बचाना (Save for future need)"
+      },
+      {
+        "w": "Scot-free",
+        "m": "बिना सज़ा के बच निकलना (Escape unpunished)"
+      },
+      {
+        "w": "Sell like hot cakes",
+        "m": "हाथों-हाथ बिकना (Sell very quickly)"
+      },
+      {
+        "w": "Shoot from the hip",
+        "m": "बिना सोचे बोल देना (React hastily)"
+      },
+      {
+        "w": "Sinking ship",
+        "m": "डूबता हुआ उपक्रम (Failing organization)"
+      },
+      {
+        "w": "Square meal",
+        "m": "भरपेट भोजन (Full, satisfying meal)"
+      },
+      {
+        "w": "Steal someone's thunder",
+        "m": "श्रेय छीन लेना (Take credit for another's idea)"
+      },
+      {
+        "w": "Stick to one's guns",
+        "m": "अपनी बात पर अड़े रहना (Hold firm to beliefs)"
+      },
+      {
+        "w": "Take exception to",
+        "m": "आपत्ति जताना (Object strongly)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Dash off",
+        "m": "जल्दी में लिखना/जाना (Write/leave hurriedly)"
+      },
+      {
+        "w": "Dispose of",
+        "m": "छुटकारा पाना / बेचना (Get rid of / Sell)"
+      },
+      {
+        "w": "Do without",
+        "m": "के बिना काम चलाना (Manage without)"
+      },
+      {
+        "w": "Draw back",
+        "m": "पीछे हटना (Retreat / Withdraw)"
+      },
+      {
+        "w": "Drop off",
+        "m": "सो जाना / उतार देना (Fall asleep / Deliver)"
+      },
+      {
+        "w": "Eat into",
+        "m": "धीरे-धीरे नष्ट करना (Use up / Erode)"
+      },
+      {
+        "w": "Face up to",
+        "m": "सामना करना (Accept and confront)"
+      },
+      {
+        "w": "Fall in with",
+        "m": "सहमत होना (Agree to a plan)"
+      },
+      {
+        "w": "Fill in for",
+        "m": "बदले में काम करना (Substitute for)"
+      },
+      {
+        "w": "Frown upon",
+        "m": "नापसंद करना (Disapprove of)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Deceive",
+        "m": "धोखा देना (e before i after c)"
+      },
+      {
+        "w": "Delinquent",
+        "m": "अपराधी / लापरवाह (-quent)"
+      },
+      {
+        "w": "Desiccate",
+        "m": "सुखाना (Single s, Double c)"
+      },
+      {
+        "w": "Deterioration",
+        "m": "गिरावट (d-e-t-e-r-i-o-r-a-t-i-o-n)"
+      },
+      {
+        "w": "Diarrhoea",
+        "m": "दस्त (Double r, -hoea)"
+      },
+      {
+        "w": "Discrepancy",
+        "m": "विसंगति (-ancy)"
+      },
+      {
+        "w": "Effervescent",
+        "m": "उत्साही (Double f, -scent)"
+      },
+      {
+        "w": "Embezzlement",
+        "m": "गबन (Double z)"
+      },
+      {
+        "w": "Encyclopedia",
+        "m": "विश्वकोश (e-n-c-y-c-l-o-p-e-d-i-a)"
+      },
+      {
+        "w": "Equilibrium",
+        "m": "संतुलन (e-q-u-i-l-i-b-r-i-u-m)"
+      }
+    ]
+  },
+  "23": {
+    "Synonyms": [
+      {
+        "w": "Elicit",
+        "m": "निकालना / प्राप्त करना (Draw out / Evoke)"
+      },
+      {
+        "w": "Embellish",
+        "m": "सजाना (Decorate / Adorn)"
+      },
+      {
+        "w": "Enervate",
+        "m": "कमज़ोर करना (Weaken / Exhaust)"
+      },
+      {
+        "w": "Enigma",
+        "m": "पहेली / रहस्य (Puzzle / Mystery)"
+      },
+      {
+        "w": "Epitome",
+        "m": "आदर्श उदाहरण (Perfect example / Embodiment)"
+      },
+      {
+        "w": "Erudite",
+        "m": "विद्वान (Scholarly / Learned)"
+      },
+      {
+        "w": "Exonerate",
+        "m": "दोषमुक्त करना (Absolve / Acquit)"
+      },
+      {
+        "w": "Fallacy",
+        "m": "भ्रम / गलत धारणा (Misconception / Myth)"
+      },
+      {
+        "w": "Fickle",
+        "m": "चंचल / अस्थिर (Changeable / Unstable)"
+      },
+      {
+        "w": "Furtive",
+        "m": "गुप्त / चुराया हुआ (Secretive / Stealthy)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Censure",
+        "m": "निंदा करना × Commend / Praise (प्रशंसा करना)"
+      },
+      {
+        "w": "Chaos",
+        "m": "अराजकता × Order / Harmony (व्यवस्था)"
+      },
+      {
+        "w": "Chaste",
+        "m": "पवित्र × Impure / Corrupt (अपवित्र)"
+      },
+      {
+        "w": "Clemency",
+        "m": "दया / क्षमा × Cruelty / Harshness (क्रूरता)"
+      },
+      {
+        "w": "Coarse",
+        "m": "खुरदरा × Smooth / Refined (चिकना / शिष्ट)"
+      },
+      {
+        "w": "Compassionate",
+        "m": "दयालु × Cruel / Callous (निर्दयी)"
+      },
+      {
+        "w": "Conciliate",
+        "m": "शांत करना × Antagonize / Provoke (भड़काना)"
+      },
+      {
+        "w": "Confident",
+        "m": "आत्मविश्वासी × Diffident / Shy (संकोची)"
+      },
+      {
+        "w": "Copious",
+        "m": "प्रचुर × Scarce / Meagre (अल्प)"
+      },
+      {
+        "w": "Cordial",
+        "m": "सौहार्दपूर्ण × Hostile / Cold (शत्रुतापूर्ण)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Vagabond",
+        "m": "आवारा (Wanders without a home)"
+      },
+      {
+        "w": "Verbatim",
+        "m": "शब्दशः (In exact same words)"
+      },
+      {
+        "w": "Virtuoso",
+        "m": "कला-निपुण (Highly skilled musician/artist)"
+      },
+      {
+        "w": "Volatile",
+        "m": "अस्थिर / वाष्पशील (Evaporates/changes easily)"
+      },
+      {
+        "w": "Wan",
+        "m": "पीला / मुरझाया हुआ (Pale and weak-looking)"
+      },
+      {
+        "w": "Wreath",
+        "m": "पुष्पचक्र (Ring of flowers for tributes)"
+      },
+      {
+        "w": "Zephyr",
+        "m": "मृदु हवा (Gentle, mild breeze)"
+      },
+      {
+        "w": "Aesthetic",
+        "m": "सौंदर्य संबंधी (Concerned with beauty)"
+      },
+      {
+        "w": "Agnostic",
+        "m": "अज्ञेयवादी (Doubts whether God exists)"
+      },
+      {
+        "w": "Apostate",
+        "m": "धर्मत्यागी (Abandons religious belief)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Talk shop",
+        "m": "काम की ही बात करना (Discuss work socially)"
+      },
+      {
+        "w": "The icing on the cake",
+        "m": "सोने पर सुहागा (Extra benefit)"
+      },
+      {
+        "w": "Thick as thieves",
+        "m": "बहुत गहरे दोस्त (Very close friends)"
+      },
+      {
+        "w": "Throw cold water on",
+        "m": "उत्साह ठंडा करना (Discourage a plan)"
+      },
+      {
+        "w": "Tie the knot",
+        "m": "शादी करना (Get married)"
+      },
+      {
+        "w": "Time is money",
+        "m": "समय कीमती है (Time is valuable)"
+      },
+      {
+        "w": "To eat one's words",
+        "m": "अपने शब्द वापस लेना (Admit one was wrong)"
+      },
+      {
+        "w": "Turn a blind eye",
+        "m": "अनदेखा करना (Ignore intentionally)"
+      },
+      {
+        "w": "Two peas in a pod",
+        "m": "बिल्कुल एक जैसे (Very similar)"
+      },
+      {
+        "w": "Under a cloud",
+        "m": "संदेह के घेरे में (Under suspicion)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Get across",
+        "m": "बात समझा पाना (Communicate clearly)"
+      },
+      {
+        "w": "Get around to",
+        "m": "आखिरकार समय निकालना (Find time to do)"
+      },
+      {
+        "w": "Get down to",
+        "m": "गंभीरता से शुरू करना (Begin seriously)"
+      },
+      {
+        "w": "Give out",
+        "m": "बाँटना / समाप्त होना (Distribute / Run out)"
+      },
+      {
+        "w": "Go along with",
+        "m": "सहमत होना (Agree with)"
+      },
+      {
+        "w": "Go in for",
+        "m": "रुचि लेना / भाग लेना (Enter competition / Like)"
+      },
+      {
+        "w": "Hand down",
+        "m": "पीढ़ी दर पीढ़ी सौंपना (Pass to next generation)"
+      },
+      {
+        "w": "Hold off",
+        "m": "रोके रखना / टालना (Delay / Keep away)"
+      },
+      {
+        "w": "Iron out",
+        "m": "समस्याएँ सुलझाना (Resolve differences)"
+      },
+      {
+        "w": "Keep at",
+        "m": "लगे रहना (Continue persistently)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Extravagant",
+        "m": "फिजूलखर्च (-ant)"
+      },
+      {
+        "w": "Fascinating",
+        "m": "आकर्षक (s-c after a)"
+      },
+      {
+        "w": "Fiery",
+        "m": "उग्र / ज्वलंत (i before e)"
+      },
+      {
+        "w": "Flabbergasted",
+        "m": "स्तब्ध (Double b)"
+      },
+      {
+        "w": "Forfeit",
+        "m": "ज़ब्त होना (e before i)"
+      },
+      {
+        "w": "Fulfillment",
+        "m": "पूर्ति (US: fulfillment / UK: fulfilment)"
+      },
+      {
+        "w": "Gargantuan",
+        "m": "विशालकाय (g-a-r-g-a-n-t-u-a-n)"
+      },
+      {
+        "w": "Glamorous",
+        "m": "आकर्षक (No 'u' after 'm')"
+      },
+      {
+        "w": "Gubernatorial",
+        "m": "राज्यपाल संबंधी (g-u-b-e-r-n-a-t-o-r-i-a-l)"
+      },
+      {
+        "w": "Hallucination",
+        "m": "मतिभ्रम (Double l)"
+      }
+    ]
+  },
+  "24": {
+    "Synonyms": [
+      {
+        "w": "Galvanize",
+        "m": "प्रेरित करना (Stimulate / Shock into action)"
+      },
+      {
+        "w": "Guile",
+        "m": "छल / धूर्तता (Cunning / Deceit)"
+      },
+      {
+        "w": "Hackneyed",
+        "m": "घिसा-पिटा (Overused / Trite)"
+      },
+      {
+        "w": "Harangue",
+        "m": "तीव्र / लंबा भाषण (Tirade / Lecture)"
+      },
+      {
+        "w": "Hedonist",
+        "m": "सुखवादी (Pleasure-seeker)"
+      },
+      {
+        "w": "Iconic",
+        "m": "प्रतीकात्मक / प्रसिद्ध (Famous / Symbolic)"
+      },
+      {
+        "w": "Immaculate",
+        "m": "निष्कलंक / स्वच्छ (Spotless / Pure)"
+      },
+      {
+        "w": "Impasse",
+        "m": "गतिरोध (Deadlock / Stalemate)"
+      },
+      {
+        "w": "Implacable",
+        "m": "जिसे शांत न किया जा सके (Relentless / Unappeasable)"
+      },
+      {
+        "w": "Inane",
+        "m": "मूर्खतापूर्ण / निरर्थक (Silly / Senseless)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Cryptic",
+        "m": "रहस्यमय × Clear / Plain (स्पष्ट)"
+      },
+      {
+        "w": "Culpable",
+        "m": "दोषी × Innocent / Blameless (निर्दोष)"
+      },
+      {
+        "w": "Cynical",
+        "m": "निंदक × Optimistic / Trusting (आशावादी)"
+      },
+      {
+        "w": "Debilitate",
+        "m": "कमज़ोर करना × Strengthen / Fortify (मज़बूत करना)"
+      },
+      {
+        "w": "Defiant",
+        "m": "विद्रोही × Obedient / Submissive (आज्ञाकारी)"
+      },
+      {
+        "w": "Dexterous",
+        "m": "निपुण × Clumsy / Awkward (अनाड़ी)"
+      },
+      {
+        "w": "Dismal",
+        "m": "निराशाजनक × Bright / Cheerful (उत्साहजनक)"
+      },
+      {
+        "w": "Dwindle",
+        "m": "घटना × Increase / Grow (बढ़ना)"
+      },
+      {
+        "w": "Eccentric",
+        "m": "सनकी × Normal / Conventional (सामान्य)"
+      },
+      {
+        "w": "Eminent",
+        "m": "प्रसिद्ध × Obscure / Unknown (अज्ञात)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Arbitrator",
+        "m": "मध्यस्थ (Settles disputes neutrally)"
+      },
+      {
+        "w": "Ascetic",
+        "m": "तपस्वी / संन्यासी (Practices severe self-discipline)"
+      },
+      {
+        "w": "Bigot",
+        "m": "कट्टर व्यक्ति (Intolerant of other views)"
+      },
+      {
+        "w": "Bizarre",
+        "m": "विचित्र (Very strange or unusual)"
+      },
+      {
+        "w": "Cemetery",
+        "m": "कब्रिस्तान (Burial ground)"
+      },
+      {
+        "w": "Chronology",
+        "m": "कालक्रम (Events arranged in time order)"
+      },
+      {
+        "w": "Coquette",
+        "m": "मोहिनी / नखरेबाज़ (Flirtatious woman)"
+      },
+      {
+        "w": "Crucible",
+        "m": "अग्निपरीक्षा / मूषा (Severe test or melting pot)"
+      },
+      {
+        "w": "Dilettante",
+        "m": "शौकिया कलाप्रेमी (Dabbles in art casually)"
+      },
+      {
+        "w": "Egalitarian",
+        "m": "समतावादी (Believes in equal rights)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Up in the air",
+        "m": "अनिश्चित (Uncertain / Undecided)"
+      },
+      {
+        "w": "Variety is the spice of life",
+        "m": "विविधता जीवन का मज़ा है (Change makes life fun)"
+      },
+      {
+        "w": "Weather the storm",
+        "m": "मुसीबत झेलकर निकलना (Survive a crisis)"
+      },
+      {
+        "w": "When pigs fly",
+        "m": "कभी नहीं (Never / Impossible)"
+      },
+      {
+        "w": "Whole nine yards",
+        "m": "पूरा का पूरा (Everything possible)"
+      },
+      {
+        "w": "You can't judge a book by its cover",
+        "m": "बाहरी रूप से अंदाज़ा न लगाओ (Looks deceive)"
+      },
+      {
+        "w": "A blessing in disguise",
+        "m": "छुपा हुआ वरदान (Good outcome from bad event)"
+      },
+      {
+        "w": "A dime a dozen",
+        "m": "कौड़ी के भाव / बहुत आम (Very common)"
+      },
+      {
+        "w": "A fool and his money",
+        "m": "मूर्ख पैसा गँवाता है (Careless people lose money)"
+      },
+      {
+        "w": "Actions speak louder than words",
+        "m": "करनी कथनी से बड़ी (Deeds matter more)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Lay out",
+        "m": "फैलाना / योजना बनाना (Arrange / Spend money)"
+      },
+      {
+        "w": "Let on",
+        "m": "राज़ प्रकट करना (Reveal a secret)"
+      },
+      {
+        "w": "Live down",
+        "m": "शर्मनाक बात भुला देना (Overcome embarrassment)"
+      },
+      {
+        "w": "Look in on",
+        "m": "थोड़ी देर को मिलना (Visit briefly to check)"
+      },
+      {
+        "w": "Make away with",
+        "m": "चुराकर भागना (Steal and escape)"
+      },
+      {
+        "w": "Meet with",
+        "m": "अनुभव करना / सामना करना (Experience / Encounter)"
+      },
+      {
+        "w": "Pan out",
+        "m": "परिणाम निकलना (Turn out / Succeed)"
+      },
+      {
+        "w": "Play down",
+        "m": "महत्व कम दिखाना (De-emphasize)"
+      },
+      {
+        "w": "Pull back",
+        "m": "पीछे हटना (Withdraw / Retreat)"
+      },
+      {
+        "w": "Put across",
+        "m": "प्रभावी ढंग से कहना (Convey clearly)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Hypocrisy",
+        "m": "पाखंड (-crisy)"
+      },
+      {
+        "w": "Impecunious",
+        "m": "निर्धन (i-m-p-e-c-u-n-i-o-u-s)"
+      },
+      {
+        "w": "Incessant",
+        "m": "निरंतर (-ant)"
+      },
+      {
+        "w": "Indispensable",
+        "m": "अनिवार्य (-able, not -ible)"
+      },
+      {
+        "w": "Infallible",
+        "m": "अचूक (-ible)"
+      },
+      {
+        "w": "Insurmountable",
+        "m": "अजेय / कठिन (i-n-s-u-r-m-o-u-n-t-a-b-l-e)"
+      },
+      {
+        "w": "Intermittent",
+        "m": "रुक-रुक कर होने वाला (Double t)"
+      },
+      {
+        "w": "Juxtaposition",
+        "m": "सामीप्य (j-u-x-t-a-p-o-s-i-t-i-o-n)"
+      },
+      {
+        "w": "Laboratory",
+        "m": "प्रयोगशाला (l-a-b-o-r-a-t-o-r-y)"
+      },
+      {
+        "w": "Legitimate",
+        "m": "वैध (l-e-g-i-t-i-m-a-t-e)"
+      }
+    ]
+  },
+  "25": {
+    "Synonyms": [
+      {
+        "w": "Indigenous",
+        "m": "स्वदेशी (Native / Local)"
+      },
+      {
+        "w": "Insidious",
+        "m": "कपटी / गुप्त हानिकारक (Treacherous / Subtle harm)"
+      },
+      {
+        "w": "Insipid",
+        "m": "फीका / नीरस (Tasteless / Boring)"
+      },
+      {
+        "w": "Intractable",
+        "m": "अड़ियल / कठिन (Unmanageable / Stubborn)"
+      },
+      {
+        "w": "Laconic",
+        "m": "संक्षिप्त भाषी (Brief / Concise)"
+      },
+      {
+        "w": "Lassitude",
+        "m": "थकावट / सुस्ती (Fatigue / Weariness)"
+      },
+      {
+        "w": "Luminous",
+        "m": "चमकीला (Shining / Bright)"
+      },
+      {
+        "w": "Malign",
+        "m": "बदनाम करना (Defame / Slander)"
+      },
+      {
+        "w": "Mellifluous",
+        "m": "मधुर (Sweet-sounding / Melodious)"
+      },
+      {
+        "w": "Myriad",
+        "m": "असंख्य (Countless / Numerous)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Enervate",
+        "m": "कमज़ोर करना × Energize / Invigorate (ऊर्जा देना)"
+      },
+      {
+        "w": "Enormous",
+        "m": "विशाल × Tiny / Microscopic (सूक्ष्म)"
+      },
+      {
+        "w": "Equivocal",
+        "m": "अस्पष्ट × Clear / Unambiguous (स्पष्ट)"
+      },
+      {
+        "w": "Erratic",
+        "m": "अनियमित × Consistent / Regular (नियमित)"
+      },
+      {
+        "w": "Exonerate",
+        "m": "दोषमुक्त करना × Incriminate / Blame (दोषी ठहराना)"
+      },
+      {
+        "w": "Explicit",
+        "m": "स्पष्ट × Implicit / Vague (अस्पष्ट)"
+      },
+      {
+        "w": "Facetious",
+        "m": "मज़ाकिया × Serious / Grave (गंभीर)"
+      },
+      {
+        "w": "Fastidious",
+        "m": "नकचढ़ा × Easy-going / Indifferent (आसानी से संतुष्ट)"
+      },
+      {
+        "w": "Flamboyant",
+        "m": "भड़कीला × Modest / Restrained (सादा / संयमित)"
+      },
+      {
+        "w": "Frivolous",
+        "m": "तुच्छ × Serious / Significant (गंभीर)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Emissary",
+        "m": "दूत (Sent on a special mission)"
+      },
+      {
+        "w": "Equestrian",
+        "m": "घुड़सवार (Skilled in horse riding)"
+      },
+      {
+        "w": "Eulogy",
+        "m": "प्रशस्ति भाषण (Praise speech at funeral)"
+      },
+      {
+        "w": "Expatriate",
+        "m": "प्रवासी (Lives outside native country)"
+      },
+      {
+        "w": "Fiduciary",
+        "m": "न्यासी / विश्वासपात्र (Involving trust in money)"
+      },
+      {
+        "w": "Frenzy",
+        "m": "उन्माद (State of wild excitement)"
+      },
+      {
+        "w": "Geriatrics",
+        "m": "वृद्धावस्था चिकित्सा (Care of old people)"
+      },
+      {
+        "w": "Hegemony",
+        "m": "प्रभुत्व / वर्चस्व (Dominance of one group/state)"
+      },
+      {
+        "w": "Ignominious",
+        "m": "शर्मनाक (Deserving public shame)"
+      },
+      {
+        "w": "Impecunious",
+        "m": "निर्धन / कंगाल (Having little or no money)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Barking up the wrong tree",
+        "m": "गलत जगह प्रयास करना (Accusing wrong person)"
+      },
+      {
+        "w": "Beat a dead horse",
+        "m": "व्यर्थ बहस करना (Waste effort on settled issue)"
+      },
+      {
+        "w": "Best of both worlds",
+        "m": "दोनों तरफ से फायदा (All advantages)"
+      },
+      {
+        "w": "Between the devil and deep sea",
+        "m": "आगे कुआँ पीछे खाई (Two bad choices)"
+      },
+      {
+        "w": "Break a leg",
+        "m": "शुभकामनाएँ (Good luck!)"
+      },
+      {
+        "w": "Burn bridges",
+        "m": "लौटने का रास्ता बंद करना (Destroy relationships)"
+      },
+      {
+        "w": "Cut to the chase",
+        "m": "सीधे मुद्दे पर आना (Get to the point)"
+      },
+      {
+        "w": "Don't put all eggs in one basket",
+        "m": "सारा जोखिम एक जगह न रखो (Diversify)"
+      },
+      {
+        "w": "Every dog has its day",
+        "m": "सबका समय आता है (Everyone succeeds eventually)"
+      },
+      {
+        "w": "Get a taste of own medicine",
+        "m": "जैसी करनी वैसी भरनी (Same bad treatment back)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Put by",
+        "m": "बचत करना (Save for future)"
+      },
+      {
+        "w": "Put in for",
+        "m": "आवेदन करना (Apply formally)"
+      },
+      {
+        "w": "Reckon on",
+        "m": "उम्मीद करना (Expect / Rely on)"
+      },
+      {
+        "w": "Ride out",
+        "m": "मुसीबत से सुरक्षित निकलना (Survive crisis)"
+      },
+      {
+        "w": "Rub off on",
+        "m": "असर डालना (Transfer traits/habits)"
+      },
+      {
+        "w": "Run through",
+        "m": "जल्दी पढ़ना / खर्च करना (Rehearse / Spend fast)"
+      },
+      {
+        "w": "See through",
+        "m": "सच्चाई भाँप लेना (Recognize deception)"
+      },
+      {
+        "w": "Send out",
+        "m": "भेजना / फैलाना (Distribute / Emit)"
+      },
+      {
+        "w": "Settle down",
+        "m": "स्थिर होना (Adopt calm life)"
+      },
+      {
+        "w": "Shrug off",
+        "m": "नज़रअंदाज़ करना (Dismiss as unimportant)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Longevity",
+        "m": "दीर्घायु (l-o-n-g-e-v-i-t-y)"
+      },
+      {
+        "w": "Machinery",
+        "m": "यंत्र समूह (-ery)"
+      },
+      {
+        "w": "Malevolent",
+        "m": "दुर्भावनापूर्ण (-ent)"
+      },
+      {
+        "w": "Mathematician",
+        "m": "गणितज्ञ (-cian)"
+      },
+      {
+        "w": "Melancholy",
+        "m": "उदासी (c-h-o-l-y)"
+      },
+      {
+        "w": "Meticulous",
+        "m": "अति सावधान (m-e-t-i-c-u-l-o-u-s)"
+      },
+      {
+        "w": "Monopoly",
+        "m": "एकाधिकार (m-o-n-o-p-o-l-y)"
+      },
+      {
+        "w": "Narcissistic",
+        "m": "आत्म-मुग्ध (Double s)"
+      },
+      {
+        "w": "Nostalgia",
+        "m": "अतीत की याद (n-o-s-t-a-l-g-i-a)"
+      },
+      {
+        "w": "Obfuscate",
+        "m": "उलझा देना / अस्पष्ट करना (o-b-f-u-s-c-a-t-e)"
+      }
+    ]
+  },
+  "26": {
+    "Synonyms": [
+      {
+        "w": "Obdurate",
+        "m": "कठोर / हठी (Stubborn / Unyielding)"
+      },
+      {
+        "w": "Obfuscate",
+        "m": "अस्पष्ट / उलझा देना (Confuse / Blur)"
+      },
+      {
+        "w": "Obsequious",
+        "m": "चापलूस / अति-विनम्र (Servile / Sycophantic)"
+      },
+      {
+        "w": "Onerous",
+        "m": "बोझिल / कठिन (Burdensome / Arduous)"
+      },
+      {
+        "w": "Overt",
+        "m": "खुला / प्रत्यक्ष (Open / Visible)"
+      },
+      {
+        "w": "Panacea",
+        "m": "रामबाण इलाज (Cure-all / Remedy)"
+      },
+      {
+        "w": "Parsimonious",
+        "m": "कंजूस / मितव्ययी (Stingy / Frugal)"
+      },
+      {
+        "w": "Pedantic",
+        "m": "नियमों का दिखावा करने वाला (Overly concerned with rules)"
+      },
+      {
+        "w": "Perfunctory",
+        "m": "बेमन से किया गया (Careless / Superficial)"
+      },
+      {
+        "w": "Pervasive",
+        "m": "सर्वव्यापी / फैलने वाला (Widespread / Prevalent)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Furtive",
+        "m": "गुप्त × Open / Candid (खुला / स्पष्ट)"
+      },
+      {
+        "w": "Galvanize",
+        "m": "प्रेरित करना × Discourage / Dissuade (हतोत्साहित करना)"
+      },
+      {
+        "w": "Genuine",
+        "m": "असली × Counterfeit / Bogus (नकली)"
+      },
+      {
+        "w": "Guile",
+        "m": "छल × Honesty / Candor (ईमानदारी)"
+      },
+      {
+        "w": "Hackneyed",
+        "m": "घिसा-पिटा × Original / Novel (मौलिक / नया)"
+      },
+      {
+        "w": "Haphazard",
+        "m": "अस्त-व्यस्त × Systematic / Orderly (व्यवस्थित)"
+      },
+      {
+        "w": "Heinous",
+        "m": "जघन्य × Admirable / Noble (प्रशंसनीय)"
+      },
+      {
+        "w": "Immaculate",
+        "m": "बेदाग × Filthy / Impure (गंदा)"
+      },
+      {
+        "w": "Impede",
+        "m": "बाधा डालना × Facilitate / Assist (सहायता करना)"
+      },
+      {
+        "w": "Impudent",
+        "m": "अशिष्ट × Respectful / Polite (विनम्र)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Infanticide",
+        "m": "शिशुहत्या (Killing of an infant)"
+      },
+      {
+        "w": "Uxoricidal",
+        "m": "पत्नी की हत्या करने वाला (Killing of one's wife)"
+      },
+      {
+        "w": "Jingoism",
+        "m": "अंधराष्ट्रवाद (Extreme patriotism)"
+      },
+      {
+        "w": "Kleptocracy",
+        "m": "चोरों का शासन (Rule by thieves)"
+      },
+      {
+        "w": "Linguistics",
+        "m": "भाषा विज्ञान (Scientific study of language)"
+      },
+      {
+        "w": "Longevity",
+        "m": "दीर्घायु (Long life)"
+      },
+      {
+        "w": "Magnum opus",
+        "m": "महान कृति (Greatest work of an artist/writer)"
+      },
+      {
+        "w": "Mendicant",
+        "m": "भिक्षु / भिखारी (One who lives by begging)"
+      },
+      {
+        "w": "Mercantile",
+        "m": "व्यापारिक (Relating to trade/commerce)"
+      },
+      {
+        "w": "Miscreant",
+        "m": "बदमाश / अपराधी (Person behaving badly/illegally)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Go back to the drawing board",
+        "m": "नए सिरे से शुरुआत करना (Start over again)"
+      },
+      {
+        "w": "Hit the roof",
+        "m": "अत्यधिक गुस्सा होना (Become very angry)"
+      },
+      {
+        "w": "In dire straits",
+        "m": "गंभीर संकट में (In a very serious crisis)"
+      },
+      {
+        "w": "In the blink of an eye",
+        "m": "पलक झपकते ही (Very quickly)"
+      },
+      {
+        "w": "Jump on the bandwagon",
+        "m": "प्रचलन के साथ चलना (Follow a popular trend)"
+      },
+      {
+        "w": "Keep someone at bay",
+        "m": "दूर रखना (Prevent from coming closer)"
+      },
+      {
+        "w": "Method in one's madness",
+        "m": "पागलपन में भी तर्क (Purpose behind strange behavior)"
+      },
+      {
+        "w": "No pain, no gain",
+        "m": "बिना मेहनत फल नहीं (Effort is needed for success)"
+      },
+      {
+        "w": "On thin ice",
+        "m": "जोखिम भरी स्थिति में (In a risky situation)"
+      },
+      {
+        "w": "Pull yourself together",
+        "m": "खुद को संभालना (Calm down and control emotions)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Stand for",
+        "m": "प्रतीक होना / सहना (Represent / Tolerate)"
+      },
+      {
+        "w": "Step down",
+        "m": "पद से इस्तीफा देना (Resign from position)"
+      },
+      {
+        "w": "Take out",
+        "m": "बाहर निकालना (Remove / Withdraw)"
+      },
+      {
+        "w": "Throw out",
+        "m": "बाहर निकाल देना / खारिज करना (Expel / Reject)"
+      },
+      {
+        "w": "Touch on",
+        "m": "संक्षेप में चर्चा करना (Mention briefly)"
+      },
+      {
+        "w": "Turn against",
+        "m": "खिलाफ हो जाना (Become hostile toward)"
+      },
+      {
+        "w": "Vouch for",
+        "m": "ज़िम्मेदारी लेना / पुष्टि करना (Guarantee / Confirm)"
+      },
+      {
+        "w": "Walk out",
+        "m": "विरोध में बाहर चले जाना (Leave in protest)"
+      },
+      {
+        "w": "Ward off",
+        "m": "बचाना / दूर रखना (Prevent danger/illness)"
+      },
+      {
+        "w": "Zero in on",
+        "m": "ध्यान केंद्रित करना (Focus closely on)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Omniscient",
+        "m": "सर्वज्ञ (o-m-n-i-s-c-i-e-n-t)"
+      },
+      {
+        "w": "Opportunist",
+        "m": "अवसरवादी (Double p)"
+      },
+      {
+        "w": "Oscillate",
+        "m": "दोलन करना (s-c, Double l)"
+      },
+      {
+        "w": "Paparazzi",
+        "m": "स्वतंत्र फोटोग्राफर (Double z)"
+      },
+      {
+        "w": "Parsimonious",
+        "m": "कंजूस (p-a-r-s-i-m-o-n-i-o-u-s)"
+      },
+      {
+        "w": "Pedestrian",
+        "m": "पैदल यात्री (p-e-d-e-s-t-r-i-a-n)"
+      },
+      {
+        "w": "Phenomenon",
+        "m": "घटना (Plural: phenomena)"
+      },
+      {
+        "w": "Plagiarism",
+        "m": "साहित्यिक चोरी (p-l-a-g-i-a-r-i-s-m)"
+      },
+      {
+        "w": "Pneumatic",
+        "m": "वायुचालित (p is silent)"
+      },
+      {
+        "w": "Prestigious",
+        "m": "प्रतिष्ठित (-ious)"
+      }
+    ]
+  },
+  "27": {
+    "Synonyms": [
+      {
+        "w": "Pithy",
+        "m": "संक्षिप्त और अर्थपूर्ण (Concise / Meaningful)"
+      },
+      {
+        "w": "Placate",
+        "m": "शांत करना (Pacify / Appease)"
+      },
+      {
+        "w": "Platitude",
+        "m": "सामान्य / घिसी-पिटी बात (Cliche / Truism)"
+      },
+      {
+        "w": "Polemical",
+        "m": "विवादास्पद (Controversial / Argumentative)"
+      },
+      {
+        "w": "Precocious",
+        "m": "अकालप्रौढ़ (Advanced for one's age)"
+      },
+      {
+        "w": "Prodigal",
+        "m": "खर्चीला / उड़ाऊ (Extravagant / Wasteful)"
+      },
+      {
+        "w": "Propitious",
+        "m": "अनुकूल / शुभ (Favorable / Auspicious)"
+      },
+      {
+        "w": "Puerile",
+        "m": "बचकाना (Childish / Silly)"
+      },
+      {
+        "w": "Quandary",
+        "m": "दुविधा / असमंजस (Dilemma / Confusion)"
+      },
+      {
+        "w": "Quintessential",
+        "m": "सर्वोत्तम उदाहरण (Perfect / Typical)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Incessant",
+        "m": "लगातार × Intermittent / Occasional (रुक-रुक कर)"
+      },
+      {
+        "w": "Indolent",
+        "m": "आलसी × Industrious / Active (परिश्रमी)"
+      },
+      {
+        "w": "Inevitable",
+        "m": "अपरिहार्य × Avoidable / Uncertain (टालने योग्य)"
+      },
+      {
+        "w": "Insipid",
+        "m": "फीका × Tasty / Exciting (स्वादिष्ट / रोचक)"
+      },
+      {
+        "w": "Insolent",
+        "m": "अशिष्ट × Humble / Courteous (विनम्र)"
+      },
+      {
+        "w": "Intractable",
+        "m": "अड़ियल × Manageable / Docile (आज्ञाकारी)"
+      },
+      {
+        "w": "Jubilant",
+        "m": "अति प्रसन्न × Dejected / Mournful (निराश)"
+      },
+      {
+        "w": "Laconic",
+        "m": "संक्षिप्त भाषी × Verbose / Wordy (वाचाल)"
+      },
+      {
+        "w": "Laud",
+        "m": "प्रशंसा करना × Condemn / Criticize (निंदा करना)"
+      },
+      {
+        "w": "Luminous",
+        "m": "चमकीला × Dim / Dark (अंधकारमय)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Monotheism",
+        "m": "एकेश्वरवाद (Belief in one God)"
+      },
+      {
+        "w": "Polytheism",
+        "m": "बहुदेववाद (Belief in many gods)"
+      },
+      {
+        "w": "Pantheism",
+        "m": "सर्वेश्वरवाद (God is present in all nature)"
+      },
+      {
+        "w": "Nihilism",
+        "m": "शून्यवादी विचारधारा (Rejects all moral/religious beliefs)"
+      },
+      {
+        "w": "Obituaries",
+        "m": "शोक-संदेश (Death notices in newspapers)"
+      },
+      {
+        "w": "Omnivorous",
+        "m": "सर्वाहारी (Eats both plants and animals)"
+      },
+      {
+        "w": "Ornithology",
+        "m": "पक्षी विज्ञान (Study of birds)"
+      },
+      {
+        "w": "Entomology",
+        "m": "कीट विज्ञान (Study of insects)"
+      },
+      {
+        "w": "Etymology",
+        "m": "व्युत्पत्ति विज्ञान (Study of origin of words)"
+      },
+      {
+        "w": "Seismology",
+        "m": "भूकंप विज्ञान (Study of earthquakes)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "A leopard can't change its spots",
+        "m": "स्वभाव नहीं बदलता (Can't change basic nature)"
+      },
+      {
+        "w": "All bark and no bite",
+        "m": "जो गरजते हैं वो बरसते नहीं (Full of threats, no action)"
+      },
+      {
+        "w": "Be on the same page",
+        "m": "समान समझ होना (Have the same understanding)"
+      },
+      {
+        "w": "Cut someone some slack",
+        "m": "थोड़ी छूट देना (Don't judge too harshly)"
+      },
+      {
+        "w": "Give someone the benefit of the doubt",
+        "m": "संदेह का लाभ देना (Trust until proven wrong)"
+      },
+      {
+        "w": "Go down in flames",
+        "m": "बुरी तरह असफल होना (Fail spectacularly)"
+      },
+      {
+        "w": "Hit the jackpot",
+        "m": "अचानक बड़ी सफलता मिलना (Achieve huge success)"
+      },
+      {
+        "w": "No strings attached",
+        "m": "बिना किसी शर्त के (With no special conditions)"
+      },
+      {
+        "w": "On the ball",
+        "m": "सतर्क और सक्षम (Alert and competent)"
+      },
+      {
+        "w": "Wrap one's head around",
+        "m": "समझने में सफल होना (Understand something complex)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Bank up",
+        "m": "जमा हो जाना (Accumulate)"
+      },
+      {
+        "w": "Barge in",
+        "m": "ज़बरदस्ती घुसना (Enter rudely)"
+      },
+      {
+        "w": "Boil down to",
+        "m": "सारांश निकलना (Be reduced to main point)"
+      },
+      {
+        "w": "Branch out",
+        "m": "विस्तार करना (Expand into new areas)"
+      },
+      {
+        "w": "Butter up",
+        "m": "मक्खन लगाना / चापलूसी करना (Flatter someone)"
+      },
+      {
+        "w": "Clamp down on",
+        "m": "सख्ती से रोक लगाना (Suppress strictly)"
+      },
+      {
+        "w": "Close down",
+        "m": "स्थायी रूप से बंद करना (Shut a business)"
+      },
+      {
+        "w": "Come forward with",
+        "m": "सूचना/मदद लेकर आगे आना (Offer info/help)"
+      },
+      {
+        "w": "Cope with",
+        "m": "सामना करना / संभालना (Manage successfully)"
+      },
+      {
+        "w": "Dawn on",
+        "m": "समझ में आना (Realize suddenly)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Pseudonym",
+        "m": "उपनाम (p is silent)"
+      },
+      {
+        "w": "Quintessential",
+        "m": "सर्वोत्तम (Double s, -tial)"
+      },
+      {
+        "w": "Reciprocal",
+        "m": "पारस्परिक (r-e-c-i-p-r-o-c-a-l)"
+      },
+      {
+        "w": "Reconciliation",
+        "m": "सुलह (r-e-c-o-n-c-i-l-i-a-t-i-o-n)"
+      },
+      {
+        "w": "Renaissance",
+        "m": "पुनर्जागरण (Double s, -ance)"
+      },
+      {
+        "w": "Reprimand",
+        "m": "फटकार (r-e-p-r-i-m-a-n-d)"
+      },
+      {
+        "w": "Schizophrenia",
+        "m": "मनोविदलता (s-c-h-i-z-o-p-h-r-e-n-i-a)"
+      },
+      {
+        "w": "Scintillating",
+        "m": "शानदार / चमकदार (s-c, Double l)"
+      },
+      {
+        "w": "Soliloquy",
+        "m": "स्वगत कथन (s-o-l-i-l-o-q-u-y)"
+      },
+      {
+        "w": "Subterranean",
+        "m": "भूमिगत (Double r, -ean)"
+      }
+    ]
+  },
+  "28": {
+    "Synonyms": [
+      {
+        "w": "Recalcitrant",
+        "m": "उद्दंड / अड़ियल (Disobedient / Stubborn)"
+      },
+      {
+        "w": "Recondite",
+        "m": "गूढ़ / कठिन (Obscure / Little-known)"
+      },
+      {
+        "w": "Refute",
+        "m": "खंडन करना (Disprove / Rebut)"
+      },
+      {
+        "w": "Relegate",
+        "m": "नीचे भेजना / पद घटाना (Demote / Downgrade)"
+      },
+      {
+        "w": "Renounce",
+        "m": "त्यागना (Abandon / Give up)"
+      },
+      {
+        "w": "Repudiate",
+        "m": "अस्वीकार करना (Reject / Deny)"
+      },
+      {
+        "w": "Reticent",
+        "m": "मितभाषी (Reserved / Taciturn)"
+      },
+      {
+        "w": "Sanctimonious",
+        "m": "पाखंडी / झूठा धार्मिक (Hypocritically pious)"
+      },
+      {
+        "w": "Sanguine",
+        "m": "आशावादी (Optimistic / Hopeful)"
+      },
+      {
+        "w": "Sycophant",
+        "m": "चापलूस (Flatterer / Toady)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Malign",
+        "m": "बदनाम करना × Praise / Eulogize (प्रशंसा करना)"
+      },
+      {
+        "w": "Mellifluous",
+        "m": "मधुर × Harsh / Cacophonous (कर्कश)"
+      },
+      {
+        "w": "Myriad",
+        "m": "असंख्य × Few / Limited (सीमित)"
+      },
+      {
+        "w": "Nefarious",
+        "m": "दुष्ट × Virtuous / Noble (सदाचारी)"
+      },
+      {
+        "w": "Novice",
+        "m": "नौसिखिया × Veteran / Expert (अनुभवी)"
+      },
+      {
+        "w": "Obdurate",
+        "m": "हठी × Flexible / Soft (नरम / लचीला)"
+      },
+      {
+        "w": "Obliterate",
+        "m": "मिटा देना × Create / Construct (बनाना)"
+      },
+      {
+        "w": "Obsequious",
+        "m": "चापलूस × Assertive / Independent (आत्मनिर्भर)"
+      },
+      {
+        "w": "Onerous",
+        "m": "कठिन × Easy / Light (आसान / हल्का)"
+      },
+      {
+        "w": "Opulent",
+        "m": "धनी / भव्य × Poor / Destitute (निर्धन)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Philology",
+        "m": "भाषाशास्त्र (Study of historical languages)"
+      },
+      {
+        "w": "Numismatics",
+        "m": "मुद्राशास्त्र (Study of coins/currency)"
+      },
+      {
+        "w": "Calligrapher",
+        "m": "सुलेखक (Skilled in fine handwriting)"
+      },
+      {
+        "w": "Plutocracy",
+        "m": "धनिकतंत्र (Government by the wealthy)"
+      },
+      {
+        "w": "Kleptomaniac",
+        "m": "चोरी की लत वाला (Compulsive thief)"
+      },
+      {
+        "w": "Pyromania",
+        "m": "आग लगाने का जुनून (Obsession with fire)"
+      },
+      {
+        "w": "Dipsomania",
+        "m": "शराब की लत (Uncontrollable craving for alcohol)"
+      },
+      {
+        "w": "Bibliomania",
+        "m": "किताबें जमा करने का जुनून (Obsession with books)"
+      },
+      {
+        "w": "Podium",
+        "m": "मंच (Raised platform for a speaker)"
+      },
+      {
+        "w": "Tannery",
+        "m": "चमड़ा कारखाना (Place where leather is processed)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "A blessing in disguise",
+        "m": "अच्छा परिणाम देने वाली बुरी घटना"
+      },
+      {
+        "w": "Add insult to injury",
+        "m": "जले पर नमक छिड़कना (Worsen a bad situation)"
+      },
+      {
+        "w": "Better late than never",
+        "m": "देर आए दुरुस्त आए"
+      },
+      {
+        "w": "Call it quits",
+        "m": "हार मानकर छोड़ देना (Stop doing something)"
+      },
+      {
+        "w": "Curiosity killed the cat",
+        "m": "अति जिज्ञासा हानिकारक है (Being too nosy brings trouble)"
+      },
+      {
+        "w": "Easy does it",
+        "m": "धीरे और सावधानी से (Slow down / Be careful)"
+      },
+      {
+        "w": "Get your act together",
+        "m": "खुद को व्यवस्थित करना (Work properly / Organize)"
+      },
+      {
+        "w": "Hang in there",
+        "m": "डटे रहो / हार मत मानो (Don't give up)"
+      },
+      {
+        "w": "Make a long story short",
+        "m": "संक्षेप में कहना (Tell briefly)"
+      },
+      {
+        "w": "So far so good",
+        "m": "अब तक सब ठीक है (Good progress until now)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Die for",
+        "m": "बेहद चाहना (Long for deeply)"
+      },
+      {
+        "w": "Dwell on",
+        "m": "अधिक सोचना/बोलना (Think/talk too much about)"
+      },
+      {
+        "w": "Ease off",
+        "m": "कम होना / ढीला पड़ना (Become less severe)"
+      },
+      {
+        "w": "Embark on",
+        "m": "शुरू करना (Begin a project/journey)"
+      },
+      {
+        "w": "Fend for oneself",
+        "m": "अपना ख्याल खुद रखना (Look after oneself)"
+      },
+      {
+        "w": "Fizzle out",
+        "m": "धीरे-धीरे विफल होना (Gradually fail)"
+      },
+      {
+        "w": "Glean from",
+        "m": "जानकारी बटोरना (Collect bit by bit)"
+      },
+      {
+        "w": "Gloss over",
+        "m": "गलती छिपाना (Treat lightly / Ignore flaw)"
+      },
+      {
+        "w": "Harp on",
+        "m": "एक ही बात रटना (Talk repeatedly about)"
+      },
+      {
+        "w": "Incur on",
+        "m": "बुलावा देना (Bring upon oneself - loss/debt)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Sycophant",
+        "m": "चापलूस (s-y-c-o-p-h-a-n-t)"
+      },
+      {
+        "w": "Temperament",
+        "m": "स्वभाव (e after p)"
+      },
+      {
+        "w": "Thermometer",
+        "m": "तापमापी (t-h-e-r-m-o-m-e-t-e-r)"
+      },
+      {
+        "w": "Tranquillity",
+        "m": "शांति (UK: Double l / US: Single l)"
+      },
+      {
+        "w": "Transcend",
+        "m": "सीमा पार करना (s-c after n)"
+      },
+      {
+        "w": "Turbulence",
+        "m": "अशांति (-ence)"
+      },
+      {
+        "w": "Unconscionable",
+        "m": "अविवेकपूर्ण (u-n-c-o-n-s-c-i-o-n-a-b-l-e)"
+      },
+      {
+        "w": "Vacillate",
+        "m": "डगमगाना (Single c, Double l)"
+      },
+      {
+        "w": "Vicissitude",
+        "m": "उतार-चढ़ाव (Single c, Double s)"
+      },
+      {
+        "w": "Zealotry",
+        "m": "कट्टरता (z-e-a-l-o-t-r-y)"
+      }
+    ]
+  },
+  "29": {
+    "Synonyms": [
+      {
+        "w": "Trenchant",
+        "m": "तीक्ष्ण / प्रभावशाली (Sharp / Vigorous)"
+      },
+      {
+        "w": "Truculent",
+        "m": "उग्र / लड़ाकू (Aggressive / Fierce)"
+      },
+      {
+        "w": "Vacillate",
+        "m": "हिचकिचाना / डोलना (Waver / Hesitate)"
+      },
+      {
+        "w": "Vapid",
+        "m": "नीरस / फीका (Boring / Insipid)"
+      },
+      {
+        "w": "Vehement",
+        "m": "प्रबल / ज़ोरदार (Passionate / Intense)"
+      },
+      {
+        "w": "Venal",
+        "m": "भ्रष्ट / बिकाऊ (Corrupt / Bribeable)"
+      },
+      {
+        "w": "Veracious",
+        "m": "सत्यवादी (Truthful / Honest)"
+      },
+      {
+        "w": "Vicarious",
+        "m": "परोक्ष / दूसरे के द्वारा अनुभव किया (Indirect)"
+      },
+      {
+        "w": "Vindicate",
+        "m": "निर्दोष साबित करना (Clear from blame / Justify)"
+      },
+      {
+        "w": "Vitriolic",
+        "m": "कटु / ज़हरीला (Bitter / Caustic)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Overt",
+        "m": "खुला / प्रत्यक्ष × Covert / Secret (गुप्त)"
+      },
+      {
+        "w": "Parsimonious",
+        "m": "कंजूस × Generous / Lavish (उदार)"
+      },
+      {
+        "w": "Perfunctory",
+        "m": "लापरवाह × Thorough / Careful (गहन)"
+      },
+      {
+        "w": "Pernicious",
+        "m": "हानिकारक × Beneficial / Harmless (लाभदायक)"
+      },
+      {
+        "w": "Pertinent",
+        "m": "प्रासंगिक × Irrelevant (अप्रासंगिक)"
+      },
+      {
+        "w": "Pious",
+        "m": "धार्मिक × Impious / Wicked (अधार्मिक)"
+      },
+      {
+        "w": "Plethora",
+        "m": "अधिकता × Dearth / Scarcity (कमी)"
+      },
+      {
+        "w": "Prodigal",
+        "m": "खर्चीला × Frugal / Thrifty (मितव्ययी)"
+      },
+      {
+        "w": "Profound",
+        "m": "गहरा × Superficial / Shallow (सतही)"
+      },
+      {
+        "w": "Prolific",
+        "m": "उत्पादक × Barren / Unproductive (बंजर)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Brewery",
+        "m": "शराब बनाने का कारखाना (Where beer is made)"
+      },
+      {
+        "w": "Mint",
+        "m": "टकसाल (Place where coins are made)"
+      },
+      {
+        "w": "Hangar",
+        "m": "विमानशाला (Place where aircraft are kept)"
+      },
+      {
+        "w": "Garage",
+        "m": "गाड़ी रखने की जगह (Place for cars)"
+      },
+      {
+        "w": "Granary",
+        "m": "अन्नागार (Building for storing grain)"
+      },
+      {
+        "w": "Orchard",
+        "m": "फलों का बाग (Area planted with fruit trees)"
+      },
+      {
+        "w": "Scullery",
+        "m": "बर्तन धोने की जगह (Small kitchen for washing)"
+      },
+      {
+        "w": "Cloakroom",
+        "m": "सामान घर (Place to store luggage/coats)"
+      },
+      {
+        "w": "Creche",
+        "m": "शिशु गृह (Nursery for young children)"
+      },
+      {
+        "w": "Dormitory",
+        "m": "शयनकक्ष / छात्रावास (Large sleeping room)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "Speak of the devil",
+        "m": "नाम लिया और हाज़िर (Person appears as mentioned)"
+      },
+      {
+        "w": "The best thing since sliced bread",
+        "m": "बेहद शानदार आविष्कार (Very good invention/idea)"
+      },
+      {
+        "w": "Time flies when having fun",
+        "m": "खुशी में समय का पता नहीं चलता"
+      },
+      {
+        "w": "To get bent out of shape",
+        "m": "नाराज़ हो जाना (Get upset)"
+      },
+      {
+        "w": "To make matters worse",
+        "m": "बात को और बिगाड़ना (Make problem bigger)"
+      },
+      {
+        "w": "Under your nose",
+        "m": "आँखों के ठीक सामने (Right in front of you)"
+      },
+      {
+        "w": "Water under the bridge",
+        "m": "बीती हुई बात (Past events forgiven/forgotten)"
+      },
+      {
+        "w": "We'll cross that bridge when we come to it",
+        "m": "समय आने पर देखेंगे (Deal with later)"
+      },
+      {
+        "w": "You can say that again",
+        "m": "बिल्कुल सही कहा (I totally agree)"
+      },
+      {
+        "w": "Your guess is as good as mine",
+        "m": "मुझे भी नहीं पता (I have no idea)"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Keel over",
+        "m": "गिर पड़ना / बेहोश होना (Collapse / Faint)"
+      },
+      {
+        "w": "Lash out",
+        "m": "अचानक हमला / गुस्सा करना (Attack verbally/physically)"
+      },
+      {
+        "w": "Latch on to",
+        "m": "पकड़ लेना / जुड़ना (Attach oneself / Understand)"
+      },
+      {
+        "w": "Mete out",
+        "m": "दंड / न्याय देना (Give out punishment)"
+      },
+      {
+        "w": "Mull over",
+        "m": "गहराई से विचार करना (Think deeply about)"
+      },
+      {
+        "w": "Paper over",
+        "m": "गलती छिपाना (Hide a problem)"
+      },
+      {
+        "w": "Phase out",
+        "m": "धीरे-धीरे बंद करना (Discontinue gradually)"
+      },
+      {
+        "w": "Plough through",
+        "m": "कठिनाई से पूरा करना (Work through laboriously)"
+      },
+      {
+        "w": "Rattle off",
+        "m": "फटाफट बोल जाना (Recite rapidly)"
+      },
+      {
+        "w": "Shore up",
+        "m": "सहारा देना / मज़बूत करना (Support / Strengthen)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Absurdity",
+        "m": "बेतुकापन (a-b-s-u-r-d-i-t-y)"
+      },
+      {
+        "w": "Aesthetic",
+        "m": "सौंदर्यशास्त्रीय (a-e-s-t-h-e-t-i-c)"
+      },
+      {
+        "w": "Alacrity",
+        "m": "तत्परता (a-l-a-c-r-i-t-y)"
+      },
+      {
+        "w": "Benevolence",
+        "m": "परोपकारिता (-ence)"
+      },
+      {
+        "w": "Camaraderie",
+        "m": "भाईचारा (c-a-m-a-r-a-d-e-r-i-e)"
+      },
+      {
+        "w": "Dichotomy",
+        "m": "द्विविभाजन (d-i-c-h-o-t-o-m-y)"
+      },
+      {
+        "w": "Eloquence",
+        "m": "वाक्पटुता (-ence)"
+      },
+      {
+        "w": "Fastidious",
+        "m": "नकचढ़ा (-ious)"
+      },
+      {
+        "w": "Gregarious",
+        "m": "मिलनसार (-ious)"
+      },
+      {
+        "w": "Iconoclast",
+        "m": "रूढ़िभंजक (i-c-o-n-o-c-l-a-s-t)"
+      }
+    ]
+  },
+  "30": {
+    "Synonyms": [
+      {
+        "w": "Vociferous",
+        "m": "कोलाहलपूर्ण / मुखर (Loud / Outspoken)"
+      },
+      {
+        "w": "Voracious",
+        "m": "अति लालची / भुक्खड़ (Insatiable / Ravenous)"
+      },
+      {
+        "w": "Wane",
+        "m": "घटना / कम होना (Decrease / Decline)"
+      },
+      {
+        "w": "Wary",
+        "m": "सतर्क / चौकन्ना (Cautious / Alert)"
+      },
+      {
+        "w": "Whimsical",
+        "m": "सनकी / चंचल (Playful / Fanciful)"
+      },
+      {
+        "w": "Wistful",
+        "m": "उदास / इच्छुक (Longing / Pensive)"
+      },
+      {
+        "w": "Yield",
+        "m": "उत्पन्न करना / झुकना (Produce / Surrender)"
+      },
+      {
+        "w": "Zealot",
+        "m": "कट्टरपंथी (Fanatic / Extremist)"
+      },
+      {
+        "w": "Zenith",
+        "m": "शिखर / चरम बिंदु (Peak / Apex)"
+      },
+      {
+        "w": "Zest",
+        "m": "जोश / उत्साह (Enthusiasm / Gusto)"
+      }
+    ],
+    "Antonyms": [
+      {
+        "w": "Quixotic",
+        "m": "काल्पनिक × Pragmatic / Realistic (व्यावहारिक)"
+      },
+      {
+        "w": "Rancour",
+        "m": "द्वेष × Amity / Affection (स्नेह)"
+      },
+      {
+        "w": "Rebuke",
+        "m": "फटकारना × Applaud / Praise (प्रशंसा करना)"
+      },
+      {
+        "w": "Refute",
+        "m": "खंडन करना × Confirm / Prove (पुष्टि करना)"
+      },
+      {
+        "w": "Remorse",
+        "m": "पछतावा × Satisfaction / Pride (संतोष)"
+      },
+      {
+        "w": "Renounce",
+        "m": "त्यागना × Retain / Accept (स्वीकार करना)"
+      },
+      {
+        "w": "Resolute",
+        "m": "दृढ़ × Vacillating / Weak (कमज़ोर)"
+      },
+      {
+        "w": "Sanguine",
+        "m": "आशावादी × Pessimistic / Gloomy (निराशावादी)"
+      },
+      {
+        "w": "Skeptical",
+        "m": "शक्की × Credulous / Trusting (भोला / विश्वासी)"
+      },
+      {
+        "w": "Stagnant",
+        "m": "रुका हुआ × Dynamic / Flowing (गतिशील)"
+      }
+    ],
+    "One-Word": [
+      {
+        "w": "Aeronaut",
+        "m": "विमान चालक / यात्री (Pilot of airship/balloon)"
+      },
+      {
+        "w": "Anthropologist",
+        "m": "मानव विज्ञानी (Studies human evolution)"
+      },
+      {
+        "w": "Botanist",
+        "m": "वनस्पति विज्ञानी (Studies plants)"
+      },
+      {
+        "w": "Zoologist",
+        "m": "प्राणी विज्ञानी (Studies animals)"
+      },
+      {
+        "w": "Geologist",
+        "m": "भूविज्ञानी (Studies earth and rocks)"
+      },
+      {
+        "w": "Meteorologist",
+        "m": "मौसम विज्ञानी (Studies weather/climate)"
+      },
+      {
+        "w": "Astronomer",
+        "m": "खगोल विज्ञानी (Studies stars and planets)"
+      },
+      {
+        "w": "Astrologer",
+        "m": "ज्योतिषी (Predicts future via stars)"
+      },
+      {
+        "w": "Philologist",
+        "m": "भाषाविद (Studies language history)"
+      },
+      {
+        "w": "Sociologist",
+        "m": "समाजशास्त्री (Studies human society)"
+      }
+    ],
+    "Idioms": [
+      {
+        "w": "A penny saved is a penny earned",
+        "m": "बचाया हुआ पैसा कमाया हुआ है"
+      },
+      {
+        "w": "All good things must come to an end",
+        "m": "हर अच्छी चीज़ का अंत होता है"
+      },
+      {
+        "w": "Bite off more than you can chew",
+        "m": "अपनी क्षमता से अधिक काम लेना"
+      },
+      {
+        "w": "Don't judge a book by its cover",
+        "m": "बाहरी रूप से अंदाज़ा न लगाएँ"
+      },
+      {
+        "w": "Fortune favours the brave",
+        "m": "भाग्य बहादुरों का साथ देता है"
+      },
+      {
+        "w": "Honesty is the best policy",
+        "m": "ईमानदारी सबसे अच्छी नीति है"
+      },
+      {
+        "w": "Knowledge is power",
+        "m": "ज्ञान ही शक्ति है"
+      },
+      {
+        "w": "Practice makes perfect",
+        "m": "अभ्यास से ही निपुणता आती है"
+      },
+      {
+        "w": "The pen is mightier than the sword",
+        "m": "कलम तलवार से अधिक ताकतवर है"
+      },
+      {
+        "w": "Where there is a will, there is a way",
+        "m": "जहाँ चाह है, वहाँ राह है"
+      }
+    ],
+    "Phrasal Verbs": [
+      {
+        "w": "Siphon off",
+        "m": "अवैध रूप से निकालना (Divert funds illegally)"
+      },
+      {
+        "w": "Slog away",
+        "m": "कठिन परिश्रम करना (Work steadily and hard)"
+      },
+      {
+        "w": "Spruce up",
+        "m": "सँवारना / साफ करना (Make neat and tidy)"
+      },
+      {
+        "w": "Stave off",
+        "m": "टाल देना / रोकना (Delay/prevent something bad)"
+      },
+      {
+        "w": "Tamp down",
+        "m": "दबा देना / शांत करना (Suppress / Reduce)"
+      },
+      {
+        "w": "Tide over",
+        "m": "मुश्किल समय पार करना (Help through a hard time)"
+      },
+      {
+        "w": "Usher in",
+        "m": "नया दौर शुरू करना (Mark the beginning of)"
+      },
+      {
+        "w": "Wallow in",
+        "m": "डूबे रहना (Indulge excessively in sorrow/luxury)"
+      },
+      {
+        "w": "Weigh in",
+        "m": "अपनी राय देना (Give an opinion/argument)"
+      },
+      {
+        "w": "Wrap up",
+        "m": "काम समेटना / समाप्त करना (Finish a task/meeting)"
+      }
+    ],
+    "Spelling Errors": [
+      {
+        "w": "Lethargic",
+        "m": "आलसी (l-e-t-h-a-r-g-i-c)"
+      },
+      {
+        "w": "Magnanimity",
+        "m": "उदारता (m-a-g-n-a-n-i-m-i-t-y)"
+      },
+      {
+        "w": "Mellifluous",
+        "m": "मधुर (Double l, -uous)"
+      },
+      {
+        "w": "Perseverance",
+        "m": "दृढ़ता (-ance)"
+      },
+      {
+        "w": "Philanthropy",
+        "m": "परोपकार (p-h-i-l-a-n-t-h-r-o-p-y)"
+      },
+      {
+        "w": "Prodigious",
+        "m": "अद्भुत / विशाल (-ious)"
+      },
+      {
+        "w": "Sagacious",
+        "m": "बुद्धिमान (-cious)"
+      },
+      {
+        "w": "Serendipitous",
+        "m": "संयोग से सुखद (-itous)"
+      },
+      {
+        "w": "Taciturnity",
+        "m": "अल्पभाषिता (t-a-c-i-t-u-r-n-i-t-y)"
+      },
+      {
+        "w": "Voracious",
+        "m": "लालची / भुक्खड़ (-cious)"
+      }
+    ]
+  }
+}
